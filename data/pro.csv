@@ -191,11 +191,11 @@ METW,Roundhill META WeeklyPay ETF,Roundhill,15.00%,B,1.00%,21M,-19%,YES,6/18/202
 AVGW,Roundhill AVGO WeeklyPay ETF,Roundhill,31.00%,B,1.00%,36M,-1%,YES,7/24/2025,Weekly,C+
 AMZW,Roundhill AMZN WeeklyPay ETF,Roundhill,25.40%,B,1.00%,32M,12%,YES,6/18/2025,Weekly,B
 ARMW,Roundhill ARM WeeklyPay ETF,Roundhill,34.40%,B,1.00%,20M,-15%,YES,10/23/2025,Weekly,C-
-GLDW,Roundhill Gold WeeklyPay ETF,Roundhill,13.20%,B,0.99%,14M,-17%,YES,10/30/2025,Weekly,F
-BRKW,Roundhill BRKB WeeklyPay ETF,Roundhill,8.90%,B,1.00%,16M,18%,YES,6/18/2025,Weekly,B
-COSW,Roundhill COST WeeklyPay ETF,Roundhill,24.70%,B,0.99%,12M,19%,YES,10/23/2025,Weekly,A-
-NFLW,Roundhill NFLX WeeklyPay ETF,Roundhill,22.50%,B,1.00%,6.7M,-59%,YES,6/18/2025,Weekly,F
-UNHW,Roundhill UNH WeeklyPay ETF,Roundhill,13.70%,B,0.99%,4.4M,1%,YES,12/3/2025,Weekly,B
-UBEW,Roundhill UBER WeeklyPay ETF,Roundhill,17.80%,B,0.99%,3.2M,-37%,YES,10/23/2025,Weekly,F
-TSYW,Roundhill Treasury Bond WeeklyPay ETF,Roundhill,17.50%,B,0.99%,2.8M,-8%,YES,11/13/2025,Weekly,F
-BABW,Roundhill BABA WeeklyPay ETF,Roundhill,15.40%,B,1.00%,1.1M,-57%,YES,10/23/2025,Weekly,F
+IQQQ,ProShares Nasdaq-100 High Income ETF,ProShares,6.80%,C,0.55%,385M,,,3/18/2024,Monthly,
+QQA,Invesco QQQ Income Advantage ETF,Invesco,10.20%,B,0.33%,927M,,,7/17/2024,Monthly,
+QQQT,Defiance Nasdaq 100 Income Target ETF,Defiance,20.00%,C,1.20%,51M,,,6/20/2024,Monthly,
+QYLG,Global X Nasdaq 100 Covered Call & Growth ETF,Global X,10.80%,B,0.35%,184M,,,9/18/2020,Monthly,
+NBOS,Neuberger Option Strategy ETF,Neuberger,9.10%,C,0.59%,534M,,,1/29/2024,Monthly,
+PAPI,Parametric Equity Premium Income ETF,Parametric,7.30%,B,0.29%,505M,,,10/16/2023,Monthly,
+SPYD,SPDR Portfolio S&P 500 High Dividend ETF,State Street,4.20%,B,0.07%,7580M,,,10/21/2015,Quarterly,
+DJIA,Global X Dow 30 Covered Call ETF,Global X,7.40%,B,0.60%,205M,,,2/23/2022,Monthly,

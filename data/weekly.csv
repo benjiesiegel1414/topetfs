@@ -24,11 +24,8 @@ AMDW,Roundhill AMD WeeklyPay ETF,29%,NO,161%
 AMZW,Roundhill AMZN WeeklyPay ETF,25%,YES,12%
 ARMW,Roundhill ARM WeeklyPay ETF,34%,YES,-15%
 AVGW,Roundhill AVGO WeeklyPay ETF,31%,YES,-1%
-BABW,Roundhill BABA WeeklyPay ETF,15%,YES,-57%
 YBTC,Roundhill Bitcoin Covered Call Strategy ETF,40%,YES,-3%
-BRKW,Roundhill BRKB WeeklyPay ETF,9%,YES,18%
 COIW,Roundhill COIN WeeklyPay ETF,27%,YES,-72%
-COSW,Roundhill COST WeeklyPay ETF,25%,YES,19%
 YETH,Roundhill Ether Covered Call Strategy ETF,58%,YES,-53%
 GOOW,Roundhill GOOGL WeeklyPay ETF,16%,YES,42%
 HOOW,Roundhill HOOD WeeklyPay ETF,26%,YES,-30%
@@ -36,11 +33,9 @@ MAGY,Roundhill Magnificent Seven Covered Call ETF,27%,YES,16%
 METW,Roundhill META WeeklyPay ETF,15%,YES,-19%
 MSFW,Roundhill MSFT WeeklyPay ETF,20%,YES,-9%
 MSTW,Roundhill MSTR WeeklyPay ETF,32%,YES,-89%
-NFLW,Roundhill NFLX WeeklyPay ETF,23%,YES,-59%
 NVDW,Roundhill NVDA WeeklyPay ETF,17%,YES,-6%
 PLTW,Roundhill PLTR WeeklyPay ETF,24%,YES,36%
 TSLW,Roundhill TSLA WeeklyPay ETF,24%,YES,-3%
-UBEW,Roundhill UBER WeeklyPay ETF,18%,YES,-37%
 QDTE,Roundhill Innovation-100 0DTE Covered Call Strategy ETF,27%,YES,45%
 RDTE,Roundhill Russell 2000 0DTE Covered Call Strategy ETF,21%,YES,33%
 XDTE,Roundhill S&P 500 0DTE Covered Call Strategy ETF,21%,YES,40%
@@ -109,6 +104,3 @@ CEPI,REX Crypto Equity Premium Income ETF,44%,YES,1%
 MEMY,Tuttle Capital Meme Stock Income Blast ETF,32%,YES,-35%
 FIZY,Fitz-Gerald Must Have Portfolio and Options Overlay ETF,14%,YES,-2%
 GDXW,Roundhill Gold Miners WeeklyPay ETF,17%,YES,-1%
-GLDW,Roundhill Gold WeeklyPay ETF,13%,YES,-17%
-UNHW,Roundhill UNH WeeklyPay ETF,14%,YES,1%
-TSYW,Roundhill Treasury Bond WeeklyPay ETF,17%,YES,-8%
