@@ -1,9 +1,9 @@
 {
- "checked": "2026-11-28",
+ "checked": "2026-11-29",
  "fixed": [
   "MEMY: added 29 payouts from StockAnalysis",
   "SEPI: added 2 payouts from StockAnalysis",
-  "SPCI: added 21 payouts from StockAnalysis",
+  "SPCI: added 22 payouts from StockAnalysis",
   "VAIE: added 2 payouts from StockAnalysis"
  ],
  "needsReview": [
@@ -21,7 +21,7 @@
    "freq": "quarterly",
    "every": 91,
    "issues": [
-    "latest payout 2026-06-04 is 177 days old (normally every ~91 days)",
+    "latest payout 2026-06-04 is 178 days old (normally every ~91 days)",
     "gap of 156 days between 2025-12-30 and 2026-06-04"
    ],
    "triedStockAnalysis": true
@@ -88,7 +88,7 @@
    "freq": "weekly",
    "every": 7,
    "issues": [
-    "latest payout 2026-11-06 is 22 days old (normally every ~7 days)"
+    "latest payout 2026-11-06 is 23 days old (normally every ~7 days)"
    ],
    "triedStockAnalysis": true
   },
