@@ -2432,17 +2432,15 @@
    "slug": "target-date-fund-vs-etf",
    "keyword": "target date fund vs etf",
    "title": "Target-Date Fund vs. Index Funds: Which Is Better in Your 401(k)?",
-   "tickers": [
-    "VTI",
-    "VXUS",
-    "BND"
-   ],
+   "tickers": [],
    "section": "growth",
    "type": "guide",
    "angle": "Compare a target-date fund's automatic glide path with building your own mix from index funds or ETFs: fees, control, rebalancing and behavior. Use a 2055 target-date fund against a DIY 80/20 mix of VTI, VXUS and BND, showing cost and allocation, and when each approach fits.",
    "source": "autocomplete",
    "found": "2026-11-21",
-   "status": "pending"
+   "status": "published",
+   "date": "2026-11-29",
+   "words": 1963
   },
   {
    "slug": "how-to-withdraw-from-portfolio",
