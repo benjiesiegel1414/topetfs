@@ -562,6 +562,8 @@ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.c
 
 /* PRO sticky bar (bottom, fades in on scroll, fades out at footer, dismissible) */
 (function(){
+  /* Turned off Dec 1, 2026 while Roundhill ($DINK) sponsors the site. Set to true to bring it back. */
+  var PRO_STICKY_ON=false; if(!PRO_STICKY_ON)return;
   try{var until=+localStorage.getItem("te-pro-bar-off")||0;if(until>Date.now())return;}catch(e){}
   if(/topdividendetfspro\.com/.test(location.host))return;
   if(/^\/(partner-with-us|about|contact|disclaimer|privacy|network|404|author)(\/|\.html|$)/.test(location.pathname)||document.title.indexOf("Page not found")>-1)return;
