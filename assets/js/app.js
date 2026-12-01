@@ -525,6 +525,38 @@ if(document.readyState==="loading") document.addEventListener("DOMContentLoaded"
 window.TopETFs={ready:ready,F:F,charts:{bar:barChart,scatter:scatter,line:lineChart}};
 })();
 
+/* Site sponsor: Roundhill $DINK (6-month exclusive, from Dec 1, 2026).
+   One 728x90 banner at the top and one at the bottom of every page; replaces the homepage PRO display ad. */
+(function(){
+  var SP={href:"https://www.roundhillinvestments.com/etf/dink/",img:"/assets/img/roundhill-dink-728x90.png",
+    alt:"Roundhill S&P 500 Defensive Income ETF ($DINK): income from the S&P 500 with a built-in downside cushion. Now trading."};
+  var css=".te-sp{width:100%;max-width:1000px;margin:18px auto;padding:0 16px;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}"+
+    ".te-sp a{display:block;line-height:0;max-width:100%}"+
+    ".te-sp img{display:block;width:728px;max-width:100%;height:auto;aspect-ratio:728/90;border:0;transition:transform .3s ease}"+
+    ".te-sp:hover img{transform:scale(1.02)}"+
+    ".te-sp small{color:#666;font-size:12px;font-weight:600;letter-spacing:.01em}"+
+    "@media print{.te-sp{display:none!important}}";
+  function banner(place){
+    var d=document.createElement("div");d.className="te-sp";d.setAttribute("data-sponsor",place);
+    d.innerHTML='<a href="'+SP.href+'" target="_blank" rel="sponsored noopener" data-sp="'+place+'"><img src="'+SP.img+'" width="728" height="90" alt="'+SP.alt+'"></a><small>Sponsored By</small>';
+    return d;
+  }
+  function run(){
+    if(document.querySelector(".te-sp"))return;
+    var st=document.createElement("style");st.textContent=css;document.head.appendChild(st);
+    var old=document.querySelectorAll("aside.pro-ad");for(var i=0;i<old.length;i++)old[i].parentNode.removeChild(old[i]);
+    var main=document.getElementById("main")||document.querySelector("main");
+    var top=banner("top");
+    if(main)main.insertBefore(top,main.firstChild);
+    else{var h=document.querySelector(".dateline")||document.querySelector("header");if(h&&h.parentNode)h.parentNode.insertBefore(top,h.nextSibling);else document.body.insertBefore(top,document.body.firstChild);}
+    var foot=document.querySelector("footer.footer")||document.querySelector("body > footer");
+    var bot=banner("bottom");
+    if(foot&&foot.parentNode)foot.parentNode.insertBefore(bot,foot);else document.body.appendChild(bot);
+  }
+  document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("[data-sp]");if(a&&typeof gtag==="function"){try{gtag("event","sponsor_click",{sponsor:"roundhill_dink",placement:a.getAttribute("data-sp"),page_path:location.pathname});}catch(_){}}});
+  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",run);else run();
+})();
+
 /* GA click tracking for house ads */
 document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("[data-ga]");if(a&&typeof gtag==="function"){try{gtag("event","pro_ad_click",{placement:a.getAttribute("data-ga")});}catch(_){}}});
 
