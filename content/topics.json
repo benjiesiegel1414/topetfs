@@ -1940,7 +1940,9 @@
    "angle": "Bid-ask spread, how to read it, when market orders are fine (huge liquid funds mid-day), when to use limit orders (open, close, thin funds), worked example of the cost difference.",
    "source": "autocomplete",
    "found": "2026-11-02",
-   "status": "pending"
+   "status": "published",
+   "date": "2026-11-30",
+   "words": 2077
   },
   {
    "slug": "cost-basis-for-etf",
@@ -2463,7 +2465,6 @@
    "keyword": "how to live off investments tax free",
    "title": "How to Live Off Investments Tax-Free: The 0% Capital Gains Bracket",
    "tickers": [
-    "VTI",
     "VOO"
    ],
    "section": "income",
@@ -2471,7 +2472,8 @@
    "angle": "Explain how long-term gains and qualified dividends can be taxed at 0% below the taxable income threshold, and how Roth withdrawals and cost basis fit in. Use a married couple selling $40,000 of VTI with a $25,000 gain, showing the taxable income math, standard deduction and the point where tax kicks in.",
    "source": "autocomplete",
    "found": "2026-11-21",
-   "status": "pending"
+   "status": "failed",
+   "error": "validation failed"
   }
  ],
  "rotation": [
