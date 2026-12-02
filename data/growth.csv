@@ -33,29 +33,29 @@ TCHP,T. Rowe Price Blue Chip Growth ETF,$1.85B,80%,,$46.59
 RPG,Invesco S&P 500 Pure Growth ETF,$1.56B,731%,,$51.59
 PWB,Invesco Large Cap Growth ETF,$2.35B,940%,,$144.16
 IVOG,Vanguard S&P Mid-Cap 400 Growth ETF,$1.60B,500%,,$134.73
-FTGS,First Trust Growth Strength ETF,$1.21B,84%,,$37.32
+FTGS,First Trust Growth Strength ETF,$1.21B,84%,,$37.31
 GARP,iShares MSCI USA Quality GARP ETF,$3.38B,212%,,$75.87
 VTWG,Vanguard Russell 2000 Growth ETF,$1.36B,447%,,$256.73
-FTC,First Trust Large Cap Growth AlphaDEX Fund,$1.20B,510%,,$167.73
+FTC,First Trust Large Cap Growth AlphaDEX Fund,$1.20B,510%,,$167.67
 WINN,Harbor Long-Term Growers ETF,$1.13B,71%,,$32.10
 TGRT,T. Rowe Price Growth ETF,$1.55B,65%,,$42.76
 FYC,First Trust Small Cap Growth AlphaDEX Fund,$1.31B,458%,,$112.40
 ISCG,iShares Morningstar Small-Cap Growth ETF,$935.83M,588%,,$60.74
 VIOG,Vanguard S&P Small-Cap 600 Growth ETF,$1.03B,549%,,$140.72
 TGRW,T. Rowe Price Growth Stock ETF,$1.02B,69%,,$43.36
-JSMD,Janus Henderson Small/Mid Cap Growth Alpha ETF,$1.01B,259%,,$88.18
+JSMD,Janus Henderson Small/Mid Cap Growth Alpha ETF,$1.01B,259%,,$88.14
 IWLG,NYLI Winslow Large Cap Growth ETF,$271.75M,103%,,$52.31
 GFLW,VictoryShares Free Cash Flow Growth ETF,$1.13B,18%,,$30.34
 LSGR,Natixis Loomis Sayles Focused Growth ETF,$789.57M,67%,,$42.30
 QDVO,Amplify CWP Growth & Income ETF,$688.82M,39%,,$27.64
 SFY,SoFi Select 500 ETF,$635.69M,205%,,$142.70
-FNY,First Trust Mid Cap Growth AlphaDEX Fund,$525.21M,381%,,$97.36
+FNY,First Trust Mid Cap Growth AlphaDEX Fund,$525.21M,381%,,$97.25
 FFLG,Fidelity Fundamental Large Cap Growth ETF,$547.22M,44%,,$30.15
 DNL,WisdomTree Global ex-U.S. Quality Growth Fund,$407.19M,165%,,$41.84
 CSMD,Congress SMid Growth ETF,$454.66M,32%,,$33.46
 GQGU,GQG US Equity ETF,$382.85M,-11%,,$22.58
 FAD,First Trust Multi Cap Growth AlphaDEX Fund,$557.95M,516%,,$174.77
-LRGE,ClearBridge Large Cap Growth Select ETF,$332.38M,239%,,$82.96
+LRGE,ClearBridge Large Cap Growth Select ETF,$332.38M,239%,,$82.88
 FLCG,Federated Hermes MDT Large Cap Growth ETF,$880.78M,26%,,$32.23
 GGUS,Marketbeta Russell 1000 Growth Equity ETF,$535.26M,53%,,$61.76
 JIG,JPMorgan International Growth ETF,$508.16M,62%,,$78.36
@@ -65,26 +65,26 @@ FDG,American Century Focused Dynamic Growth ETF,$372.65M,200%,,$119.25
 CAML,Congress Large Cap Growth ETF,$340.28M,49%,,$38.04
 RFG,Invesco S&P Midcap 400 Pure Growth ETF,$290.60M,482%,,$55.10
 LRGG,Nomura Focused Large Growth ETF,$290.49M,14%,,$29.08
-JSML,Janus Henderson Small Cap Growth Alpha ETF,$373.54M,267%,,$87.72
+JSML,Janus Henderson Small Cap Growth Alpha ETF,$373.54M,267%,,$87.54
 CARK,CastleArk Large Growth ETF,$284.20M,39%,,$43.91
 GRIN,VictoryShares International Free Cash Flow Growth ETF,$312.89M,16%,,$29.69
 CNEQ,Alger Concentrated Equity ETF,$849.90M,74%,,$35.51
 FFOG,Franklin Focused Growth ETF FOCUSED GROWTH ETF,$346.99M,71%,,$45.17
 BLGR,Bluemonte Large Cap Growth ETF,$283.63M,18%,,$30.22
 BCHP,Principal Focused Blue Chip ETF,$217.32M,45%,,$36.63
-MFSG,MFS Active Growth ETF,$406.71M,8%,,$27.99
+MFSG,MFS Active Growth ETF,$406.71M,8%,,$27.98
 HFGO,Hartford Large Cap Growth ETF,$150.94M,29%,,$26.00
 MTRA,Invesco International Growth Focus ETF,$120.44M,-1%,,$25.01
 GLRY,Inspire Growth ETF,$151.76M,54%,,$36.80
 FRTY,Alger Mid Cap 40 ETF,$122.88M,4%,,$20.76
-STXG,Strive 1000 Growth ETF,$135.96M,107%,,$53.76
+STXG,Strive 1000 Growth ETF,$135.96M,107%,,$53.72
 PJFG,PGIM Jennison Focused Growth ETF,$125.02M,117%,,$111.67
 BUL,Pacer US Cash Cows Growth ETF,$127.52M,155%,,$60.61
 BAMG,Brookstone Growth Stock ETF,$122.39M,69%,,$42.84
 HBTA,Horizon Expedition Plus ETF,$214.37M,13%,,$29.25
 ATFV,Alger 35 ETF,$178.80M,71%,,$34.25
 BKCG,BNY Mellon Concentrated Growth ETF,$110.79M,21%,,$37.46
-LGRO,Level Four Large Cap Growth Active ETF,$130.33M,76%,,$44.38
+LGRO,Level Four Large Cap Growth Active ETF,$130.33M,76%,,$44.56
 RZG,Invesco S&P Smallcap 600 Pure Growth ETF,$111.36M,430%,,$60.79
 GQQQ,Astoria US Quality Growth Kings ETF,$156.13M,33%,,$33.45
 NBJP,Neuberger Japan Equity ETF,$116.15M,36%,,$33.79
@@ -92,7 +92,7 @@ AGRW,Allspring LT Large Growth ETF,$101.66M,21%,,$30.55
 LCLG,Logan Capital Broad Innovative Growth ETF,$98.22M,105%,,$68.25
 QQQ,Invesco QQQ Trust Series,$444.79B,1432%,,$670.12
 GRNY,Fundstrat Granny Shots US Large Cap,$3.54B,23%,,$25.28
-AOTG,AOT Growth and Innovation ETF,$84.07M,118%,,$55.69
+AOTG,AOT Growth and Innovation ETF,$84.07M,118%,,$55.65
 VOO,Vanguard S&P 500 ETF,"$1,033.87B",790%,,$679.33
 VGT,Vanguard Information Technology ETF,$128.38B,2011%,,$108.23
 FTEC,Fidelity MSCI Information Technology Index ,$18.45B,1045%,,$258.13
