@@ -2551,7 +2551,9 @@
    "angle": "Answer the question directly at the top, then walk through a worked example step by step, common mistakes, and a short checklist.",
    "source": "autocomplete",
    "found": "2026-12-03",
-   "status": "pending"
+   "status": "published",
+   "date": "2026-12-04",
+   "words": 1881
   },
   {
    "slug": "how-long-does-it-take-to-buy-an-etf",
