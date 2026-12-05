@@ -246,10 +246,10 @@
   "rendered": "2026-12-04"
  },
  "qdte-etf-dividend-yield-total-return": {
-  "hash": "01fa156e9c",
+  "hash": "8c04491725",
   "kind": "single",
   "style": 3,
-  "rendered": "2026-11-28"
+  "rendered": "2026-12-05"
  },
  "schg-etf-review-total-return-fees": {
   "hash": "1ed198c02c",
@@ -324,10 +324,10 @@
   "rendered": "2026-12-04"
  },
  "compare-etf-holdings-overlap": {
-  "hash": "b7cb470178",
+  "hash": "fd98563f53",
   "kind": "vs",
   "style": 3,
-  "rendered": "2026-11-28"
+  "rendered": "2026-12-05"
  },
  "treasury-etf-vs-high-yield-savings": {
   "hash": "b1cdb20525",
@@ -366,10 +366,10 @@
   "rendered": "2026-12-04"
  },
  "how-to-pay-less-tax-on-dividends": {
-  "hash": "dac133e77c",
+  "hash": "102bff4a89",
   "kind": "bars",
   "style": 3,
-  "rendered": "2026-11-28"
+  "rendered": "2026-12-05"
  },
  "can-an-etf-go-to-zero": {
   "hash": "d9c9c29a5e",
@@ -402,10 +402,10 @@
   "rendered": "2026-12-04"
  },
  "how-do-etfs-avoid-capital-gains": {
-  "hash": "3009f93f99",
+  "hash": "9c01dc88df",
   "kind": "vs",
   "style": 3,
-  "rendered": "2026-11-28"
+  "rendered": "2026-12-05"
  },
  "market-vs-limit-order-for-etf": {
   "hash": "319008a6c8",
@@ -430,5 +430,11 @@
   "kind": "vs",
   "style": 3,
   "rendered": "2026-12-03"
+ },
+ "best-cybersecurity-etfs": {
+  "hash": "5526066392",
+  "kind": "vs",
+  "style": 3,
+  "rendered": "2026-12-05"
  }
 }
