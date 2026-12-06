@@ -2264,16 +2264,16 @@
    "keyword": "can you buy etf in hsa",
    "title": "Can You Buy ETFs in an HSA? How to Invest Your HSA Balance",
    "tickers": [
-    "VTI",
-    "VOO",
-    "BND"
+    "VOO"
    ],
    "section": "learn",
    "type": "guide",
    "angle": "Explain how HSA investing works: cash thresholds, which HSA custodians offer ETFs or only mutual funds, and the triple tax advantage. Work through $5,000 in VTI inside an HSA vs. a taxable account over 20 years, then cover what to look for in an HSA provider.",
    "source": "autocomplete",
    "found": "2026-11-21",
-   "status": "pending"
+   "status": "published",
+   "date": "2026-12-06",
+   "words": 2160
   },
   {
    "slug": "etf-in-401k-plans",
