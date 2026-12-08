@@ -1,11 +1,19 @@
 {
- "checked": "2026-12-06",
+ "checked": "2026-12-08",
  "fixed": [
+  "NVII: added 1 payout from StockAnalysis",
+  "QDTE: added 1 payout from StockAnalysis",
+  "RDTE: added 1 payout from StockAnalysis",
   "RDYY: added 1 payout from StockAnalysis",
   "SCHP: added 1 payout from StockAnalysis",
   "SEPI: added 2 payouts from StockAnalysis",
   "SPCI: added 23 payouts from StockAnalysis",
-  "VAIE: added 3 payouts from StockAnalysis"
+  "TOPW: added 1 payout from StockAnalysis",
+  "TSII: added 1 payout from StockAnalysis",
+  "VAIE: added 3 payouts from StockAnalysis",
+  "WEEK: added 1 payout from StockAnalysis",
+  "WMTI: added 1 payout from StockAnalysis",
+  "XDTE: added 1 payout from StockAnalysis"
  ],
  "needsReview": [
   {
@@ -22,7 +30,7 @@
    "freq": "quarterly",
    "every": 91,
    "issues": [
-    "latest payout 2026-06-04 is 185 days old (normally every ~91 days)",
+    "latest payout 2026-06-04 is 187 days old (normally every ~91 days)",
     "gap of 156 days between 2025-12-30 and 2026-06-04"
    ],
    "triedStockAnalysis": true
