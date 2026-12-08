@@ -2280,17 +2280,16 @@
    "keyword": "etf in 401k plans",
    "title": "Can You Hold ETFs in a 401(k)? What Plans Actually Allow",
    "tickers": [
-    "VOO",
-    "VTI",
-    "VXUS",
-    "BND"
+    "VOO"
    ],
    "section": "learn",
    "type": "guide",
    "angle": "Cover why most 401(k)s offer only mutual funds, how brokerage windows and self-directed 401(k)s allow ETFs, and what to do if your plan has none. Include an example of mapping a typical plan's index funds to ETF equivalents, plus the fee and rollover considerations.",
    "source": "autocomplete",
    "found": "2026-11-21",
-   "status": "pending"
+   "status": "published",
+   "date": "2026-12-08",
+   "words": 2305
   },
   {
    "slug": "tax-loss-harvesting-etf",
