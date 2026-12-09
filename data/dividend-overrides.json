@@ -1,0 +1,14 @@
+{
+  "_note": "Official per-share amounts that override or add to the fetched dividend history (fetched data is often rounded or a day late). Format: [exDate, amount, payDate, recordDate, declaredDate].",
+  "SCHD": [
+    ["2026-12-09", 0.2798, "2026-12-14", "2026-12-09", "2026-12-08"],
+    ["2026-09-23", 0.2665, "2026-09-28", "2026-09-23", "2026-09-22"],
+    ["2026-06-24", 0.2525, null, null, null],
+    ["2026-03-25", 0.2569, null, null, null],
+    ["2025-12-10", 0.2782, "2025-12-15", "2025-12-10", null],
+    ["2025-09-24", 0.2604, null, null, null],
+    ["2025-06-25", 0.2602, null, null, null],
+    ["2025-03-26", 0.2488, null, null, null],
+    ["2024-12-11", 0.2645, null, null, null]
+  ]
+}
