@@ -7,6 +7,8 @@ import { fileURLToPath } from "node:url";
 // Per-share dividend history, refreshed daily by scripts/fetch-dividends.mjs (Nasdaq.com, Yahoo Finance fallback)
 const DIVF=path.resolve(path.dirname(fileURLToPath(import.meta.url)),"..","data","dividends.json");
 const DIVS=fs.existsSync(DIVF)?JSON.parse(fs.readFileSync(DIVF,"utf8")):{funds:{}};
+// Official amounts that override or add to the fetched history (data/dividend-overrides.json)
+{const OVF=path.resolve(path.dirname(DIVF),"dividend-overrides.json");if(fs.existsSync(OVF)){const OV=JSON.parse(fs.readFileSync(OVF,"utf8"));for(const [sym,rows] of Object.entries(OV)){if(sym.startsWith("_")||!Array.isArray(rows))continue;const f=DIVS.funds[sym]||(DIVS.funds[sym]={src:"override",rows:[]});for(const o of rows){const i=f.rows.findIndex(r=>Math.abs(Date.parse(r[0])-Date.parse(o[0]))<=3*864e5);const row=o.slice(0,2);o.slice(2).forEach((v,k)=>{if(v)row[2+k]=v;});if(i>=0){const old=f.rows[i];const m=[...old];m[0]=o[0];m[1]=o[1];o.slice(2).forEach((v,k)=>{if(v)m[2+k]=v;});f.rows[i]=m;}else f.rows.push(row);}f.rows.sort((a,b)=>b[0].localeCompare(a[0]));}}}
 const TES=createRequire(import.meta.url)("../assets/js/screener.js");
 export const etfSlug=s=>String(s).toLowerCase().replace(/[^a-z0-9]+/g,"-");
 export const etfPath=s=>"/etfs/"+etfSlug(s);
@@ -34,7 +36,7 @@ const amt=v=>{if(v==null)return "-";let x=v.toFixed(v<1?4:3).replace(/0+$/,"");i
 const SRC={nasdaq:"Nasdaq.com",yahoo:"Yahoo Finance"};
 function divStats(f){
   const rows=f.rows, ago=n=>new Date(DREF.getTime()-n*864e5);
-  const t12=rows.filter(x=>dday(x[0])>ago(365)), p12=rows.filter(x=>dday(x[0])>ago(730)&&dday(x[0])<=ago(365));
+  const t12=rows.filter(x=>dday(x[0])>ago(358)), p12=rows.filter(x=>dday(x[0])>ago(723)&&dday(x[0])<=ago(358));
   const sum=a=>a.reduce((t,x)=>t+x[1],0);
   const s12=sum(t12), sp=sum(p12);
   const chg=p12.length&&p12.length>=t12.length*.75&&sp>0?(s12/sp-1)*100:null;
