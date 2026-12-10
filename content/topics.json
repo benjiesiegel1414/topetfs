@@ -2296,9 +2296,6 @@
    "keyword": "tax loss harvesting etf",
    "title": "Tax-Loss Harvesting With ETFs: A Step-by-Step Worked Example",
    "tickers": [
-    "VTI",
-    "ITOT",
-    "SCHB",
     "VOO"
    ],
    "section": "learn",
@@ -2306,7 +2303,9 @@
    "angle": "Walk through selling an ETF at a loss, buying a similar but not identical one, and using the loss against gains and up to $3,000 of ordinary income. Use a $20,000 VTI position down 15% swapped into ITOT or SCHB, showing the tax saved at two brackets and how the lower cost basis carries forward.",
    "source": "autocomplete",
    "found": "2026-11-21",
-   "status": "pending"
+   "status": "published",
+   "date": "2026-12-10",
+   "words": 2235
   },
   {
    "slug": "how-to-sell-etf-without-paying-taxes",
