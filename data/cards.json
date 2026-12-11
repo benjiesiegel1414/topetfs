@@ -240,10 +240,10 @@
   "rendered": "2026-12-10"
  },
  "spyi-vs-jepi": {
-  "hash": "233dfe646d",
+  "hash": "5d761610e8",
   "kind": "vs",
   "style": 3,
-  "rendered": "2026-12-04"
+  "rendered": "2026-12-11"
  },
  "qdte-etf-dividend-yield-total-return": {
   "hash": "8c04491725",
@@ -312,16 +312,16 @@
   "rendered": "2026-12-10"
  },
  "how-do-you-get-paid-dividends": {
-  "hash": "3689e18b1d",
+  "hash": "102f9bd436",
   "kind": "bars",
   "style": 3,
-  "rendered": "2026-12-04"
+  "rendered": "2026-12-11"
  },
  "etf-vs-index-fund-for-taxable-account": {
-  "hash": "984f536fcd",
+  "hash": "68c87035a1",
   "kind": "single",
   "style": 3,
-  "rendered": "2026-12-04"
+  "rendered": "2026-12-11"
  },
  "compare-etf-holdings-overlap": {
   "hash": "fd98563f53",
@@ -360,10 +360,10 @@
   "rendered": "2026-12-10"
  },
  "can-you-lose-money-in-index-funds": {
-  "hash": "fd98563f53",
+  "hash": "274dd3a6fa",
   "kind": "vs",
   "style": 3,
-  "rendered": "2026-12-04"
+  "rendered": "2026-12-11"
  },
  "how-to-pay-less-tax-on-dividends": {
   "hash": "102bff4a89",
