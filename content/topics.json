@@ -2312,15 +2312,16 @@
    "keyword": "how to sell etf without paying taxes",
    "title": "How to Sell an ETF Without Paying Taxes (Legal Ways That Work)",
    "tickers": [
-    "VOO",
-    "VTI"
+    "VOO"
    ],
    "section": "learn",
    "type": "guide",
    "angle": "Cover legal methods: selling inside an IRA or 401(k), long-term holding rates, the 0% bracket, offsetting gains with losses, donating appreciated shares, and specific lot identification. Use a worked example of selling $30,000 of VOO with $12,000 of gain under different strategies, with an honest note that 'no tax ever' usually means deferring.",
    "source": "autocomplete",
    "found": "2026-11-21",
-   "status": "pending"
+   "status": "published",
+   "date": "2026-12-12",
+   "words": 2379
   },
   {
    "slug": "what-happens-to-my-etf-when-i-die",
