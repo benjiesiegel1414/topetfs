@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12",
+ "checked": "2026-12-13",
  "fixed": [
   "SEPI: added 1 payout from StockAnalysis",
   "SPCI: added 19 payouts from StockAnalysis",
@@ -20,7 +20,7 @@
    "freq": "quarterly",
    "every": 91,
    "issues": [
-    "latest payout 2026-06-04 is 191 days old (normally every ~91 days)",
+    "latest payout 2026-06-04 is 192 days old (normally every ~91 days)",
     "gap of 156 days between 2025-12-30 and 2026-06-04"
    ],
    "triedStockAnalysis": true
@@ -116,6 +116,24 @@
    "every": 30,
    "issues": [
     "gap of 89 days between 2025-12-11 and 2026-03-10"
+   ],
+   "triedStockAnalysis": true
+  },
+  {
+   "sym": "YBST",
+   "freq": "weekly",
+   "every": 7,
+   "issues": [
+    "latest payout 2026-11-30 is 13 days old (normally every ~7 days)"
+   ],
+   "triedStockAnalysis": true
+  },
+  {
+   "sym": "YBTY",
+   "freq": "weekly",
+   "every": 7,
+   "issues": [
+    "latest payout 2026-11-30 is 13 days old (normally every ~7 days)"
    ],
    "triedStockAnalysis": true
   }
