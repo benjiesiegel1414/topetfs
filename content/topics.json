@@ -2328,7 +2328,6 @@
    "keyword": "what happens to my etf when i die",
    "title": "What Happens to Your ETFs When You Die? Beneficiaries and Step-Up",
    "tickers": [
-    "VTI",
     "VOO"
    ],
    "section": "learn",
@@ -2336,7 +2335,9 @@
    "angle": "Explain transfer-on-death registration, beneficiary designations, probate, and the step-up in cost basis for heirs. Use an example of $200,000 of VTI bought for $80,000, comparing the heir's tax if sold after inheriting vs. if gifted while alive, and contrast taxable accounts with IRAs.",
    "source": "autocomplete",
    "found": "2026-11-21",
-   "status": "pending"
+   "status": "published",
+   "date": "2026-12-13",
+   "words": 2031
   },
   {
    "slug": "what-happens-to-my-etf-if-vanguard-fails",
