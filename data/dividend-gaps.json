@@ -111,6 +111,15 @@
    "triedStockAnalysis": true
   },
   {
+   "sym": "SPCI",
+   "freq": "weekly",
+   "every": 7,
+   "issues": [
+    "gap of 14 days between 2026-07-17 and 2026-07-31"
+   ],
+   "triedStockAnalysis": true
+  },
+  {
    "sym": "VFLO",
    "freq": "monthly",
    "every": 30,
