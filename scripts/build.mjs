@@ -8,7 +8,7 @@ import { createRequire } from "node:module";
 import { buildTools } from "./tools-pages.mjs";
 import { buildPartner } from "./partner-page.mjs";
 import { buildEtfPages, etfPath, SIGNUP } from "./etf-pages.mjs";
-import { cardFor } from "./cards.mjs";
+import { cardFor, headlineCard } from "./cards.mjs";
 import crypto from "node:crypto";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -105,12 +105,18 @@ const CARD_DIR=path.join(ROOT,".cards");
 fs.rmSync(CARD_DIR,{recursive:true,force:true}); fs.mkdirSync(CARD_DIR,{recursive:true});
 const CARD_LOG=(()=>{try{return JSON.parse(fs.readFileSync(path.join(ROOT,"data","cards.json"),"utf8"));}catch(e){return {};}})();
 const CARD_MANIFEST={};
-for(const a of ARTICLES){
-  const c=cardFor(a,ALL); if(!c) continue;
-  const hash=crypto.createHash("sha1").update(c.html).digest("hex").slice(0,10);
+// Oldest first, so adding a new story never changes an older story's card.
+const CARD_SEEN=new Set(); let lastPal=-1;
+for(const a of [...ARTICLES].reverse()){
+  let c=cardFor(a,ALL,lastPal); if(!c) continue;
+  let hash=crypto.createHash("sha1").update(c.html).digest("hex").slice(0,10);
+  // Never let two stories share the same card image: a repeat gets a headline card instead.
+  if(CARD_SEEN.has(hash)){c=headlineCard(a,lastPal);hash=crypto.createHash("sha1").update(c.html).digest("hex").slice(0,10);}
+  if(c.kind==="headline") lastPal=c.pi;
+  CARD_SEEN.add(hash);
   fs.writeFileSync(path.join(CARD_DIR,a.slug+".html"),c.html);
   CARD_MANIFEST[a.slug]={kind:c.kind,hash};
-  const v=(CARD_LOG[a.slug]&&CARD_LOG[a.slug].hash)||hash;
+  const prevCard=CARD_LOG[a.slug], v=(prevCard&&prevCard.kind===c.kind&&prevCard.hash)||hash;
   a.card_img="/assets/cards/"+a.slug+".jpg?v="+v;
   if(!a.ogImage){a.ogImage=a.card_img;a.ogAlt=a.ogAlt||a.title;}
 }

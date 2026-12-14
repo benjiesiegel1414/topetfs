@@ -30,7 +30,7 @@ let done = 0, kept = 0;
 for (const [slug, m] of Object.entries(manifest)) {
   const jpg = path.join(OUT, slug + ".jpg"), prev = log[slug];
   const age = prev ? (Date.parse(today) - Date.parse(prev.rendered)) / 864e5 : Infinity;
-  if (!FORCE && fs.existsSync(jpg) && prev && prev.style === STYLE && (prev.hash === m.hash || age < REFRESH_DAYS)) { kept++; continue; }
+  if (!FORCE && fs.existsSync(jpg) && prev && prev.style === STYLE && prev.kind === m.kind && (prev.hash === m.hash || age < REFRESH_DAYS)) { kept++; continue; }
   let html = fs.readFileSync(path.join(SRC, slug + ".html"), "utf8");
   html = hasFont ? html.split("__FONT__").join("file://" + FONT_DIR).split("__SERIF__").join("file://" + SERIF_DIR) : html.replace(/@font-face\{[^}]*\}/g, "");
   const file = path.join(tmp, slug + ".html");

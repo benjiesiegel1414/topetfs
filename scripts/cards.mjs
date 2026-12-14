@@ -150,10 +150,62 @@ function bars(list) {
   return doc(css, `${fx([["#2ee07d", 900, 520, 260, .22], ["#ffd23f", 300, 80, 200, .18]])}<div class="legend"><span><i style="background:#ffd23f"></i>YIELD</span><span><i style="background:#2ee07d"></i>TOTAL RETURN</span></div><div class="wrap">${body}</div>`);
 }
 
+/* ---- 6. HEADLINE: explainer stories (taxes, estate, accounts...) that are not about one fund.
+   Each card gets its own palette and layout seeded from the slug, so two explainers never look alike. ---- */
+const PALETTES = [
+  ["#0b1f3a", "#1d4ed8", "#60a5fa"], ["#1a1033", "#6d28d9", "#c4b5fd"], ["#062a24", "#0f766e", "#5eead4"],
+  ["#2a0f14", "#b91c1c", "#fca5a5"], ["#1c1407", "#b45309", "#fcd34d"], ["#0a1d12", "#15803d", "#86efac"],
+  ["#111827", "#0369a1", "#7dd3fc"], ["#24081f", "#be185d", "#f9a8d4"], ["#0f172a", "#4338ca", "#a5b4fc"],
+  ["#1f1b16", "#a16207", "#fde68a"], ["#071c26", "#0e7490", "#67e8f9"], ["#1b0b2e", "#9333ea", "#e9d5ff"]
+];
+const SECTION_LABEL = { income: "Income", weekly: "Weekly pay", growth: "Growth", learn: "ETF 101", tools: "Tools" };
+function hashStr(t) { let h = 2166136261; for (const c of t) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }
+const ICONS = [
+  [/tax|wash sale|capital gain|harvest|1099|irs/i, '<path d="M30 70 70 30"/><circle cx="34" cy="34" r="8"/><circle cx="66" cy="66" r="8"/>'],
+  [/die|death|beneficiar|estate|inherit|transfer|child|gift/i, '<path d="M32 18h26l12 12v52H32z"/><path d="M58 18v12h12M40 46h22M40 56h22M40 66h14"/>'],
+  [/broker|fail|safe|protect|sipc|lose money|closes/i, '<path d="M50 16 78 26v22c0 18-12 30-28 36-16-6-28-18-28-36V26z"/><path d="m38 50 8 8 16-16"/>'],
+  [/bond|interest rate|treasury|savings/i, '<path d="M16 66c10-16 20-16 30 0s20 16 30 0"/><path d="M16 46c10-16 20-16 30 0s20 16 30 0"/><path d="M80 20v20M74 26l6-6 6 6"/>'],
+  [/retire|withdraw|rmd|bucket|lump sum|401k|ira|hsa/i, '<rect x="20" y="24" width="60" height="54" rx="8"/><path d="M20 38h60M34 16v14M66 16v14M34 52h8M50 52h8M66 52h0M34 64h8M50 64h8"/>'],
+  [/settle|after.*close|how long|automatically|rebalanc/i, '<circle cx="50" cy="50" r="32"/><path d="M50 30v20l14 10"/>'],
+  [/overlap|compare|vs|versus|portfolio|three-fund|how many/i, '<circle cx="40" cy="50" r="22"/><circle cx="60" cy="50" r="22"/>'],
+  [/income|monthly|dividend|yield|pay/i, '<ellipse cx="50" cy="30" rx="24" ry="8"/><path d="M26 30v14c0 4 11 8 24 8s24-4 24-8V30M26 44v14c0 4 11 8 24 8s24-4 24-8V44M26 58v12c0 4 11 8 24 8s24-4 24-8V58"/>'],
+  [/./, '<path d="M18 76h64"/><path d="M24 64 42 46l12 10 24-28"/><path d="M66 28h12v12"/>']
+];
+function headline(a, avoid) {
+  const h = hashStr(a.slug); let pi = h % PALETTES.length; if (pi === avoid) pi = (pi + 5) % PALETTES.length;
+  const P = PALETTES[pi], alt = (h >> 4) % 3;
+  const icon = ICONS.find(([re]) => re.test((a.slug || "") + " " + (a.title || "")))[1];
+  let t = String(a.cardTitle || a.title || "").replace(/\s*\([^)]*\)\s*$/, "").replace(/\?$/, "?");
+  const len = t.length, fs = len > 70 ? 66 : len > 55 ? 76 : len > 40 ? 88 : 100;
+  const kicker = esc((a.cardKicker || SECTION_LABEL[a.section] || "ETF 101").toUpperCase());
+  const deco = alt === 0
+    ? `<div class="ring" style="right:-120px;top:-120px;width:560px;height:560px"></div><div class="ring" style="right:-40px;top:-40px;width:400px;height:400px"></div>`
+    : alt === 1
+      ? `<div class="grid"></div>`
+      : `<div class="bar" style="left:0;top:0;width:14px;height:630px"></div><div class="ring" style="left:760px;top:300px;width:620px;height:620px"></div>`;
+  const css = `body{background:linear-gradient(${120 + (h % 60)}deg,${P[0]} 0%,${P[1]} 140%);color:#fff}
+.ring{position:absolute;border-radius:50%;border:2px solid ${P[2]};opacity:.22}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:linear-gradient(120deg,transparent 30%,#000);mask-image:linear-gradient(120deg,transparent 30%,#000)}
+.bar{position:absolute;background:${P[2]}}
+.k{position:absolute;left:72px;top:70px;font-weight:900;font-size:24px;letter-spacing:.18em;color:${P[2]}}
+.k:before{content:"";display:inline-block;width:46px;height:4px;background:${P[2]};vertical-align:6px;margin-right:16px;border-radius:2px}
+.h{position:absolute;left:68px;right:90px;top:128px;font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:${fs}px;line-height:1.08;letter-spacing:-.015em;text-shadow:0 6px 30px rgba(0,0,0,.35)}`;
+  const css2 = `.ic{position:absolute;right:72px;bottom:56px;width:190px;height:190px;display:flex;align-items:center;justify-content:center;border-radius:40px}
+.ic svg{width:120px;height:120px;fill:none;stroke:${P[2]};stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.h{right:300px}`;
+  const html = doc(css + css2, `${fx([[P[2], 1000, 520, 280, .30], [P[1], 220, 600, 260, .45]])}${deco}<div class="k">${kicker}</div><div class="h">${esc(t)}</div><div class="ic glass"><svg viewBox="0 0 100 100">${icon}</svg></div>`);
+  return { html, pi };
+}
+
 /* Pick a template for an article. Returns {kind, html} or null (keep the old cover). */
-export function cardFor(a, ALL) {
+export function headlineCard(a, avoid) { const r = headline(a, avoid); return { kind: "headline", html: r.html, pi: r.pi }; }
+export function cardFor(a, ALL, avoid) {
   if (!(CARD_SLUGS === "all" || CARD_SLUGS.includes(a.slug))) return null;
   const tk = (a.tickers || []).map(t => ALL[t]).filter(Boolean);
+  // Explainers tagged with one stand-in fund (e.g. VOO on a taxes or estate story) get a headline
+  // card instead of that fund's numbers, so they don't all share the same image.
+  if (a.card === "headline" || (!a.card && tk.length <= 1 && !(a.tickers || []).some(t => a.slug.includes(String(t).toLowerCase()))))
+    return headlineCard(a, avoid);
   if (!tk.length) return null;
   const growth = a.section === "growth";
   const kind = a.card || (
