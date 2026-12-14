@@ -2344,16 +2344,16 @@
    "keyword": "what happens to my etf if vanguard fails",
    "title": "What Happens to Your ETFs If Vanguard or Your Broker Fails?",
    "tickers": [
-    "VOO",
-    "VTI",
-    "BND"
+    "VOO"
    ],
    "section": "learn",
    "type": "guide",
    "angle": "Clarify that fund assets are held separately with a custodian and are not part of the sponsor's balance sheet, and that broker failure is covered by SIPC (up to $500,000), which does not cover market losses. Lay out the sequence of events in a fund-company failure vs. a brokerage failure, with a short checklist for spreading risk.",
    "source": "autocomplete",
    "found": "2026-11-21",
-   "status": "pending"
+   "status": "published",
+   "date": "2026-12-14",
+   "words": 2042
   },
   {
    "slug": "etf-bid-ask-spread",
