@@ -12,10 +12,10 @@
   "rendered": "2026-12-08"
  },
  "how-much-does-100-000-in-schd-pay": {
-  "hash": "65269b192c",
+  "hash": "25a507aaeb",
   "kind": "income",
   "style": 3,
-  "rendered": "2026-11-13"
+  "rendered": "2026-12-14"
  },
  "best-growth-etfs": {
   "hash": "47a355a4c2",
@@ -78,10 +78,10 @@
   "rendered": "2026-12-08"
  },
  "voo-vs-qqq": {
-  "hash": "547a99426a",
-  "kind": "vs",
+  "hash": "7f6838e02c",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-08"
+  "rendered": "2026-12-14"
  },
  "qdte-vs-xdte": {
   "hash": "867b6a1854",
@@ -108,10 +108,10 @@
   "rendered": "2026-12-08"
  },
  "how-much-do-i-need-in-schd-to-make-1000-a-month": {
-  "hash": "9c2910b290",
+  "hash": "d287f23408",
   "kind": "need",
   "style": 3,
-  "rendered": "2026-11-13"
+  "rendered": "2026-12-14"
  },
  "schd-etf-dividend-yield-total-return": {
   "hash": "bf22f7f073",
@@ -258,16 +258,16 @@
   "rendered": "2026-12-13"
  },
  "how-do-etf-dividends-work": {
-  "hash": "0d3102d237",
-  "kind": "bars",
+  "hash": "6b9d98ebe1",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-08"
+  "rendered": "2026-12-14"
  },
  "how-many-etfs-should-i-have-in-my-roth-ira": {
-  "hash": "3302b4c719",
-  "kind": "single",
+  "hash": "8fba194b82",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-08"
+  "rendered": "2026-12-14"
  },
  "bucket-strategy-retirement-withdrawals": {
   "hash": "f1f917d55a",
@@ -276,16 +276,16 @@
   "rendered": "2026-12-09"
  },
  "can-i-sell-my-etf-after-market-close": {
-  "hash": "274dd3a6fa",
-  "kind": "vs",
+  "hash": "117d4d2510",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-10"
+  "rendered": "2026-12-14"
  },
  "how-much-can-you-safely-withdraw-from-your-retirement-portfolio": {
-  "hash": "c1f610b821",
-  "kind": "income",
+  "hash": "f638371b5f",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-08"
+  "rendered": "2026-12-14"
  },
  "how-long-does-it-take-for-an-etf-to-settle": {
   "hash": "8f9e985944",
@@ -294,22 +294,22 @@
   "rendered": "2026-12-13"
  },
  "investing-a-lump-sum-for-monthly-income": {
-  "hash": "f1f917d55a",
-  "kind": "bars",
+  "hash": "aa946b2401",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-08"
+  "rendered": "2026-12-14"
  },
  "do-you-pay-taxes-on-etfs-every-year": {
-  "hash": "f1f917d55a",
-  "kind": "bars",
+  "hash": "a2bc8c1b2b",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-09"
+  "rendered": "2026-12-14"
  },
  "how-to-invest-100k-for-10-years": {
-  "hash": "f56a1e864b",
-  "kind": "vs",
+  "hash": "e6c76a13c1",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-10"
+  "rendered": "2026-12-14"
  },
  "how-do-you-get-paid-dividends": {
   "hash": "102f9bd436",
@@ -318,58 +318,58 @@
   "rendered": "2026-12-11"
  },
  "etf-vs-index-fund-for-taxable-account": {
-  "hash": "68c87035a1",
-  "kind": "single",
+  "hash": "f3247e5c6a",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-11"
+  "rendered": "2026-12-14"
  },
  "compare-etf-holdings-overlap": {
-  "hash": "00737d08f3",
-  "kind": "vs",
+  "hash": "086440b655",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-12"
+  "rendered": "2026-12-14"
  },
  "treasury-etf-vs-high-yield-savings": {
-  "hash": "0d5ffd56d4",
-  "kind": "single",
+  "hash": "4153e1c58e",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-08"
+  "rendered": "2026-12-14"
  },
  "does-wash-sale-rule-apply-to-etfs": {
-  "hash": "5775b3b29b",
-  "kind": "single",
+  "hash": "dc0e3df8bc",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-08"
+  "rendered": "2026-12-14"
  },
  "how-to-invest-for-my-child-s-future": {
-  "hash": "3302b4c719",
-  "kind": "single",
+  "hash": "8f288c1955",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-08"
+  "rendered": "2026-12-14"
  },
  "bond-etf-when-interest-rates-fall": {
-  "hash": "0d5ffd56d4",
-  "kind": "single",
+  "hash": "8c512c6757",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-08"
+  "rendered": "2026-12-14"
  },
  "etf-trading-at-premium-to-nav": {
-  "hash": "f56a1e864b",
-  "kind": "vs",
+  "hash": "3de623c9dd",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-10"
+  "rendered": "2026-12-14"
  },
  "can-you-lose-money-in-index-funds": {
-  "hash": "274dd3a6fa",
-  "kind": "vs",
+  "hash": "d85689f7f5",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-11"
+  "rendered": "2026-12-14"
  },
  "how-to-pay-less-tax-on-dividends": {
-  "hash": "189e7efa61",
-  "kind": "bars",
+  "hash": "0bc0a32d96",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-12"
+  "rendered": "2026-12-14"
  },
  "can-an-etf-go-to-zero": {
   "hash": "75ee057cb5",
@@ -378,58 +378,58 @@
   "rendered": "2026-12-13"
  },
  "fractional-shares-etf": {
-  "hash": "547a99426a",
-  "kind": "vs",
+  "hash": "82be855f8d",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-08"
+  "rendered": "2026-12-14"
  },
  "rmd-from-etf": {
-  "hash": "dc1fd6184b",
-  "kind": "vs",
+  "hash": "44ce0c6408",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-08"
+  "rendered": "2026-12-14"
  },
  "can-you-automatically-buy-etfs": {
-  "hash": "68c87035a1",
-  "kind": "single",
+  "hash": "af690b7009",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-10"
+  "rendered": "2026-12-14"
  },
  "how-to-withdraw-from-portfolio": {
-  "hash": "0d5ffd56d4",
-  "kind": "single",
+  "hash": "6b37703e98",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-04"
+  "rendered": "2026-12-14"
  },
  "how-do-etfs-avoid-capital-gains": {
-  "hash": "87bb3cffb1",
-  "kind": "vs",
+  "hash": "29108ed0a9",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-12"
+  "rendered": "2026-12-14"
  },
  "market-vs-limit-order-for-etf": {
-  "hash": "dc1fd6184b",
-  "kind": "vs",
+  "hash": "af07ca7300",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-08"
+  "rendered": "2026-12-14"
  },
  "cost-basis-for-etf": {
-  "hash": "ce05a851ba",
-  "kind": "vs",
+  "hash": "424f8d8f2c",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-08"
+  "rendered": "2026-12-14"
  },
  "how-to-transfer-etf-to-another-person": {
-  "hash": "5775b3b29b",
-  "kind": "single",
+  "hash": "e71720993f",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-09"
+  "rendered": "2026-12-14"
  },
  "how-to-transfer-etf-from-one-broker-to-another": {
-  "hash": "664ca45b44",
-  "kind": "vs",
+  "hash": "04b53a9f35",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-10"
+  "rendered": "2026-12-14"
  },
  "best-cybersecurity-etfs": {
   "hash": "1d61776ddc",
@@ -438,38 +438,92 @@
   "rendered": "2026-12-12"
  },
  "can-you-buy-etf-in-hsa": {
-  "hash": "c70daf7050",
-  "kind": "single",
+  "hash": "ee0be5ae82",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-13"
+  "rendered": "2026-12-14"
  },
  "etf-in-401k-plans": {
-  "hash": "5775b3b29b",
-  "kind": "single",
+  "hash": "2011c6fc46",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-08"
+  "rendered": "2026-12-14"
  },
  "tax-loss-harvesting-etf": {
-  "hash": "5542d9d61f",
-  "kind": "single",
+  "hash": "6761426e1e",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-10"
+  "rendered": "2026-12-14"
  },
  "how-to-sell-etf-without-paying-taxes": {
-  "hash": "c70daf7050",
-  "kind": "single",
+  "hash": "fa46a34227",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-12"
+  "rendered": "2026-12-14"
  },
  "what-happens-to-my-etf-when-i-die": {
-  "hash": "c70daf7050",
-  "kind": "single",
+  "hash": "285a09725d",
+  "kind": "headline",
   "style": 3,
-  "rendered": "2026-12-13"
+  "rendered": "2026-12-14"
  },
  "what-happens-to-my-etf-if-vanguard-fails": {
-  "hash": "c70daf7050",
-  "kind": "single",
+  "hash": "e9124bf887",
+  "kind": "headline",
+  "style": 3,
+  "rendered": "2026-12-14"
+ },
+ "how-often-to-rebalance-etf-portfolio": {
+  "hash": "32a9706d16",
+  "kind": "headline",
+  "style": 3,
+  "rendered": "2026-12-14"
+ },
+ "three-fund-portfolio-for-30-year-old": {
+  "hash": "9104affc58",
+  "kind": "headline",
+  "style": 3,
+  "rendered": "2026-12-14"
+ },
+ "what-happens-to-my-etf-if-it-closes": {
+  "hash": "5eb834d2b5",
+  "kind": "headline",
+  "style": 3,
+  "rendered": "2026-12-14"
+ },
+ "target-date-fund-vs-etf": {
+  "hash": "215bfc8021",
+  "kind": "headline",
+  "style": 3,
+  "rendered": "2026-12-14"
+ },
+ "what-happens-to-bond-index-funds-when-interest-rates-drop": {
+  "hash": "1f42112faf",
+  "kind": "headline",
+  "style": 3,
+  "rendered": "2026-12-14"
+ },
+ "how-to-invest-a-large-sum-of-money-for-retirement": {
+  "hash": "5d3347e4f2",
+  "kind": "headline",
+  "style": 3,
+  "rendered": "2026-12-14"
+ },
+ "how-to-invest-in-index-funds-for-long-term": {
+  "hash": "d58fbd0e29",
+  "kind": "headline",
+  "style": 3,
+  "rendered": "2026-12-14"
+ },
+ "how-to-invest-in-index-funds-for-roth-ira": {
+  "hash": "78a820392b",
+  "kind": "headline",
+  "style": 3,
+  "rendered": "2026-12-14"
+ },
+ "how-to-invest-in-index-funds-without-demat-account": {
+  "hash": "dd36110dc8",
+  "kind": "headline",
   "style": 3,
   "rendered": "2026-12-14"
  }
