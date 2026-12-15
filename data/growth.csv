@@ -1,7 +1,7 @@
 Symbol,Name,AUM ,Total Returns,Votes,Price
 VUG,Vanguard Growth ETF,$211.61B,1109%,,$77.15
-IWF,iShares Russell 1000 Growth ETF,$114.43B,625%,,$105.39
-IVW,iShares S&P 500 Growth ETF,$69.64B,741%,,$120.48
+IWF,iShares Russell 1000 Growth ETF,$114.43B,625%,,$105.25
+IVW,iShares S&P 500 Growth ETF,$69.64B,741%,,$120.32
 SCHG,Schwab U.S. Large-Cap Growth ETF,$58.12B,1052%,,$31.23
 SPYG,State Street SPDR Portfolio S&P 500 Growth ETF,$50.68B,480%,,$104.34
 VONG,Vanguard Russell 1000 Growth ETF,$42.83B,920%,,$108.50
@@ -9,21 +9,21 @@ MGK,Vanguard Mega Cap Growth ETF,$31.13B,870%,,$78.51
 IUSG,iShares Core S&P U.S. Growth ETF,$31.53B,594%,,$165.14
 VOOG,Vanguard S&P 500 Growth ETF,$25.06B,961%,,$72.43
 VBK,Vanguard Small-Cap Growth ETF,$22.18B,661%,,$315.67
-IWP,iShares Russell Mid-Cap Growth ETF,$18.41B,1581%,,$125.35
+IWP,iShares Russell Mid-Cap Growth ETF,$18.41B,1581%,,$125.18
 CGGR,Capital Group Growth ETF,$25.97B,86%,,$44.32
 VOT,Vanguard Mid-Cap Growth ETF,$18.92B,541%,,$279.32
-IWY,iShares Russell Top 200 Growth ETF,$13.76B,1141%,,$248.18
-IWO,iShares Russell 2000 Growth ETF,$13.71B,436%,,$336.33
-EFG,iShares MSCI EAFE Growth ETF,$14.21B,220%,,$37.11
-IJK,iShares S&P Mid-Cap 400 Growth ETF,$10.54B,717%,,$105.66
+IWY,iShares Russell Top 200 Growth ETF,$13.76B,1141%,,$247.85
+IWO,iShares Russell 2000 Growth ETF,$13.71B,436%,,$335.75
+EFG,iShares MSCI EAFE Growth ETF,$14.21B,220%,,$36.92
+IJK,iShares S&P Mid-Cap 400 Growth ETF,$10.54B,717%,,$105.42
 CGGO,Capital Group Global Growth Equity ETF,$11.97B,58%,,$36.05
-JGRO,JPMorgan Active Growth ETF,$9.18B,71%,,$82.32
+JGRO,JPMorgan Active Growth ETF,$9.18B,71%,,$82.11
 IJT,iShares S&P Small-Cap 600 Growth ETF,$7.42B,906%,,$157.61
 FBCG,Fidelity Blue Chip Growth ETF,$7.06B,173%,,$52.91
 FELG,Fidelity Enhanced Large Cap Growth ETF,$5.09B,55%,,$37.60
 SLYG,State Street SPDR S&P 600 Small Cap Growth ETF,$4.64B,486%,,$105.24
-IMCG,iShares Morningstar Mid-Cap Growth ETF,$4.09B,940%,,$89.70
-ILCG,iShares Morningstar Growth ETF,$2.85B,909%,,$98.85
+IMCG,iShares Morningstar Mid-Cap Growth ETF,$4.09B,940%,,$89.47
+ILCG,iShares Morningstar Growth ETF,$2.85B,909%,,$98.66
 MDYG,State Street SPDR S&P 400 Mid Cap Growth ETF,$2.83B,625%,,$100.84
 COWG,Pacer US Large Cap Cash Cows Growth Leaders ETF,$2.29B,94%,,$37.26
 NULG,Nuveen ESG Large-Cap Growth ETF,$2.73B,359%,,$97.54
@@ -34,13 +34,13 @@ RPG,Invesco S&P 500 Pure Growth ETF,$1.66B,737%,,$49.13
 PWB,Invesco Large Cap Growth ETF,$2.57B,948%,,$137.17
 IVOG,Vanguard S&P Mid-Cap 400 Growth ETF,$1.65B,504%,,$131.78
 FTGS,First Trust Growth Strength ETF,$1.24B,81%,,$35.59
-GARP,iShares MSCI USA Quality GARP ETF,$3.61B,207%,,$71.04
+GARP,iShares MSCI USA Quality GARP ETF,$3.61B,207%,,$70.97
 VTWG,Vanguard Russell 2000 Growth ETF,$1.41B,440%,,$245.63
 FTC,First Trust Large Cap Growth AlphaDEX Fund,$1.25B,501%,,$160.58
 WINN,Harbor Long-Term Growers ETF,$1.19B,68%,,$30.37
 TGRT,T. Rowe Price Growth ETF,$1.64B,63%,,$39.98
 FYC,First Trust Small Cap Growth AlphaDEX Fund,$1.37B,453%,,$108.70
-ISCG,iShares Morningstar Small-Cap Growth ETF,$980.64M,580%,,$58.47
+ISCG,iShares Morningstar Small-Cap Growth ETF,$980.64M,580%,,$58.35
 VIOG,Vanguard S&P Small-Cap 600 Growth ETF,$1.05B,538%,,$135.62
 TGRW,T. Rowe Price Growth Stock ETF,$1.06B,65%,,$40.62
 JSMD,Janus Henderson Small/Mid Cap Growth Alpha ETF,$1.10B,265%,,$86.26
@@ -58,7 +58,7 @@ FAD,First Trust Multi Cap Growth AlphaDEX Fund,$585.86M,515%,,$168.17
 LRGE,ClearBridge Large Cap Growth Select ETF,$344.46M,232%,,$78.56
 FLCG,Federated Hermes MDT Large Cap Growth ETF,$872.52M,22%,,$29.85
 GGUS,Marketbeta Russell 1000 Growth Equity ETF,$560.44M,49%,,$58.02
-JIG,JPMorgan International Growth ETF,$552.58M,60%,,$75.36
+JIG,JPMorgan International Growth ETF,$552.58M,60%,,$73.53
 NUMG,Nuveen ESG Mid-Cap Growth ETF,$299.19M,117%,,$42.42
 TMFG,Motley Fool Global Opportunities ETF,$318.89M,13%,,$28.93
 FDG,American Century Focused Dynamic Growth ETF,$383.63M,194%,,$110.85
@@ -72,7 +72,7 @@ CNEQ,Alger Concentrated Equity ETF,$1.01B,72%,,$33.74
 FFOG,Franklin Focused Growth ETF FOCUSED GROWTH ETF,$378.86M,69%,,$42.32
 BLGR,Bluemonte Large Cap Growth ETF,$281.02M,15%,,$28.28
 BCHP,Principal Focused Blue Chip ETF,$225.71M,43%,,$35.29
-MFSG,MFS Active Growth ETF,$432.12M,6%,,$26.34
+MFSG,MFS Active Growth ETF,$432.12M,6%,,$26.31
 HFGO,Hartford Large Cap Growth ETF,$160.87M,27%,,$24.32
 MTRA,Invesco International Growth Focus ETF,$122.43M,-3%,,$24.11
 GLRY,Inspire Growth ETF,$152.73M,51%,,$35.13
@@ -97,7 +97,7 @@ VOO,Vanguard S&P 500 ETF,"$1,072.34B",763%,,$641.02
 VGT,Vanguard Information Technology ETF,$131.35B,1944%,,$99.86
 FTEC,Fidelity MSCI Information Technology Index ,$18.72B,1010%,,$238.32
 FNDX,Schwab Fundamental U.S. Large Company ETF,$28.19B,392%,,$30.55
-EEM,iShares MSCI Emerging Markets ETF,$27.34B,708%,,$56.46
+EEM,iShares MSCI Emerging Markets ETF,$27.34B,708%,,$55.68
 VEU,Vanguard FTSE All-World ex-US Index Fund,$66.01B,158%,,$75.74
 TQQQ,ProShares UltraPro QQQ ,$29.38B,23132%,,$44.06
 ARKK,ARK Innovation ETF,$5.54B,284%,,$69.12
