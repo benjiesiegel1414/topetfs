@@ -1,0 +1,122 @@
+<!--meta
+{"title":"ETF Bid-Ask Spread: How to See It and What It Really Costs You","short":"Bid-ask spread","seoTitle":"ETF Bid-Ask Spread: How to Read It and What It Costs","dek":"ETF bid-ask spread explained: how to read the bid and ask on your broker quote, what it costs on a $10,000 trade, and how to pay less with limit orders.","section":"learn","date":"2026-12-15","time":"08","read":11,"art":"bars","tickers":["VOO"],"coverLabel":"Learn  ·  Trading Costs","keyNumbers":[["VOO fee","{{live:VOO:er:pct2}}"],["VOO assets","{{live:VOO:aum:aum}}"]],"keyword":"etf bid ask spread","type":"guide","auto":true}
+-->
+<div class="takeaways"><h2>The short version</h2><ul><li>The bid is the highest price a buyer will pay right now, the ask is the lowest price a seller will accept, and the gap between them is the spread. You pay it every time you trade at the market price.</li><li>On a huge, heavily traded fund like {{tkr:VOO}}, the spread on a $10,000 trade is usually pocket change. On a thinly traded niche ETF it can run into the tens of dollars, or more.</li><li>You control most of this: use limit orders, skip the first and last minutes of the trading day, and check the spread before you click buy.</li></ul></div>
+
+<p class="lede">The bid-ask spread is the difference between the price buyers are offering (the bid) and the price sellers are asking (the ask), and it is a real cost you pay on every ETF trade you make at market price. For a big fund it can be a rounding error. For a small, thinly traded fund it can cost more than a full year of the fund's expense ratio.</p>
+
+<p>Let's walk through how to read it on your broker's screen, what it costs in dollars, and how to keep it small.</p>
+
+<h2>Bid, ask and spread in plain English</h2>
+
+<p>An ETF trades on an exchange like a stock. That means there is always a live auction going on. Some people want to buy and say what they will pay. Others want to sell and say what they want.</p>
+
+<ul><li><strong>Bid:</strong> the highest price any buyer is currently offering. This is the price you get if you sell right now at market.</li><li><strong>Ask (or offer):</strong> the lowest price any seller is currently accepting. This is the price you pay if you buy right now at market.</li><li><strong>Spread:</strong> the ask minus the bid. It is the gap you cross when you buy and then sell.</li></ul>
+
+<p>The ask is always at or above the bid. If you buy at the ask and sell a moment later at the bid, with nothing else changing, you lose the spread. That is the cost of getting in and out.</p>
+
+<p>Who is on the other side? Often it is a market maker, a firm paid to post both a bid and an ask all day. The spread is how they earn a living for taking on the risk of holding inventory. A tighter spread usually means more competition and more trading activity.</p>
+
+<h2>How to see the spread on your broker quote</h2>
+
+<p>Every major broker shows it, though the layout differs. Here is the general process. Exact screens vary by broker, so treat this as a map, not a manual.</p>
+
+<ol><li><strong>Pull up the ticker's quote page</strong> or the order ticket for the ETF you are looking at.</li><li><strong>Find the Bid and Ask lines.</strong> They are usually near the last price. Some brokers show them as two numbers side by side, like 24.80 x 25.00.</li><li><strong>Look for the size.</strong> Many quotes show how many shares (or hundreds of shares) are available at each price, such as 300 x 500. That tells you how deep the market is at the top price.</li><li><strong>Subtract bid from ask.</strong> That is your spread in dollars per share.</li><li><strong>Convert it to a percent.</strong> Divide the spread by the ask price. A 20 cent spread on a $25 fund is 0.80%. A 1 cent spread on a $600 fund is under 0.002%.</li><li><strong>Check it again right before you trade.</strong> Quotes move. A spread you saw ten minutes ago may not be the spread you get now.</li></ol>
+
+<p>The percent is the number that matters. A 5 cent spread sounds tiny, but on a $10 fund that is 0.50%. A 5 cent spread on a $500 fund is 0.01%. Dollars per share can fool you. Percent of price does not.</p>
+
+<h2>Worked example: $10,000 in a tight ETF vs. a niche ETF</h2>
+
+<p>Here is a side by side. <strong>These quotes are hypothetical assumptions for illustration.</strong> They are not live prices or live spreads, so look at your own broker for the real ones. I'm using a one cent spread for the large fund because that is the smallest increment most ETFs quote in, and very large, very liquid funds like {{tkr:VOO}} often trade at or near it. The niche fund is an invented, thinly traded ETF.</p>
+
+<table><thead><tr><th>Item</th><th>Large liquid ETF</th><th>Thin niche ETF</th></tr></thead><tbody><tr><td>Bid</td><td>$600.00</td><td>$24.80</td></tr><tr><td>Ask</td><td>$600.01</td><td>$25.00</td></tr><tr><td>Spread per share</td><td>$0.01</td><td>$0.20</td></tr><tr><td>Spread as % of ask</td><td>about 0.002%</td><td>0.80%</td></tr><tr><td>Shares for about $10,000</td><td>about 16.66</td><td>400</td></tr><tr><td>Round-trip cost at market</td><td>about $0.17</td><td>$80</td></tr></tbody></table>
+
+<p>The round-trip cost is the spread times the number of shares, assuming you buy at the ask, sell at the bid, and the price does not move in between. On the large fund that is about 17 cents. On the niche fund it is $80, or 0.80% of your $10,000.</p>
+
+<p>Now compare that to the expense ratio, which is the yearly fee a fund charges. {{tkr:VOO}} charges {{live:VOO:er:pct2}}, which works out to about $3 a year on $10,000. The $80 spread on the niche trade is like paying a 0.80% fee up front, before the fund has done anything for you. If you plan to hold for years, that one-time cost is spread out. If you trade in and out a few times a year, it adds up fast.</p>
+
+<p>For more on how the yearly fee compounds, see <a href="/articles/expense-ratio-math">the expense ratio math guide</a>. Spread and expense ratio are two different costs, and you should look at both.</p>
+
+<h2>Why some ETF spreads are wide</h2>
+
+<p>A few things tend to widen the spread:</p>
+
+<ul><li><strong>Low trading volume.</strong> Fewer buyers and sellers means fewer people competing to quote tight prices. Small funds with little daily volume often have wider spreads.</li><li><strong>Hard-to-trade holdings.</strong> A fund that holds less liquid things, like certain bonds, small foreign stocks or niche markets, is harder and riskier for market makers to hedge, so they quote wider.</li><li><strong>Underlying market closed.</strong> If a fund holds foreign stocks and those exchanges are closed while the US market is open, market makers are guessing at the fund's true value. Spreads can widen.</li><li><strong>Volatile moments.</strong> When markets are moving fast, market makers protect themselves by widening quotes.</li><li><strong>Low share price.</strong> The minimum price increment is a bigger slice of a cheaper share, so the spread in percent terms can be larger.</li></ul>
+
+<p>Size of the fund matters too, but it is not a perfect shortcut. A fund can have large assets and still trade a little thin on a given day. Trading volume and the live quote tell you more than assets alone. For context, {{tkr:VOO}} has {{live:VOO:aum:aum}} in assets, which is part of why it is so heavily traded. I'm not saying every big fund has a tight spread, only that it helps.</p>
+
+<p>Closely related is how an ETF's market price compares to the value of what it holds. If you see a price that looks off, read <a href="/articles/etf-trading-at-premium-to-nav">ETF trading at a premium to NAV</a>.</p>
+
+<h2>How to pay less: practical tips</h2>
+
+<h3>Use limit orders, not market orders</h3>
+
+<p>A market order says "fill me now at whatever is available." You will pay the ask when buying and get the bid when selling. A limit order says "fill me only at this price or better." You set the most you will pay (or the least you will accept).</p>
+
+<p>In the niche example, the bid is $24.80 and the ask is $25.00. If you place a buy limit at $24.90, the midpoint, and it fills, you saved $0.10 a share, or $40 on 400 shares. It may not fill right away. That is the trade-off: a better price in exchange for no guarantee of execution. Some people start at the midpoint and nudge the limit a penny or two toward the ask if nothing happens.</p>
+
+<h3>Avoid the first and last minutes of the session</h3>
+
+<p>Right after the opening bell, quotes are still settling after overnight news, and spreads are often wider than they will be an hour later. Many investors wait 15 to 30 minutes after the open. The last minutes before the close can also be busy and jumpy. If your trade is not urgent, the middle of the day is often calmer. This is a tendency, not a rule, so check the live spread.</p>
+
+<h3>Avoid trading when the underlying market is closed</h3>
+
+<p>For ETFs holding foreign stocks, the best time is usually when both the US market and the foreign markets are open. Overlap hours are where market makers can price the fund most accurately.</p>
+
+<h3>Do not trade in extended hours without a reason</h3>
+
+<p>Before the open and after the close, volume is thin and spreads can be much wider. I covered this in <a href="/articles/can-i-sell-my-etf-after-market-close">what actually happens when you sell an ETF after the close</a>.</p>
+
+<h3>Check the size, and break up very large orders</h3>
+
+<p>The quoted bid and ask only apply to the number of shares shown. If you want to buy more than what is displayed at the ask, part of your order may fill at higher prices. For typical retail amounts in popular ETFs this rarely matters. For thin funds it can.</p>
+
+<h3>Pick a more liquid fund when you have a choice</h3>
+
+<p>If two funds track nearly the same thing, compare their spreads and volume along with fees. You can use the <a href="/screener">ETF screener</a> to compare funds on cost and size. Just remember the live quote on trading day is what you actually pay.</p>
+
+<h2>Common mistakes</h2>
+
+<ul><li><strong>Using market orders on thin ETFs.</strong> This is the most expensive habit. You hand over the full spread, and in fast markets the fill can be worse than the quote you saw.</li><li><strong>Judging by the last price.</strong> The last trade price is just the last time a buyer and seller met. It may be stale. The bid and ask are the current prices.</li><li><strong>Looking only at cents.</strong> Always convert the spread to a percent of price.</li><li><strong>Ignoring the spread because the fee is low.</strong> A fund with a low expense ratio can still be costly to trade if the spread is wide.</li><li><strong>Panic selling at the open.</strong> When markets gap, spreads widen at exactly the moment you are most tempted to hit sell at market. A limit order protects you.</li><li><strong>Overtrading.</strong> Every round trip costs the spread. Frequent trading in a wide-spread fund quietly eats returns.</li></ul>
+
+<h2>Edge cases worth knowing</h2>
+
+<ul><li><strong>Leveraged and niche funds.</strong> Funds like {{tkr:TQQQ}} are built for short-term trading and can have heavy volume, but always check the live quote rather than assuming. Heavily traded does not automatically mean tight in percent terms, and these products carry other risks beyond the spread.</li><li><strong>Short-term Treasury funds.</strong> A fund like {{tkr:SGOV}} holds very short-term Treasuries, so the underlying is easy to value. Still, look at the actual quote, because the price barely moves, so even a penny spread is meaningful in percent terms.</li><li><strong>Long-term holders.</strong> If you buy once and hold for 20 years, the spread is a one-time cost on entry and another on exit. It matters less than the expense ratio. If you buy every month, you pay it every month.</li><li><strong>Taxable accounts.</strong> The spread is not a separate tax item, but it affects your cost basis and sale proceeds. See <a href="/articles/cost-basis-for-etf">how to find your ETF cost basis</a>.</li><li><strong>Mutual funds.</strong> Traditional mutual funds are priced once a day with no bid and ask. The spread is an ETF-specific cost.</li></ul>
+
+<h2>Quick checklist before you place an ETF trade</h2>
+
+<ol><li>Open the quote and write down the bid and ask.</li><li>Subtract to get the spread, then divide by the ask to get a percent.</li><li>Check that trading volume is active today, not just in general.</li><li>Avoid the first 15 to 30 minutes and the last few minutes unless you have a reason.</li><li>Use a limit order, often near the midpoint to start.</li><li>For foreign funds, trade when the underlying markets are open if you can.</li><li>After the fill, confirm the price you got and note it for your records.</li></ol>
+
+<section class="faq"><h2>FAQ</h2>
+
+<h3>What is a good bid-ask spread for an ETF?</h3>
+
+<p>There is no single number, but tighter is better. The most heavily traded ETFs often trade within a penny or a few cents. As a rough habit, I get cautious when the spread is a meaningful fraction of a percent of the price, because that is when it starts to rival a year of fund fees.</p>
+
+<h3>Do I pay the bid-ask spread on top of commissions?</h3>
+
+<p>Yes, they are separate. Many brokers charge no commission on ETF trades, but the spread is built into the price you get, so it is still a cost. Check your broker's fee page for the current details.</p>
+
+<h3>Is the bid-ask spread included in the expense ratio?</h3>
+
+<p>No. The expense ratio is the yearly fee taken from the fund's assets. The spread is a trading cost you pay when you buy or sell. They are two separate costs.</p>
+
+<h3>Should I always use a limit order for ETFs?</h3>
+
+<p>For most people, yes, especially on thinly traded funds or in volatile markets. A limit order caps the price you pay or the price you accept. The trade-off is that it might not fill if the market moves away from your price.</p>
+
+<h3>Why is the spread wider at the open?</h3>
+
+<p>Prices are still adjusting to overnight news and market makers are cautious until trading settles. That tends to make spreads wider in the first minutes. Waiting a bit often gives you a tighter quote, though it is not guaranteed.</p>
+
+<h3>Does the spread matter if I only buy and hold?</h3>
+
+<p>It matters less, since you only pay it when you buy and when you eventually sell. It still adds up if you keep adding money often into a wide-spread fund. It is worth a quick look before every purchase.</p>
+
+</section>
+
+<h2>Benjie's bottom line</h2>
+
+<p>The spread is one of those costs that never shows up on a statement, so most people never notice it. On a big, liquid fund the cost on a $10,000 trade can be less than a dollar. On a thinly traded niche fund, my hypothetical example showed $80 in a single round trip. That is a big deal if you trade often.</p>
+
+<p>Before you trade, look at the bid and ask, work out the percent, and use a limit order. That one habit handles most of it. If you want to compare funds on cost and size, try the <a href="/screener">screener</a> or the <a href="/tools">calculators</a>, and if you are building a growth portfolio, <a href="https://growthetfs.com/">GrowthETFs.com</a> is a good place to look around. This is not a buy or sell signal, and the numbers above are illustrations, so check live quotes and your own situation, and talk to a tax professional where taxes are involved.</p>

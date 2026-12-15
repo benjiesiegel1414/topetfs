@@ -2360,16 +2360,16 @@
    "keyword": "etf bid ask spread",
    "title": "ETF Bid-Ask Spread: How to See It and What It Really Costs You",
    "tickers": [
-    "VOO",
-    "SPY",
-    "VTI"
+    "VOO"
    ],
    "section": "learn",
    "type": "guide",
    "angle": "Explain bid, ask and spread, and how to read them on a broker quote. Work out the round-trip cost of buying and selling $10,000 of a tight-spread ETF like VOO vs. a thinly traded niche ETF, and give tips such as avoiding the open and close and using limit orders.",
    "source": "autocomplete",
    "found": "2026-11-21",
-   "status": "pending"
+   "status": "published",
+   "date": "2026-12-15",
+   "words": 2442
   },
   {
    "slug": "fractional-shares-etf",
