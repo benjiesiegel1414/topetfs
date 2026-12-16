@@ -2645,7 +2645,9 @@
    "angle": "Answer the question directly at the top, then walk through a worked example step by step, common mistakes, and a short checklist.",
    "source": "autocomplete",
    "found": "2026-12-15",
-   "status": "pending"
+   "status": "published",
+   "date": "2026-12-16",
+   "words": 1923
   },
   {
    "slug": "how-to-invest-in-the-s-p-500-index-fund-on-robinhood",
