@@ -2,6 +2,11 @@
 // Source order: Nasdaq.com dividend history (has pay, record and declaration dates),
 // then Yahoo Finance for funds Nasdaq does not cover (NYSE Arca and Cboe listings).
 // Anything that fails keeps its previous snapshot, so a bad day never wipes history.
+// On top of that, two fresher sources are layered in (they win on amounts and add payouts the feeds lack):
+//   1. Issuer sites that post each payout the day it is declared (NEOS so far; add more in ISSUERS).
+//   2. data/declared-dividends.json: payouts added by hand from an issuer announcement.
+// Feeds like Yahoo only show a payout on or after the ex-date and round the amount, so these keep
+// every site that reads data/dividends.json current on declaration day.
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -62,6 +67,53 @@ async function fromYahoo(t) {
   if (!d) return null;
   const out = Object.values(d).map(x => [new Date(x.date * 1000).toISOString().slice(0, 10), x.amount > 0 ? +(+x.amount).toFixed(6) : null]).filter(x => x[1]);
   return out.length ? out : null;
+}
+
+// ---------- Issuer sites + hand-entered declared payouts ----------
+// NEOS fund pages list every distribution: declaration, ex-date, record, pay date, amount.
+const NEOS = ["QQQI", "SPYI", "BTCI", "IWMI", "MLPI", "CSHI", "BNDI", "IYRI", "QQQH", "SPYH", "NIHI", "XQQI", "XBCI", "HYBI", "TLTI"];
+async function fromNeos(t) {
+  try {
+    const r = await fetch(`https://neosfunds.com/${t.toLowerCase()}/`, { headers: { "User-Agent": "Mozilla/5.0 (TopETFs dividend updater)" }, signal: AbortSignal.timeout(25000) });
+    if (!r.ok) return null;
+    const html = await r.text(), out = [];
+    for (const row of html.split(/<tr[\s>]/).slice(1)) {
+      const c = [...row.split("</tr>")[0].matchAll(/<td[^>]*>([^<]*)<\/td>/g)].map(x => x[1].trim());
+      if (c.length !== 5) continue;
+      const ex = mdy(c[1]), v = num(c[4]);
+      if (ex && v) out.push([ex, v, mdy(c[3]), mdy(c[2]), mdy(c[0])]);
+    }
+    return out.length >= 3 ? out : null; // fewer than 3 rows means the page layout changed: ignore it
+  } catch (e) { return null; }
+}
+const ISSUERS = [[NEOS, fromNeos, "neosfunds.com"]];
+// Lays fresher rows over a fund's feed rows. A row within 3 days of an existing ex-date replaces its
+// amount and fills in its dates; anything else is added. Amounts that differ by more than 15% from the
+// feed are left alone (that is a different payout, or a special), so one bad page can't rewrite history.
+function overlay(rows, extra) {
+  let added = 0, fixed = 0;
+  for (const x of extra) {
+    if (!x || !x[0] || !(x[1] > 0)) continue;
+    const hit = rows.find(r => Math.abs(dd(r[0]) - dd(x[0])) <= 3 * DAY);
+    if (hit) {
+      if (Math.abs(hit[1] - x[1]) / x[1] > 0.15) continue;
+      if (hit[0] !== x[0] || hit[1] !== x[1]) fixed++;
+      hit[0] = x[0]; hit[1] = x[1];
+      for (let i = 2; i < 5; i++) if (x[i]) { while (hit.length <= i) hit.push(null); hit[i] = x[i]; }
+    } else { rows.push(x.slice(0, 5)); added++; }
+  }
+  rows.sort((a, b) => b[0].localeCompare(a[0]));
+  for (const r of rows) while (r.length > 2 && r[r.length - 1] == null) r.pop();
+  return { added, fixed };
+}
+function manualRows() {
+  try {
+    const j = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "declared-dividends.json"), "utf8"));
+    const ok = s => /^\d{4}-\d{2}-\d{2}$/.test(s || "");
+    const out = {};
+    for (const [t, rows] of Object.entries(j.funds || {})) out[t.toUpperCase()] = rows.filter(r => Array.isArray(r) && ok(r[0]) && r[1] > 0).map(r => [r[0], +r[1], ok(r[2]) ? r[2] : null, ok(r[3]) ? r[3] : null, ok(r[4]) ? r[4] : null]);
+    return out;
+  } catch (e) { return {}; }
 }
 
 // ---------- Missing-payout check + StockAnalysis.com backfill ----------
@@ -152,6 +204,23 @@ async function main() {
     }
   }
   await Promise.all(Array.from({ length: 4 }, worker));
+  // Issuer sites and hand-entered declared payouts go on top of the feeds
+  const fresh = [];
+  for (const [list, read, name] of ISSUERS) for (const t of list) {
+    if (!funds[t]) continue;
+    const rows = await read(t);
+    if (!rows) { console.log(`::warning::${name}: could not read ${t}`); continue; }
+    const { added, fixed } = overlay(funds[t].rows, rows);
+    funds[t].src = funds[t].src.split("+")[0] + "+issuer";
+    if (added || fixed) fresh.push(`${t}: +${added} new, ${fixed} corrected (${name})`);
+    await sleep(400);
+  }
+  for (const [t, rows] of Object.entries(manualRows())) {
+    if (!funds[t]) continue;
+    const { added, fixed } = overlay(funds[t].rows, rows);
+    if (added || fixed) { fresh.push(`${t}: +${added} new, ${fixed} corrected (hand-entered)`); if (!/declared/.test(funds[t].src)) funds[t].src += "+declared"; }
+  }
+  console.log(`issuer and declared payouts: ${fresh.length} funds updated`); for (const f of fresh) console.log("  " + f);
   // Missing-payout check and backfill
   const todayIso = new Date().toISOString().slice(0, 10);
   const flagged = [], fixed = [];
