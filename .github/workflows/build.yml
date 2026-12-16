@@ -4,6 +4,7 @@ on:
   schedule:
     - cron: "17 11 * * *"   # daily, ~7am ET
     - cron: "41 16 * * *"   # backup run (~12pm ET) in case GitHub skips the first one
+    - cron: "37 23 * * 1-5" # weekday evenings (~6:37pm ET): picks up payouts issuers declare after the close
   workflow_dispatch:
   push:
     branches: [main]
