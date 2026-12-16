@@ -1,0 +1,68 @@
+{
+ "note": "Payouts added by hand from an issuer announcement, for funds the data feeds are slow on. Each row: [exDate, amount, payDate, recordDate, declaredDate]. Dates are YYYY-MM-DD. fetch-dividends.mjs lays these over the feed data every run, so rows can stay here; add new ones at the top of a fund's list.",
+ "funds": {
+  "QQQI": [
+   [
+    "2026-12-16",
+    0.5566,
+    "2026-12-18",
+    "2026-12-16",
+    "2026-12-15"
+   ]
+  ],
+  "SPYI": [
+   [
+    "2026-12-16",
+    0.4866,
+    "2026-12-18",
+    "2026-12-16",
+    "2026-12-15"
+   ]
+  ],
+  "BTCI": [
+   [
+    "2026-12-16",
+    0.3878,
+    "2026-12-18",
+    "2026-12-16",
+    "2026-12-15"
+   ]
+  ],
+  "IWMI": [
+   [
+    "2026-12-16",
+    0.5457,
+    "2026-12-18",
+    "2026-12-16",
+    "2026-12-15"
+   ]
+  ],
+  "MLPI": [
+   [
+    "2026-12-16",
+    0.5827,
+    "2026-12-18",
+    "2026-12-16",
+    "2026-12-15"
+   ]
+  ],
+  "DGRO": [
+   [
+    "2026-12-15",
+    0.528779,
+    "2026-12-18",
+    "2026-12-15",
+    "2026-12-14"
+   ]
+  ],
+  "SCHD": [
+   [
+    "2026-12-09",
+    0.2798,
+    "2026-12-14",
+    "2026-12-09",
+    "2026-12-08"
+   ]
+  ]
+ }
+}
