@@ -19,16 +19,16 @@ PLTY,YieldMax PLTR Option Income Strategy ETF,YieldMax,56%,B,0.99%,305M,173%,YES
 NVDY,YieldMax NVDA Option Income Strategy ETF,YieldMax,50%,B,0.99%,751M,179%,YES,5/10/2023,Weekly,B-
 AMDY,YieldMax AMD Option Income Strategy ETF,YieldMax,58%,B,0.99%,330M,171%,YES,9/18/2023,Weekly,B-
 SNOY,YieldMax SNOW Option Income Strategy ETF,YieldMax,50%,B,0.99%,36M,95%,YES,6/10/2024,Weekly,B-
-YMAX,YieldMax Universe Fund of Option Income ETFs,YieldMax,40.3%,B,1.28%,274M,30%,YES,1/16/2024,weekly,D+
+YMAX,YieldMax Universe Fund of Option Income ETFs,YieldMax,40.7%,B,1.28%,274M,30%,YES,1/16/2024,weekly,D+
 PYPY,YieldMax PYPL Option Income Strategy ETF,YieldMax,31%,B,0.99%,25M,-4%,YES,9/25/2023,weekly,F
 AMZY,YieldMax AMZN Option Income Strategy ETF,YieldMax,40%,B,0.99%,223M,94%,YES,6/24/2023,weekly,B-
 GOOY,YieldMax GOOGL Option Income Strategy ETF,YieldMax,30%,B,0.99%,177M,47%,YES,6/27/2023,weekly,C+
 BABO,YieldMax BABA Option Income Strategy ETF,YieldMax,40%,B,0.99%,9.6M,-11%,YES,8/7/2024,weekly,F
 OARK,YieldMax Innovation Option Income Strategy ETF,YieldMax,41%,B,1.00%,22M,29%,YES,11/22/2022,weekly,F
 HOOY,YieldMax HOOD Option Income Strategy ETF,YieldMax,71%,B,0.99%,77M,5%,YES,5/7/2025,weekly,C-
-LFGY,YieldMax Crypto Industry & Tech Portfolio Option Income ETF,YieldMax,40.0%,B,1.02%,46M,-31%,YES,1/13/2025,weekly,F
-CHPY,YieldMax Semiconductor Portfolio Option Income ETF,YieldMax,40.5%,B,1.03%,1032M,107%,NO,4/2/2025,weekly,A-
-YMAG,YieldMax Magnificent 7 Fund of Option Income ETFs,YieldMax,32.9%,B,1.12%,235M,53%,YES,1/29/2024,weekly,B
+LFGY,YieldMax Crypto Industry & Tech Portfolio Option Income ETF,YieldMax,40.4%,B,1.02%,46M,-31%,YES,1/13/2025,weekly,F
+CHPY,YieldMax Semiconductor Portfolio Option Income ETF,YieldMax,40.4%,B,1.03%,1032M,107%,NO,4/2/2025,weekly,A-
+YMAG,YieldMax Magnificent 7 Fund of Option Income ETFs,YieldMax,33.0%,B,1.12%,235M,53%,YES,1/29/2024,weekly,B
 FBY,YieldMax META Option Income Strategy ETF,YieldMax,37%,B,0.99%,79M,68%,YES,7/27/2023,weekly,C+
 SOXY,YieldMax® Target 12™ Semiconductor Option Income ETF,YieldMax,12%,B,1.06%,52M,75%,NO,12/2/2024,Monthly,A-
 IWMY,Defiance R2000 Enhanced Options & 0DTE Income ETF,Defiance,30.0%,B,1.05%,72M,30%,YES,10/30/2023,Monthly,F
@@ -197,3 +197,4 @@ PAPI,Parametric Equity Premium Income ETF,Parametric,7.30%,B,0.29%,604M,38%,NO,1
 SPYD,SPDR Portfolio S&P 500 High Dividend ETF,State Street,4.30%,B,0.07%,7695M,162%,NO,10/21/2015,Quarterly,B+
 DJIA,Global X Dow 30 Covered Call ETF,Global X,7.20%,B,0.60%,198M,40%,YES,2/23/2022,Monthly,C-
 MAGP,Roundhill Magnificent Seven Plus ETF,Roundhill,0.80%,A,0.35%,17M,-7%,YES,,,
+WTPI,WisdomTree Equity Premium Income Fund,WisdomTree,11.80%,C,0.44%,549M,120%,NO,2/24/2016,Monthly,C+
