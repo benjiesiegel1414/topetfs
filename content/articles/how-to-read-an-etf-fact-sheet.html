@@ -1,0 +1,130 @@
+<!--meta
+{"title":"How to Read an ETF Fact Sheet: The 7 Numbers That Matter","short":"Reading ETF fact sheets","seoTitle":"How to Read an ETF Fact Sheet: 7 Numbers That Matter","dek":"Learn how to read an ETF fact sheet section by section, which 7 figures to check, which to ignore, and how to spot a fund that doesn't fit before you buy.","section":"learn","date":"2026-12-17","time":"08","read":10,"art":"bars","tickers":["VOO"],"coverLabel":"ETF 101  ·  Fact Sheets","keyNumbers":[["VOO fee","{{live:VOO:er:pct2}}"],["VOO assets","{{live:VOO:aum:aum}}"],["SCHD fee","{{live:SCHD:er:pct2}}"]],"keyword":"how to read an etf fact sheet","type":"guide","auto":true}
+-->
+<div class="takeaways"><h2>The short version</h2><ul><li>Most of a fact sheet is marketing. Seven items do the real work: the objective and index, expense ratio, fund size, number of holdings, top 10 concentration, premium/discount and spread, and distributions.</li><li>Trailing performance is the part to be most skeptical of. It depends on the start date, the market that period, and whether the figure is NAV or market price.</li><li>A fact sheet takes about five minutes to read. Do it before you buy, not after the fund is already in your account.</li></ul></div>
+
+<p class="lede">To read an ETF fact sheet, start with the objective and the index it tracks, then check the expense ratio, the fund's size, how many holdings it has and how much the top 10 make up, how closely the price tracks NAV, and how it pays distributions. Everything else on the page is either a repeat of those items or a pretty chart.</p>
+
+<p>I've read hundreds of these. The good news is that they all follow roughly the same layout, so once you learn one, you can read them all. Below I'll walk through a fact sheet top to bottom, using Vanguard's Total Stock Market fund (VTI) as the example sheet and telling you what to check and what to skip.</p>
+
+<h2>Where to find the fact sheet</h2>
+
+<p>Every ETF issuer publishes one, usually as a one or two page PDF on the fund's page. Search the ticker plus "fact sheet" or go to the issuer's site (Vanguard, iShares, Schwab, SPDR, Invesco and so on). Your broker's quote page often shows a summary of the same data, but the issuer's version is the source.</p>
+
+<p>One thing to know up front: fact sheets are usually updated monthly or quarterly. Some numbers on them, like holdings and performance, can be a few weeks old. The prospectus and annual report go deeper, but for a first look the fact sheet is the right tool.</p>
+
+<h2>Section 1: The objective and the index it tracks</h2>
+
+<p>The top of the sheet has a short objective statement. For VTI, it says the fund seeks to track the performance of a benchmark index that measures the investment return of the overall U.S. stock market. That index is the CRSP US Total Market Index.</p>
+
+<p>This one sentence tells you what you are actually buying. Ask yourself three questions:</p>
+
+<ul><li><strong>Is it an index fund or actively managed?</strong> Index funds follow a published rulebook. Active funds have a manager making choices, which usually means higher costs.</li><li><strong>What does the index hold?</strong> "Total market" means large, mid and small companies. "S&amp;P 500" means about 500 large U.S. companies. "Dividend equity" means a screen for dividend payers. Same ticker style, very different funds.</li><li><strong>Is there any leverage or derivative language?</strong> Words like "daily," "2x," "3x" or "covered call" are a flag. A fund like {{tkr:TQQQ}} targets a multiple of the daily move of an index, which is a completely different product from a plain index fund.</li></ul>
+
+<p><strong>Check:</strong> the objective and index name. <strong>Ignore:</strong> any adjectives like "efficient" or "low-cost" in the description. Those are the issuer talking.</p>
+
+<h2>Section 2: The expense ratio</h2>
+
+<p>The expense ratio is the yearly fee, shown as a percent of your investment. It comes out of the fund's assets automatically, so you never see a bill. It simply shows up as slightly lower returns.</p>
+
+<p>For reference, {{tkr:VOO}} charges {{live:VOO:er:pct2}} and {{tkr:SCHD}} charges {{live:SCHD:er:pct2}}. Here is what different fees mean in dollars on a $50,000 balance. These are hypothetical assumptions to show the scale, not quotes from any fund.</p>
+
+<table><thead><tr><th>Assumed fee</th><th>Cost per year</th><th>Over 10 years*</th></tr></thead><tbody><tr><td>0.03%</td><td>$15</td><td>about $150</td></tr><tr><td>0.20%</td><td>$100</td><td>about $1,000</td></tr><tr><td>0.75%</td><td>$375</td><td>about $3,750</td></tr></tbody></table>
+
+<p>*Simple fee total on a flat $50,000. In real life the balance changes, and lost compounding makes the true gap a bit larger.</p>
+
+<p>Look for "gross" versus "net" expense ratio. Some funds have a fee waiver that makes the net number lower, and waivers can end. If the two numbers differ, I look at the gross one as the worst case.</p>
+
+<p><strong>Check:</strong> the expense ratio, and compare it to similar funds. <strong>Ignore:</strong> a tiny gap between two very cheap funds. A difference of 0.01% on a $10,000 position is $1 a year.</p>
+
+<h2>Section 3: Holdings and concentration</h2>
+
+<p>This is where a fact sheet earns its keep. You'll usually see the number of holdings, a top 10 holdings list with weights, and sector breakdowns.</p>
+
+<ul><li><strong>Number of holdings.</strong> VTI holds several thousand stocks. An S&amp;P 500 fund holds about 500. A narrow thematic fund might hold 30. More holdings usually means less dependence on any one company.</li><li><strong>Top 10 weight.</strong> Add up the top 10 percentages. If a fund holds thousands of stocks but the top 10 are a large chunk of the whole thing, you're more concentrated than the holding count suggests. Cap-weighted funds tend to do this because the biggest companies get the biggest slices.</li><li><strong>Sector weights.</strong> A fund can look diversified by holding count and still lean heavily on one or two sectors, like technology.</li></ul>
+
+<p>Concentration is not automatically bad. {{tkr:QQQ}}, for example, tracks a Nasdaq-100 index and is more tech-heavy by design, and its total return since inception is {{live:QQQ:tr}}. That's a big number, but remember it comes with a more concentrated portfolio and bigger swings when that part of the market turns. You just need to know what you own.</p>
+
+<p><strong>Check:</strong> holding count, top 10 weight, the largest sector. <strong>Ignore:</strong> the exact order of positions 6 through 10. It moves around constantly.</p>
+
+<h2>Section 4: Inception date and fund size</h2>
+
+<p>The inception date is when the fund started trading. It tells you two things: how long the fund has been around, and how to read its performance numbers.</p>
+
+<p>Here's the trap. Look at total return since inception for two funds in our database: {{tkr:VOO}} shows {{live:VOO:tr}} and {{tkr:SCHD}} shows {{live:SCHD:tr}}. Does that mean VOO is the better fund? Not necessarily. These funds started on different dates, so they lived through different markets. Since-inception numbers are only comparable between funds that started around the same time.</p>
+
+<p>Fund size (assets under management, or AUM) is the other number up here. {{tkr:VOO}} has {{live:VOO:aum:aum}} in assets, and {{tkr:SCHD}} has {{live:SCHD:aum:aum}}. Large, established funds generally have tight trading costs and very little risk of closing. A small, new fund is not automatically bad, but it's worth a closer look. Our guide on <a href="/articles/can-an-etf-go-to-zero">whether an ETF can go to zero</a> covers what actually happens when a fund shuts down.</p>
+
+<p><strong>Check:</strong> inception date and AUM. <strong>Ignore:</strong> the "since inception" return as a scoreboard between funds with different start dates.</p>
+
+<h2>Section 5: Performance, NAV vs market price</h2>
+
+<p>The performance table usually shows 1, 5 and 10 year returns and since inception, listed twice: once at NAV and once at market price. NAV (net asset value) is the value of the fund's holdings per share. Market price is what the shares actually traded for.</p>
+
+<p>They're normally very close for big, liquid funds. If they differ by a lot, that's a hint that trading had friction. You can also see a fund's premium or discount here. Fact sheets often have a small chart or a table showing how many days the fund closed above or below NAV over the past year or more.</p>
+
+<p>Two cautions. First, past performance describes the past. Second, a fund that has had a great run looks great in any trailing table, and that says little about the next ten years.</p>
+
+<p><strong>Check:</strong> that NAV and market returns are close. <strong>Ignore:</strong> ranking funds by one-year return.</p>
+
+<h2>Section 6: Premium/discount and the spread</h2>
+
+<p>This is the trading-cost part of the sheet, and beginners skip it. Look for the premium/discount section and for the median bid-ask spread, which many fact sheets include. A spread of a penny or two on a fund that trades at a much higher price is tiny. A wide spread on a thinly traded fund is a real cost every time you buy or sell.</p>
+
+<p>For more on this, read about <a href="/articles/etf-bid-ask-spread">how to see the bid-ask spread and what it costs</a> and <a href="/articles/etf-trading-at-premium-to-nav">what it means when an ETF trades at a premium to NAV</a>. The short version: in normal conditions, large ETFs stay very close to NAV, and limit orders protect you on the rest.</p>
+
+<p><strong>Check:</strong> the median spread and whether the fund regularly trades well off NAV. <strong>Ignore:</strong> a single day of premium or discount during a wild market.</p>
+
+<h2>Section 7: Distributions and yield</h2>
+
+<p>If the fund pays income, the sheet will show a yield and sometimes a distribution history. You'll see one or more of these:</p>
+
+<ul><li><strong>30-day SEC yield.</strong> A standardized measure of income after fund expenses. It's the fairest way to compare bond and income funds.</li><li><strong>Distribution yield or trailing 12-month yield.</strong> What the fund actually paid over the past year divided by the price. It looks backward.</li><li><strong>Distribution frequency.</strong> Monthly, quarterly, or annual. {{tkr:VOO}} and {{tkr:SCHD}} both pay quarterly, and {{tkr:SGOV}} pays monthly.</li></ul>
+
+<p>For context, our data shows {{tkr:VOO}} at a yield of {{live:VOO:yield}}, {{tkr:SCHD}} at {{live:SCHD:yield}} and {{tkr:SGOV}} at {{live:SGOV:yield}}. Those yields come from very different kinds of funds, so don't treat the highest number as the best. A fact sheet yield is also a snapshot, and it changes.</p>
+
+<p>Also keep in mind that distributions in a taxable account can create a tax bill even if you never sell. That's covered in <a href="/articles/do-you-pay-taxes-on-etfs-every-year">do you pay taxes on ETFs every year</a>.</p>
+
+<p><strong>Check:</strong> the type of yield being shown, and how often it pays. <strong>Ignore:</strong> any yield that isn't labeled. If you can't tell what it measures, don't use it.</p>
+
+<h2>Worked example: annotating a VTI-style sheet</h2>
+
+<p>Here's how I'd mark up a total market fund sheet in five minutes. I'm leaving out VTI's specific figures on purpose, because you should pull the current numbers from the issuer's latest sheet.</p>
+
+<table><thead><tr><th>Section</th><th>What I look for</th><th>Verdict</th></tr></thead><tbody><tr><td>Objective</td><td>Tracks a broad U.S. total market index</td><td>Check</td></tr><tr><td>Expense ratio</td><td>Very low, no big gap between gross and net</td><td>Check</td></tr><tr><td>Holdings</td><td>Thousands of stocks, top 10 weight, tech share</td><td>Check</td></tr><tr><td>Inception</td><td>Long track record, not a recent launch</td><td>Check</td></tr><tr><td>Premium/discount</td><td>Tiny and steady, narrow spread</td><td>Check</td></tr><tr><td>Distributions</td><td>Which yield is shown, how often it pays</td><td>Check</td></tr><tr><td>Star ratings, "growth of $10,000" chart</td><td>Marketing and backward-looking</td><td>Ignore</td></tr></tbody></table>
+
+<p>After that, I'd check whether the fund fits what I'm trying to do. If you want broad U.S. exposure with minimal fuss, the fact sheet will confirm it is what it says. If you want income or something more specialized, the same sheet will tell you quickly that it isn't the right fit. That's the point of reading it.</p>
+
+<h2>Common mistakes when reading a fact sheet</h2>
+
+<ul><li><strong>Judging by the name.</strong> Two funds with "dividend" or "growth" in the name can hold very different things. Read the index.</li><li><strong>Comparing since-inception returns across different start dates.</strong> This is the most common one, and it can flip your conclusion.</li><li><strong>Mixing up yield types.</strong> A trailing yield and an SEC yield are not the same measure.</li><li><strong>Ignoring concentration.</strong> Holding count alone doesn't tell you how much sits in the top few stocks.</li><li><strong>Skipping the fine print.</strong> Leveraged and inverse funds (like {{tkr:TQQQ}}, with {{live:TQQQ:aum:aum}} in assets) say clearly that they reset daily. Big assets don't make a fund suitable for holding long term.</li><li><strong>Using an old sheet.</strong> Check the "as of" date in the corner.</li></ul>
+
+<h2>A five-minute fact sheet checklist</h2>
+
+<ol><li>Read the objective. Write down the index it tracks.</li><li>Note the expense ratio (gross and net) and compare it to a similar fund.</li><li>Check AUM and the inception date.</li><li>Count the holdings and add up the top 10 weights.</li><li>Look at the largest sector.</li><li>Compare NAV return to market return.</li><li>Find the median bid-ask spread and any premium/discount history.</li><li>Identify which yield is shown, and how often the fund pays.</li><li>Confirm the "as of" date.</li><li>Ask yourself: does this fund do the job I want it to do?</li></ol>
+
+<p>If you want to compare several funds side by side without opening a pile of PDFs, the <a href="/screener">TopETFs screener</a> lines up fees, assets and returns in one place. For growth-focused ideas, <a href="https://growthetfs.com/">GrowthETFs.com</a> is a good next stop.</p>
+
+<section class="faq"><h2>FAQ</h2>
+
+<h3>What is the most important number on an ETF fact sheet?</h3>
+<p>For a plain index fund, it's usually the expense ratio, because it's the one cost you can control and it never goes away. For anything more specialized, the index and holdings tell you more about risk than the fee does.</p>
+
+<h3>Is an ETF fact sheet the same as a prospectus?</h3>
+<p>No. The fact sheet is a short summary that's updated regularly. The prospectus is the long legal document that covers risks, strategy and policies in detail. Read the fact sheet first, then the prospectus if you want more.</p>
+
+<h3>What does NAV mean on a fact sheet?</h3>
+<p>NAV is net asset value, the value of everything the fund owns divided by the number of shares. The market price is what the shares trade for. For large ETFs the two are usually very close.</p>
+
+<h3>How often is an ETF fact sheet updated?</h3>
+<p>Most are updated monthly or quarterly, and the date is printed on the page. Some data, like holdings, may lag by a few weeks, so use the "as of" date to know how fresh it is.</p>
+
+<h3>Should I trust the performance chart on a fact sheet?</h3>
+<p>Treat it as history, not a forecast. Charts like "growth of $10,000" depend heavily on the start date and the market that period, so they are a poor way to pick between funds.</p>
+</section>
+
+<h2>Benjie's bottom line</h2>
+
+<p>A fact sheet isn't there to impress you. It's there to answer a handful of plain questions: what does this fund own, what does it cost, how big is it, and how does it pay me. If you can answer those five minutes after opening the PDF, you know more than most people who own the fund.</p>
+
+<p>Skip the star ratings and the pretty charts, and be careful with any return number that doesn't tell you when the fund started. None of this is a buy or sell signal. It's a way to make sure you understand what you own. Do your own due diligence, and if taxes or your account type matter to your decision, check with a tax professional.</p>

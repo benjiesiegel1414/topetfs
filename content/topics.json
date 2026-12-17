@@ -2409,16 +2409,16 @@
    "keyword": "how to read an etf fact sheet",
    "title": "How to Read an ETF Fact Sheet: The 7 Numbers That Matter",
    "tickers": [
-    "VTI",
-    "VOO",
-    "BND"
+    "VOO"
    ],
    "section": "learn",
    "type": "guide",
    "angle": "Go section by section through a real fact sheet: objective, expense ratio, holdings and concentration, index tracked, inception date, premium/discount and distribution history. Annotate an example sheet such as VTI and say which figures to check and which to ignore.",
    "source": "autocomplete",
    "found": "2026-11-21",
-   "status": "pending"
+   "status": "published",
+   "date": "2026-12-17",
+   "words": 2374
   },
   {
    "slug": "inverse-etf-how-does-it-work",
