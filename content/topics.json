@@ -2425,8 +2425,6 @@
    "keyword": "inverse etf how does it work",
    "title": "How Inverse ETFs Work (and Why You Shouldn't Hold Them Long)",
    "tickers": [
-    "SH",
-    "SPY",
     "VOO"
    ],
    "section": "learn",
@@ -2434,7 +2432,9 @@
    "angle": "Explain how an inverse ETF delivers the opposite of an index's daily return using swaps and futures, and why compounding makes multi-week results drift. Use a day-by-day example with a -1x S&P 500 fund over a choppy 5-day stretch to show the gap from the 'expected' result, and note the alternatives and costs.",
    "source": "autocomplete",
    "found": "2026-11-21",
-   "status": "pending"
+   "status": "published",
+   "date": "2026-12-19",
+   "words": 2001
   },
   {
    "slug": "target-date-fund-vs-etf",
