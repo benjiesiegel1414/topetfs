@@ -1,103 +1,103 @@
 Symbol,ETF Name,Dividend Yield,Price Decay,Total Return
-QLDY,Defiance Nasdaq 100 LightningSpread Income ETF,40%,YES,8%
-QQQY,Defiance Nasdaq 100 Target 30 Income ETF,30%,YES,43%
-USOY,Defiance Oil Enhanced Options Income ETF,40%,YES,50%
-IWMY,Defiance R2000 Enhanced Options Income ETF,30%,YES,31%
-AMYY,GraniteShares YieldBOOST AMD ETF,68%,YES,24%
+QLDY,Defiance Nasdaq 100 LightningSpread Income ETF,40%,YES,10%
+QQQY,Defiance Nasdaq 100 Target 30 Income ETF,30%,YES,44%
+USOY,Defiance Oil Enhanced Options Income ETF,40%,YES,51%
+IWMY,Defiance R2000 Enhanced Options Income ETF,30%,YES,32%
+AMYY,GraniteShares YieldBOOST AMD ETF,69%,YES,25%
 XBTY,GraniteShares YieldBOOST Bitcoin ETF,30%,YES,-45%
 COYY,GraniteShares YieldBOOST COIN ETF,40%,YES,-72%
-HOYY,GraniteShares YieldBOOST HOOD ETF,68%,YES,-55%
-NVYY,GraniteShares YieldBOOST NVDA ETF,29%,YES,3%
+HOYY,GraniteShares YieldBOOST HOOD ETF,69%,YES,-54%
+NVYY,GraniteShares YieldBOOST NVDA ETF,29%,YES,4%
 TQQY,GraniteShares YieldBOOST QQQ ETF,25%,YES,-9%
-SMYY,GraniteShares YieldBOOST SMCI ETF,73%,YES,-39%
+SMYY,GraniteShares YieldBOOST SMCI ETF,74%,YES,-38%
 YSPY,GraniteShares YieldBOOST SPY ETF,10%,YES,9%
-TSYY,GraniteShares YieldBOOST TSLA ETF,43%,YES,-32%
-KYLD,Kurv High Income ETF,25%,YES,-12%
-BLOX,Nicholas Crypto Income ETF,36%,YES,-40%
-NVII,REX NVDA Growth & Income ETF,52%,YES,-1%
-TSII,REX TSLA Growth And Income ETF,49%,YES,9%
+TSYY,GraniteShares YieldBOOST TSLA ETF,44%,YES,-32%
+KYLD,Kurv High Income ETF,25%,YES,-11%
+BLOX,Nicholas Crypto Income ETF,36%,YES,-39%
+NVII,REX NVDA Growth & Income ETF,52%,YES,5%
+TSII,REX TSLA Growth And Income ETF,49%,YES,11%
 WMTI ,REX WMT Growth And Income ETF,26%,YES,10%
-AAPW,Roundhill AAPL WeeklyPay ETF,24%,YES,30%
+AAPW,Roundhill AAPL WeeklyPay ETF,23%,YES,36%
 AMDW,Roundhill AMD WeeklyPay ETF,43%,NO,234%
-AMZW,Roundhill AMZN WeeklyPay ETF,37%,YES,18%
-ARMW,Roundhill ARM WeeklyPay ETF,59%,YES,0%
-AVGW,Roundhill AVGO WeeklyPay ETF,63%,YES,31%
-YBTC,Roundhill Bitcoin Covered Call Strategy ETF,64%,YES,-23%
-COIW,Roundhill COIN WeeklyPay ETF,105%,YES,-76%
-YETH,Roundhill Ether Covered Call Strategy ETF,73%,YES,-56%
-GOOW,Roundhill GOOGL WeeklyPay ETF,27%,YES,45%
-HOOW,Roundhill HOOD WeeklyPay ETF,60%,YES,-23%
-MAGY,Roundhill Magnificent Seven Covered Call ETF,35%,YES,15%
-METW,Roundhill META WeeklyPay ETF,60%,YES,-6%
-MSFW,Roundhill MSFT WeeklyPay ETF,33%,YES,-19%
-MSTW,Roundhill MSTR WeeklyPay ETF,88%,YES,-93%
-NVDW,Roundhill NVDA WeeklyPay ETF,35%,YES,-14%
-PLTW,Roundhill PLTR WeeklyPay ETF,58%,YES,72%
-TSLW,Roundhill TSLA WeeklyPay ETF,16%,YES,-4%
-QDTE,Roundhill Innovation-100 0DTE Covered Call Strategy ETF,24%,YES,51%
-RDTE,Roundhill Russell 2000 0DTE Covered Call Strategy ETF,24%,YES,32%
-XDTE,Roundhill S&P 500 0DTE Covered Call Strategy ETF,20%,YES,40%
+AMZW,Roundhill AMZN WeeklyPay ETF,36%,YES,22%
+ARMW,Roundhill ARM WeeklyPay ETF,58%,YES,2%
+AVGW,Roundhill AVGO WeeklyPay ETF,63%,YES,33%
+YBTC,Roundhill Bitcoin Covered Call Strategy ETF,65%,YES,-23%
+COIW,Roundhill COIN WeeklyPay ETF,104%,YES,-76%
+YETH,Roundhill Ether Covered Call Strategy ETF,72%,YES,-56%
+GOOW,Roundhill GOOGL WeeklyPay ETF,26%,YES,55%
+HOOW,Roundhill HOOD WeeklyPay ETF,60%,YES,-22%
+MAGY,Roundhill Magnificent Seven Covered Call ETF,35%,YES,17%
+METW,Roundhill META WeeklyPay ETF,59%,YES,-2%
+MSFW,Roundhill MSFT WeeklyPay ETF,32%,YES,-16%
+MSTW,Roundhill MSTR WeeklyPay ETF,87%,YES,-93%
+NVDW,Roundhill NVDA WeeklyPay ETF,34%,YES,-11%
+PLTW,Roundhill PLTR WeeklyPay ETF,54%,YES,73%
+TSLW,Roundhill TSLA WeeklyPay ETF,15%,YES,-3%
+QDTE,Roundhill Innovation-100 0DTE Covered Call Strategy ETF,24%,YES,52%
+RDTE,Roundhill Russell 2000 0DTE Covered Call Strategy ETF,24%,YES,33%
+XDTE,Roundhill S&P 500 0DTE Covered Call Strategy ETF,20%,YES,42%
 WEEK,Roundhill Weekly T-Bill ETF,3.9%,NO,7%
-TOPW,Top WeeklyPay™ ETF,36%,YES,-6%
+TOPW,Top WeeklyPay™ ETF,36%,YES,-2%
 AIYY,YieldMax® AI Option Income Strategy ETF,46%,YES,-90%
-AMDY,YieldMax® AMD Option Income Strategy ETF,55%,YES,205%
-AMZY,YieldMax® AMZN Option Income Strategy ETF,36%,YES,97%
-APLY,YieldMax® AAPL Option Income Strategy ETF,21%,YES,52%
-BABO,YieldMax® BABA Option Income Strategy,51%,YES,-15%
-BRKC,YieldMax® BRKB Option Income Strategy ETF,17%,YES,10%
-CONY,YieldMax® COIN Option Income Strategy ETF,61%,YES,-22%
-CRCO,YieldMax® CRCL Option Income Strategy ETF,66%,YES,-60%
-CRSH,YieldMax® Short TSLA Option Income Strategy ETF,55%,YES,-57%
-CVNY,YieldMax® CVNA Option Income Strategy ETF,66%,YES,55%
-DIPS,YieldMax® Short NVDA Option Income Strategy ETF,91%,YES,-41%
-DRAY,YieldMax® DKNG Option Income Strategy ETF,41%,YES,-62%
-FBY,YieldMax® META Option Income Strategy ETF,40%,YES,73%
-FIAT,YieldMax® Short COIN Option Income Strategy ETF,91%,YES,-15%
-GDXY,YieldMax® Gold Miners Option Income Strategy ETF,41%,YES,35%
-GMEY,YieldMax® GME Option Income Strategy ETF,35%,YES,-29%
-GOOY,YieldMax® GOOGL Option Income Strategy ETF,30%,YES,49%
-HIYY,YieldMax® HIMS Option Income Strategy ETF,55%,YES,-72%
-HOOY,YieldMax® HOOD Option Income Strategy ETF,71%,YES,11%
-INYY,YieldMax INTC Option Income Strategy ETF,71%,YES,-49%
-JPO,YieldMax® JPM Option Income Strategy ETF,19%,YES,39%
+AMDY,YieldMax® AMD Option Income Strategy ETF,55%,YES,207%
+AMZY,YieldMax® AMZN Option Income Strategy ETF,36%,YES,101%
+APLY,YieldMax® AAPL Option Income Strategy ETF,21%,YES,58%
+BABO,YieldMax® BABA Option Income Strategy,51%,YES,-12%
+BRKC,YieldMax® BRKB Option Income Strategy ETF,17%,YES,11%
+CONY,YieldMax® COIN Option Income Strategy ETF,61%,YES,-20%
+CRCO,YieldMax® CRCL Option Income Strategy ETF,66%,YES,-59%
+CRSH,YieldMax® Short TSLA Option Income Strategy ETF,55%,YES,-58%
+CVNY,YieldMax® CVNA Option Income Strategy ETF,66%,YES,57%
+DIPS,YieldMax® Short NVDA Option Income Strategy ETF,91%,YES,-43%
+DRAY,YieldMax® DKNG Option Income Strategy ETF,41%,YES,-61%
+FBY,YieldMax® META Option Income Strategy ETF,40%,YES,76%
+FIAT,YieldMax® Short COIN Option Income Strategy ETF,91%,YES,-16%
+GDXY,YieldMax® Gold Miners Option Income Strategy ETF,41%,YES,36%
+GMEY,YieldMax® GME Option Income Strategy ETF,35%,YES,-28%
+GOOY,YieldMax® GOOGL Option Income Strategy ETF,30%,YES,55%
+HIYY,YieldMax® HIMS Option Income Strategy ETF,55%,YES,-71%
+HOOY,YieldMax® HOOD Option Income Strategy ETF,71%,YES,12%
+INYY,YieldMax INTC Option Income Strategy ETF,71%,YES,-50%
+JPO,YieldMax® JPM Option Income Strategy ETF,19%,YES,40%
 MARO,YieldMax® MARA Option Income Strategy ETF,86%,YES,-81%
-MRNY,YieldMax® MRNA Option Income Strategy ETF,160%,YES,77%
-MSFO,YieldMax® MSFT Option Income Strategy ETF,25%,YES,43%
-MSTY,YieldMax® MSTR Option Income Strategy ETF,75%,YES,-30%
-NFLY,YieldMax® NFLX Option Income Strategy ETF,31%,YES,18%
-NVDY,YieldMax® NVDA Option Income Strategy ETF,55%,YES,190%
-OARK,YieldMax® Innovation Option Income Strategy ETF,35%,YES,36%
-PLTY,YieldMax® PLTR Option Income Strategy ETF,51%,YES,206%
-PYPY,YieldMax® PYPL Option Income Strategy ETF,26%,YES,-5%
-RBLY,YieldMax® RBLX Option Income Strategy ETF,100%,YES,-44%
-RDYY,YieldMax® RDDT Option Income Strategy ETF,51%,YES,-53%
-SMCY,YieldMax® SMCI Option Income Strategy ETF,61%,YES,-57%
-SNOY,YieldMax® SNOW Option Income Strategy ETF,55%,YES,98%
-TSLY,YieldMax® TSLA Option Income Strategy ETF,46%,YES,36%
-TSMY,YieldMax® TSM Option Income Strategy ETF,36%,YES,68%
-WNTR,YieldMax® Short MSTR Option Income Strategy ETF,100%,YES,124%
-XOMO,YieldMax® XOM Option Income Strategy ETF,20%,YES,18%
-XYZY,YieldMax® XYZ Option Income Strategy ETF,35%,YES,29%
+MRNY,YieldMax® MRNA Option Income Strategy ETF,160%,YES,85%
+MSFO,YieldMax® MSFT Option Income Strategy ETF,25%,YES,46%
+MSTY,YieldMax® MSTR Option Income Strategy ETF,75%,YES,-28%
+NFLY,YieldMax® NFLX Option Income Strategy ETF,31%,YES,21%
+NVDY,YieldMax® NVDA Option Income Strategy ETF,55%,YES,198%
+OARK,YieldMax® Innovation Option Income Strategy ETF,35%,YES,39%
+PLTY,YieldMax® PLTR Option Income Strategy ETF,51%,YES,210%
+PYPY,YieldMax® PYPL Option Income Strategy ETF,26%,YES,-4%
+RBLY,YieldMax® RBLX Option Income Strategy ETF,100%,YES,-40%
+RDYY,YieldMax® RDDT Option Income Strategy ETF,51%,YES,-51%
+SMCY,YieldMax® SMCI Option Income Strategy ETF,61%,YES,-56%
+SNOY,YieldMax® SNOW Option Income Strategy ETF,55%,YES,101%
+TSLY,YieldMax® TSLA Option Income Strategy ETF,46%,YES,38%
+TSMY,YieldMax® TSM Option Income Strategy ETF,36%,YES,71%
+WNTR,YieldMax® Short MSTR Option Income Strategy ETF,100%,YES,120%
+XOMO,YieldMax® XOM Option Income Strategy ETF,20%,YES,20%
+XYZY,YieldMax® XYZ Option Income Strategy ETF,35%,YES,31%
 YBIT,YieldMax® Bitcoin Option Income Strategy ETF,43%,YES,-48%
-YQQQ,YieldMax® Short N100 Option Income Strategy ETF,35%,YES,-15%
+YQQQ,YieldMax® Short N100 Option Income Strategy ETF,35%,YES,-16%
 CHPY,YieldMax® Semiconductor Portfolio Option Income ETF,40%,NO,120%
-GPTY,YieldMax® AI & Tech Portfolio Option Income ETF,36%,YES,33%
-LFGY,YieldMax® Crypto Industry & Tech Portfolio Option Income ETF,40%,YES,-30%
+GPTY,YieldMax® AI & Tech Portfolio Option Income ETF,36%,YES,36%
+LFGY,YieldMax® Crypto Industry & Tech Portfolio Option Income ETF,40%,YES,-29%
 MINY,YieldMax® Strategic Metals & Mining Portfolio Option Income ETF,31%,YES,-29%
-QDTY,YieldMax® Nasdaq 100 0DTE Covered Call ETF,37%,YES,17%
+QDTY,YieldMax® Nasdaq 100 0DTE Covered Call ETF,37%,YES,18%
 RDTY,YieldMax® R2000 0DTE Covered Call ETF,42%,YES,25%
 SDTY,YieldMax® S&P 500 0DTE Covered Call ETF,29%,YES,18%
-SLTY,YieldMax® Ultra Short Option Income Strategy ETF,55%,YES,-17%
-ULTY,YieldMax® Ultra Option Income Strategy ETF,61%,YES,-7%
-YMAG,YieldMax® Magnificent 7 Fund of Option Income ETFs,33%,YES,57%
+SLTY,YieldMax® Ultra Short Option Income Strategy ETF,55%,YES,-18%
+ULTY,YieldMax® Ultra Option Income Strategy ETF,61%,YES,-6%
+YMAG,YieldMax® Magnificent 7 Fund of Option Income ETFs,33%,YES,61%
 YMAX,YieldMax® Universe Fund of Option Income ETFs,41%,YES,30%
-TSYX,TSPY LIFT ETF,17%,YES,0%
-TDAX,TDAQ LIFT ETF,19%,YES,2%
-ODTE,ODTE  VegaShares SPX NDX RTY Premium Income ETF,14%,YES,-5%
-SPCI,Tuttle Capital Space Industry Income Blast ETF,25%,YES,-34%
-VAIE,VegaShares US Equity Autocallable Income ETF,19%,YES,-13%
-FEPI,Rex Fang & Innovation Equity Premium Income ETF,25%,YES,53%
-AIPI,REX AI Equity Premium Income ETF,35%,YES,41%
-CEPI,REX Crypto Equity Premium Income ETF,42%,YES,2%
-FIZY,Fitz-Gerald Must Have Portfolio and Options Overlay ETF,14%,YES,-2%
-GDXW,Roundhill Gold Miners WeeklyPay ETF,44%,YES,-4%
+TSYX,TSPY LIFT ETF,17%,YES,3%
+TDAX,TDAQ LIFT ETF,19%,YES,5%
+ODTE,ODTE  VegaShares SPX NDX RTY Premium Income ETF,13%,YES,-3%
+SPCI,Tuttle Capital Space Industry Income Blast ETF,25%,YES,-29%
+VAIE,VegaShares US Equity Autocallable Income ETF,18%,YES,-10%
+FEPI,Rex Fang & Innovation Equity Premium Income ETF,25%,YES,56%
+AIPI,REX AI Equity Premium Income ETF,35%,YES,42%
+CEPI,REX Crypto Equity Premium Income ETF,42%,YES,4%
+FIZY,Fitz-Gerald Must Have Portfolio and Options Overlay ETF,14%,YES,1%
+GDXW,Roundhill Gold Miners WeeklyPay ETF,45%,YES,-3%

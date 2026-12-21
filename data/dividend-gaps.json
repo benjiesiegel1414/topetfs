@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20",
+ "checked": "2026-12-21",
  "fixed": [
   "RDYY: added 1 payout from StockAnalysis",
   "SEPI: added 1 payout from StockAnalysis",
@@ -21,7 +21,7 @@
    "freq": "quarterly",
    "every": 91,
    "issues": [
-    "latest payout 2026-06-04 is 199 days old (normally every ~91 days)",
+    "latest payout 2026-06-04 is 200 days old (normally every ~91 days)",
     "gap of 156 days between 2025-12-30 and 2026-06-04"
    ],
    "triedStockAnalysis": true
@@ -88,8 +88,7 @@
    "freq": "monthly",
    "every": 30,
    "issues": [
-    "gap of 103 days between 2025-12-19 and 2026-04-01",
-    "gap of 73 days between 2024-12-20 and 2025-03-03"
+    "gap of 103 days between 2025-12-19 and 2026-04-01"
    ],
    "triedStockAnalysis": true
   },
