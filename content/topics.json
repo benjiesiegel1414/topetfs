@@ -2749,7 +2749,9 @@
    "angle": "Answer the question directly at the top, then walk through a worked example step by step, common mistakes, and a short checklist.",
    "source": "autocomplete",
    "found": "2026-12-15",
-   "status": "pending"
+   "status": "published",
+   "date": "2026-12-22",
+   "words": 1661
   },
   {
    "slug": "how-do-dividend-etfs-work-in-a-roth-ira",
