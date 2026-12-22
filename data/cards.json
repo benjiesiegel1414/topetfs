@@ -1,15 +1,15 @@
 {
  "price-decay-etf-meaning": {
-  "hash": "76ea2e4c59",
+  "hash": "6062721f79",
   "kind": "bars",
   "style": 3,
-  "rendered": "2026-12-15"
+  "rendered": "2026-12-22"
  },
  "schd-vs-voo": {
-  "hash": "887fd14e9d",
+  "hash": "da67870a4d",
   "kind": "vs",
   "style": 3,
-  "rendered": "2026-12-15"
+  "rendered": "2026-12-22"
  },
  "how-much-does-100-000-in-schd-pay": {
   "hash": "65269b192c",
@@ -18,22 +18,22 @@
   "rendered": "2026-12-21"
  },
  "best-growth-etfs": {
-  "hash": "c99fff97c4",
+  "hash": "e64999a0ee",
   "kind": "table",
   "style": 3,
-  "rendered": "2026-12-15"
+  "rendered": "2026-12-22"
  },
  "best-weekly-dividend-etfs": {
-  "hash": "262cf50b09",
+  "hash": "c53a48d48f",
   "kind": "table",
   "style": 3,
-  "rendered": "2026-12-15"
+  "rendered": "2026-12-22"
  },
  "voo-etf-review-total-return-fees": {
-  "hash": "b3cfec583c",
+  "hash": "e926cf7659",
   "kind": "single",
   "style": 3,
-  "rendered": "2026-12-15"
+  "rendered": "2026-12-22"
  },
  "msty-etf-dividend-yield-total-return": {
   "hash": "146b512245",
@@ -42,10 +42,10 @@
   "rendered": "2026-12-16"
  },
  "jepi-vs-jepq": {
-  "hash": "6ec21e5dc9",
+  "hash": "0d4ba6edf2",
   "kind": "vs",
   "style": 3,
-  "rendered": "2026-12-15"
+  "rendered": "2026-12-22"
  },
  "how-much-do-i-need-in-jepi-to-make-1000-a-month": {
   "hash": "6ab028bee5",
@@ -54,22 +54,22 @@
   "rendered": "2026-12-17"
  },
  "yield-vs-total-return": {
-  "hash": "ce5bc883b3",
+  "hash": "8587643ce4",
   "kind": "bars",
   "style": 3,
-  "rendered": "2026-12-15"
+  "rendered": "2026-12-22"
  },
  "qqqi-vs-jepq": {
-  "hash": "4c0a165d0e",
+  "hash": "5b92b3f631",
   "kind": "vs",
   "style": 3,
-  "rendered": "2026-12-15"
+  "rendered": "2026-12-22"
  },
  "qqq-etf-review-total-return-fees": {
-  "hash": "77f1a5b24d",
+  "hash": "d6c77a9e9d",
   "kind": "single",
   "style": 3,
-  "rendered": "2026-12-15"
+  "rendered": "2026-12-22"
  },
  "ulty-etf-dividend-yield-total-return": {
   "hash": "8cc62a7746",
@@ -84,10 +84,10 @@
   "rendered": "2026-12-14"
  },
  "qdte-vs-xdte": {
-  "hash": "db5fa1e16c",
+  "hash": "32d4ae8de2",
   "kind": "vs",
   "style": 3,
-  "rendered": "2026-12-15"
+  "rendered": "2026-12-22"
  },
  "jepq-etf-dividend-yield-total-return": {
   "hash": "976d02e34b",
@@ -102,10 +102,10 @@
   "rendered": "2026-12-17"
  },
  "schd-vs-jepi": {
-  "hash": "d70f70f99c",
+  "hash": "cc50874b0b",
   "kind": "vs",
   "style": 3,
-  "rendered": "2026-12-15"
+  "rendered": "2026-12-22"
  },
  "how-much-do-i-need-in-schd-to-make-1000-a-month": {
   "hash": "9c2910b290",
@@ -114,118 +114,118 @@
   "rendered": "2026-12-21"
  },
  "schd-etf-dividend-yield-total-return": {
-  "hash": "f5a650b439",
+  "hash": "9a1886415e",
   "kind": "single",
   "style": 3,
-  "rendered": "2026-12-15"
+  "rendered": "2026-12-22"
  },
  "highest-yield-etfs-no-price-decay": {
-  "hash": "e7ab757702",
+  "hash": "73f84ab3f6",
   "kind": "bars",
   "style": 3,
-  "rendered": "2026-12-15"
+  "rendered": "2026-12-22"
  },
  "leveraged-etf-decay": {
-  "hash": "be4b9cb4a1",
+  "hash": "46a1c8d503",
   "kind": "vs",
   "style": 3,
-  "rendered": "2026-12-15"
+  "rendered": "2026-12-22"
  },
  "0dte-covered-call-etfs": {
-  "hash": "9e353dda54",
+  "hash": "c43a527cef",
   "kind": "bars",
   "style": 3,
-  "rendered": "2026-12-15"
+  "rendered": "2026-12-22"
  },
  "best-monthly-dividend-etfs": {
-  "hash": "d41e0c2a8a",
+  "hash": "c4a9023eef",
   "kind": "table",
   "style": 3,
-  "rendered": "2026-12-15"
+  "rendered": "2026-12-22"
  },
  "section-1256-etfs-taxes": {
-  "hash": "3e2eeed8d2",
+  "hash": "708761d89a",
   "kind": "bars",
   "style": 3,
-  "rendered": "2026-12-15"
+  "rendered": "2026-12-22"
  },
  "what-is-return-of-capital-etf": {
-  "hash": "dd52d3daee",
+  "hash": "d02f81a591",
   "kind": "bars",
   "style": 3,
-  "rendered": "2026-12-15"
+  "rendered": "2026-12-22"
  },
  "alpha-picks-review": {
-  "hash": "88efd27732",
+  "hash": "2f4c98f607",
   "kind": "vs",
   "style": 3,
-  "rendered": "2026-12-15"
+  "rendered": "2026-12-22"
  },
  "best-dividend-etfs-for-roth-ira": {
-  "hash": "6d9ef31e21",
+  "hash": "05c4b000a2",
   "kind": "table",
   "style": 3,
-  "rendered": "2026-12-15"
+  "rendered": "2026-12-22"
  },
  "best-dividend-etfs-for-beginners": {
-  "hash": "6007019fbc",
+  "hash": "63aece579c",
   "kind": "table",
   "style": 3,
-  "rendered": "2026-12-15"
+  "rendered": "2026-12-22"
  },
  "chpy-dividend-history": {
-  "hash": "27ae9fd110",
+  "hash": "baca96dab5",
   "kind": "table",
   "style": 3,
-  "rendered": "2026-12-15"
+  "rendered": "2026-12-22"
  },
  "covered-call-etfs-explained": {
-  "hash": "f83a3d1d8b",
+  "hash": "84e812e55f",
   "kind": "bars",
   "style": 3,
-  "rendered": "2026-12-15"
+  "rendered": "2026-12-22"
  },
  "weekly-pay-etfs-10000": {
-  "hash": "372f6596eb",
+  "hash": "a559341734",
   "kind": "table",
   "style": 3,
-  "rendered": "2026-12-15"
+  "rendered": "2026-12-22"
  },
  "growth-etf-scoreboard": {
-  "hash": "4fb5a454d7",
+  "hash": "692dcd68f5",
   "kind": "table",
   "style": 3,
-  "rendered": "2026-12-15"
+  "rendered": "2026-12-22"
  },
  "expense-ratio-math": {
-  "hash": "92f8a1677c",
+  "hash": "aa912fb50d",
   "kind": "table",
   "style": 3,
-  "rendered": "2026-12-15"
+  "rendered": "2026-12-22"
  },
  "schd-vs-vym-vs-dgro-vs-vig": {
-  "hash": "8569e2e042",
+  "hash": "9b3d18e911",
   "kind": "table",
   "style": 3,
-  "rendered": "2026-12-15"
+  "rendered": "2026-12-22"
  },
  "how-etfs-work": {
-  "hash": "21bb950c46",
+  "hash": "3c9d5b1a5f",
   "kind": "bars",
   "style": 3,
-  "rendered": "2026-12-15"
+  "rendered": "2026-12-22"
  },
  "drip-reinvest-or-spend": {
-  "hash": "900db6687d",
+  "hash": "503a480b93",
   "kind": "bars",
   "style": 3,
-  "rendered": "2026-12-15"
+  "rendered": "2026-12-22"
  },
  "msty-vs-ulty": {
-  "hash": "c3c057eef4",
+  "hash": "3b3d935b19",
   "kind": "vs",
   "style": 3,
-  "rendered": "2026-12-15"
+  "rendered": "2026-12-22"
  },
  "schg-vs-qqq": {
   "hash": "04dc5d70ac",
