@@ -165,7 +165,8 @@ const NETWORK=[
   {name:"TopDividendTools",domain:"topdividendtools.com",desc:"Calculators and tools for dividend investors, from DRIP to yield on cost.",color:"#5b3a8c",mark:"TT"},
   {name:"DividendProjection",domain:"dividendprojection.com",desc:"Project your future dividend income with live yields from our database.",color:"#0f5f8a",mark:"DP"},
   {name:"PhotonicsETFs",domain:"photonicsetfs.com",desc:"Tracking the ETFs behind lasers, optical networking and the photonics buildout.",color:"#05070E",mark:"PH"},
-  {name:"EverythingETFs",domain:"everythingetfs.com",desc:"Every U.S. ETF in one place: live rankings, new filings, screeners and deep-dive data.",color:"#14805a",mark:"EE"}
+  {name:"EverythingETFs",domain:"everythingetfs.com",desc:"Every U.S. ETF in one place: live rankings, new filings, screeners and deep-dive data.",color:"#14805a",mark:"EE"},
+  {name:"EveryStockTool",domain:"everystocktool.com",desc:"Every stock market tool in one place: screeners, charts, research and trackers.",color:"#0B1220",mark:"ES"}
 ];
 const NAV=[["Latest","/latest"],["Screener","/screener"],["Income","/dividend"],["Weekly Pay","/weekly"],["Growth","/growth"],["ETF 101","/learn"],["Tools","/tools"],["Network","/network"]];
 const TAPE="SCHD,JEPI,JEPQ,QQQI,SPYI,VOO,DIVO,GPIQ,GPIX,VYM,DGRO,QQQ,VUG,SCHG,VGT,QDTE,XDTE,FEPI,QYLD,BALI,IDVO,HDV,NOBL,MSTY,ULTY";
