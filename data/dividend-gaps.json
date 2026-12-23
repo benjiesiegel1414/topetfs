@@ -115,7 +115,7 @@
   {
    "sym": "MAXI",
    "freq": "monthly",
-   "every": 32,
+   "every": 30,
    "issues": [
     "gap of 90 days between 2026-01-27 and 2026-04-27"
    ],
