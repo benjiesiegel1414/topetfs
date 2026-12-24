@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23",
+ "checked": "2026-12-24",
  "fixed": [
   "AIYY: added 1 payout from StockAnalysis",
   "AMDY: added 1 payout from StockAnalysis",
@@ -47,6 +47,7 @@
   "SMCY: added 1 payout from StockAnalysis",
   "SNOY: added 1 payout from StockAnalysis",
   "SPCI: added 20 payouts from StockAnalysis",
+  "SPHY: added 1 payout from StockAnalysis",
   "TDAX: added 1 payout from StockAnalysis",
   "TSLY: added 1 payout from StockAnalysis",
   "TSMY: added 1 payout from StockAnalysis",
@@ -77,7 +78,7 @@
    "freq": "quarterly",
    "every": 91,
    "issues": [
-    "latest payout 2026-06-04 is 202 days old (normally every ~91 days)",
+    "latest payout 2026-06-04 is 203 days old (normally every ~91 days)",
     "gap of 156 days between 2025-12-30 and 2026-06-04"
    ],
    "triedStockAnalysis": true
