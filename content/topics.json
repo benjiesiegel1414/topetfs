@@ -2519,7 +2519,9 @@
    "angle": "Answer the question directly at the top, then walk through a worked example step by step, common mistakes, and a short checklist.",
    "source": "autocomplete",
    "found": "2026-12-03",
-   "status": "pending"
+   "status": "published",
+   "date": "2026-12-24",
+   "words": 2245
   },
   {
    "slug": "how-many-etfs-should-i-have-in-my-brokerage-account",
