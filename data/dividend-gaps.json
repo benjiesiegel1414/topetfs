@@ -52,7 +52,7 @@
   "TSLY: added 1 payout from StockAnalysis",
   "TSMY: added 1 payout from StockAnalysis",
   "ULTY: added 1 payout from StockAnalysis",
-  "VAIE: added 2 payouts from StockAnalysis",
+  "VAIE: added 3 payouts from StockAnalysis",
   "WNTR: added 1 payout from StockAnalysis",
   "XDTE: added 1 payout from StockAnalysis",
   "XOMO: added 1 payout from StockAnalysis",
@@ -154,6 +154,7 @@
    "freq": "weekly",
    "every": 7,
    "issues": [
+    "gap of 14 days between 2026-07-31 and 2026-08-14",
     "gap of 14 days between 2026-07-17 and 2026-07-31"
    ],
    "triedStockAnalysis": true
