@@ -251,7 +251,7 @@ function foot(){
     <div><a class="brand" href="/">${LOGO}<span>Top<b>ETFs</b></span></a><p>Plain-English ETF research with live numbers. Income, weekly pay, growth and the math behind all of it.</p><p><a class="btn btn-gold" href="https://topdividendetfspro.com/" target="_blank" rel="noopener">Try TopDividendETFsPRO</a></p></div>
     <div><h4>Sections</h4><ul>${NAV.map(([n,h])=>`<li><a href="${h}">${n}</a></li>`).join("")}<li><a href="/etfs/">All ETFs A-Z</a></li></ul></div>
     <div><h4>Our network</h4><ul>${NETWORK.map(n=>`<li><a href="https://${n.domain}/" target="_blank" rel="noopener">${n.name}.com</a></li>`).join("")}</ul></div>
-    <div><h4>Latest</h4><ul>${arts.map(a=>`<li><a href="/articles/${a.slug}">${esc(a.short||a.title)}</a></li>`).join("")}</ul><h4 style="margin-top:18px">Company</h4><ul><li><a href="/about">About</a></li><li><a href="/author/benjie-siegel">Our founder</a></li><li><a href="/contact">Contact</a></li><li><a href="/privacy">Privacy policy</a></li><li><a href="/disclaimer">Disclaimer</a></li><li><a href="/partner-with-us">Partner with us</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
+    <div><h4>Latest</h4><ul>${arts.map(a=>`<li><a href="/articles/${a.slug}">${esc(a.short||a.title)}</a></li>`).join("")}</ul><h4 style="margin-top:18px">Company</h4><ul><li><a href="/about">About</a></li><li><a href="/author/benjie-siegel">Our founder</a></li><li><a href="/contact">Contact</a></li><li><a href="/privacy">Privacy policy</a></li><li><a href="/disclaimer">Disclaimer</a></li><li><a href="/advertise">Advertise</a></li><li><a href="/feed.xml">RSS</a></li></ul></div>
   </div>
   <p class="disclaimer">${DISCLAIMER}</p>
   <div class="foot-bottom"><span>&copy; ${BUILD_DATE.getFullYear()} Dividend Empire LLC. All rights reserved.</span><button class="theme-toggle" type="button">Toggle dark mode</button></div>
@@ -408,6 +408,8 @@ hub("learn.html","learn","ETF 101: how ETFs work, explained | TopETFs","ETF 101"
 // Tools: hub + one page per tool (scripts/tools-pages.mjs)
 const TOOL_PAGES=buildTools({page,out,esc,proBand,SITE,ALL,F});
 const PARTNER_PAGES=buildPartner({page,out,esc,SITE,ALL,NETWORK,EMAIL});
+// /advertise is now the one advertising page (static advertise.html in the repo root); the old partner page forwards to it.
+out["partner-with-us.html"]=`<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Advertise on TopETFs.com</title><link rel="canonical" href="${SITE}/advertise"><meta name="robots" content="noindex,follow"><meta http-equiv="refresh" content="0;url=/advertise"></head><body><p><a href="/advertise">Advertise on TopETFs.com</a></p><script>location.replace("/advertise"+location.hash)</script></body></html>`;
 const ETF_PAGES=buildEtfPages({page,out,esc,F,ALL,SITE,ARTICLES,proBand});
 
 export function dripWidget(){ return `<div class="figure" data-w="drip" id="drip"><p class="figure-title">DRIP compounding calculator</p><p class="figure-sub">Reinvesting dividends vs. spending them</p>
@@ -481,7 +483,7 @@ out["contact.html"]=page({title:"Contact TopETFs",desc:"Contact TopETFs for corr
 <div class="contact-card"><div><div class="label">Email</div><a class="contact-email" href="mailto:${EMAIL}">${EMAIL}</a><p class="muted" style="margin:6px 0 0">We usually reply within one to two business days.</p></div><a class="btn btn-navy" href="mailto:${EMAIL}">Send an email</a></div>
 <div class="grid-3" style="margin-top:22px">
 <div class="net-card"><h3>Corrections</h3><p>Spot a number that looks off or a fund detail that has changed? Send the ticker and the page link and we will check it against the source.</p></div>
-<div class="net-card"><h3>Partnerships and sponsorships</h3><p>ETF issuers and financial brands can reach our audience across the TopETFs network. Email us or see our <a href="https://topdividendetfs.com/advertise.html">advertising page</a>.</p></div>
+<div class="net-card"><h3>Partnerships and sponsorships</h3><p>ETF issuers and financial brands can reach our audience across the TopETFs network. Email us or see our <a href="/advertise">advertising page</a>.</p></div>
 <div class="net-card"><h3>Questions and feedback</h3><p>Ideas for a story, a calculator or a data feature? We would love to hear them.</p></div>
 </div>
 <div class="callout" style="margin-top:26px"><strong>Please note</strong>We cannot give personal investment advice or tell you whether to buy or sell a specific fund. For decisions about your own money, please talk with a licensed financial advisor.</div>
@@ -747,7 +749,7 @@ const fingerprint=html=>{ const body=(html.match(/<main[\s\S]*<\/main>/)||[html]
 function lastmod(u){ const f=urlFile(u); const html=out[f]; if(html==null) return SM_STATE[u]?.d||SM_TODAY; const fp=fingerprint(html); const prev=SM_STATE[u]; if(prev&&prev.h===fp) return prev.d; SM_STATE[u]={h:fp,d:SM_TODAY}; return SM_TODAY; }
 
 // sitemap, rss, robots, CNAME, favicon
-const pages=["/","/screener",...SCREENER_PAGES.slice(1),"/latest","/dividend","/weekly","/growth","/learn","/tools",...TOOL_PAGES,...PARTNER_PAGES,...ETF_PAGES.filter(u=>!/-(alternatives|dividend-calculator)$/.test(u)),"/network","/about","/author/benjie-siegel","/contact","/privacy","/disclaimer"];
+const pages=["/","/screener",...SCREENER_PAGES.slice(1),"/latest","/dividend","/weekly","/growth","/learn","/tools",...TOOL_PAGES,...ETF_PAGES.filter(u=>!/-(alternatives|dividend-calculator)$/.test(u)),"/network","/advertise","/about","/author/benjie-siegel","/contact","/privacy","/disclaimer"];
 out["sitemap.xml"]=`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map(p=>`  <url><loc>${SITE}${p}</loc><lastmod>${lastmod(p)}</lastmod></url>`).join("\n")}\n${ARTICLES.map(a=>`  <url><loc>${SITE}/articles/${a.slug}</loc><lastmod>${a.date}</lastmod></url>`).join("\n")}\n</urlset>\n`;
 out["feed.xml"]=`<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>TopETFs</title><link>${SITE}/</link><description>ETF research with live data</description>\n${ARTICLES.map(a=>`<item><title>${esc(a.title)}</title><link>${SITE}/articles/${a.slug}</link><guid>${SITE}/articles/${a.slug}</guid><pubDate>${new Date(a.date+"T12:00:00Z").toUTCString()}</pubDate><description>${esc(a.dek)}</description></item>`).join("\n")}\n</channel></rss>\n`;
 out["robots.txt"]=`User-agent: *\nAllow: /\nDisallow: /content/\nDisallow: /scripts/\n\nSitemap: ${SITE}/sitemap.xml\n`;
