@@ -2575,7 +2575,9 @@
    "angle": "Answer the question directly at the top, then walk through a worked example step by step, common mistakes, and a short checklist.",
    "source": "autocomplete",
    "found": "2026-12-03",
-   "status": "pending"
+   "status": "published",
+   "date": "2026-12-26",
+   "words": 2233
   },
   {
    "slug": "how-to-invest-in-index-funds-for-long-term",
