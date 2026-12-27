@@ -252,10 +252,10 @@
   "rendered": "2026-12-26"
  },
  "schg-etf-review-total-return-fees": {
-  "hash": "9e22765a43",
+  "hash": "cf401abd86",
   "kind": "single",
   "style": 3,
-  "rendered": "2026-12-20"
+  "rendered": "2026-12-27"
  },
  "how-do-etf-dividends-work": {
   "hash": "6b9d98ebe1",
@@ -288,10 +288,10 @@
   "rendered": "2026-12-14"
  },
  "how-long-does-it-take-for-an-etf-to-settle": {
-  "hash": "b3290becf9",
+  "hash": "35869bddc1",
   "kind": "vs",
   "style": 3,
-  "rendered": "2026-12-20"
+  "rendered": "2026-12-27"
  },
  "investing-a-lump-sum-for-monthly-income": {
   "hash": "aa946b2401",
@@ -372,10 +372,10 @@
   "rendered": "2026-12-14"
  },
  "can-an-etf-go-to-zero": {
-  "hash": "be42b5fe1a",
+  "hash": "1168368837",
   "kind": "vs",
   "style": 3,
-  "rendered": "2026-12-20"
+  "rendered": "2026-12-27"
  },
  "fractional-shares-etf": {
   "hash": "82be855f8d",
