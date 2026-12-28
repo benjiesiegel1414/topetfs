@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27",
+ "checked": "2026-12-28",
  "fixed": [
   "AIYY: added 1 payout from StockAnalysis",
   "AMDY: added 1 payout from StockAnalysis",
@@ -61,24 +61,16 @@
   "YBTC: added 1 payout from StockAnalysis",
   "YETH: added 1 payout from StockAnalysis",
   "YMAG: added 1 payout from StockAnalysis",
-  "YMAX: added 1 payout from StockAnalysis"
+  "YMAX: added 1 payout from StockAnalysis",
+  "YSPC: added 1 payout from StockAnalysis"
  ],
  "needsReview": [
-  {
-   "sym": "BAMG",
-   "freq": "quarterly",
-   "every": 91,
-   "issues": [
-    "gap of 609 days between 2024-12-27 and 2026-08-28"
-   ],
-   "triedStockAnalysis": true
-  },
   {
    "sym": "BUL",
    "freq": "quarterly",
    "every": 91,
    "issues": [
-    "latest payout 2026-06-04 is 206 days old (normally every ~91 days)",
+    "latest payout 2026-06-04 is 207 days old (normally every ~91 days)",
     "gap of 156 days between 2025-12-30 and 2026-06-04"
    ],
    "triedStockAnalysis": true
