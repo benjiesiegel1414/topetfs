@@ -2645,7 +2645,9 @@
    "angle": "Answer the question directly at the top, then walk through a worked example step by step, common mistakes, and a short checklist.",
    "source": "autocomplete",
    "found": "2026-12-03",
-   "status": "pending"
+   "status": "published",
+   "date": "2026-12-28",
+   "words": 1716
   },
   {
    "slug": "how-many-etfs-should-i-have-in-my-roth-ira-portfolio",
