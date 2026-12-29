@@ -54,6 +54,7 @@
   "ULTY: added 1 payout from StockAnalysis",
   "VAIE: added 3 payouts from StockAnalysis",
   "WNTR: added 1 payout from StockAnalysis",
+  "WTPI: added 1 payout from StockAnalysis",
   "XDTE: added 1 payout from StockAnalysis",
   "XOMO: added 1 payout from StockAnalysis",
   "XYZY: added 1 payout from StockAnalysis",
@@ -163,7 +164,7 @@
   {
    "sym": "WTPI",
    "freq": "monthly",
-   "every": 30,
+   "every": 32,
    "issues": [
     "gap of 58 days between 2026-01-27 and 2026-03-26"
    ],
