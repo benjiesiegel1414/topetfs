@@ -2687,7 +2687,9 @@
    "angle": "Answer the question directly at the top, then walk through a worked example step by step, common mistakes, and a short checklist.",
    "source": "autocomplete",
    "found": "2026-12-15",
-   "status": "pending"
+   "status": "published",
+   "date": "2026-12-29",
+   "words": 2008
   },
   {
    "slug": "what-happens-to-index-funds-when-the-market-crashes",
