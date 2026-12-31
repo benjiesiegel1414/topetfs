@@ -48,10 +48,10 @@
   "rendered": "2026-12-29"
  },
  "how-much-do-i-need-in-jepi-to-make-1000-a-month": {
-  "hash": "4a2597c387",
+  "hash": "673dc3583d",
   "kind": "need",
   "style": 3,
-  "rendered": "2026-12-24"
+  "rendered": "2026-12-31"
  },
  "yield-vs-total-return": {
   "hash": "ee9712b593",
@@ -90,16 +90,16 @@
   "rendered": "2026-12-29"
  },
  "jepq-etf-dividend-yield-total-return": {
-  "hash": "7aa027002d",
+  "hash": "4f73f08636",
   "kind": "single",
   "style": 3,
-  "rendered": "2026-12-24"
+  "rendered": "2026-12-31"
  },
  "jepi-etf-dividend-yield-total-return": {
-  "hash": "e96b73ae39",
+  "hash": "7654d0b110",
   "kind": "single",
   "style": 3,
-  "rendered": "2026-12-24"
+  "rendered": "2026-12-31"
  },
  "schd-vs-jepi": {
   "hash": "e76ea9a708",
@@ -234,10 +234,10 @@
   "rendered": "2026-12-30"
  },
  "what-is-an-etf": {
-  "hash": "b402acf185",
+  "hash": "b7783c6019",
   "kind": "vs",
   "style": 3,
-  "rendered": "2026-12-24"
+  "rendered": "2026-12-31"
  },
  "spyi-vs-jepi": {
   "hash": "c02b19c10a",

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "fixed": [
   "AIYY: added 1 payout from StockAnalysis",
   "AMDY: added 1 payout from StockAnalysis",
@@ -7,7 +7,7 @@
   "APLY: added 1 payout from StockAnalysis",
   "BABO: added 1 payout from StockAnalysis",
   "BRKC: added 1 payout from StockAnalysis",
-  "CHPY: added 2 payouts from StockAnalysis",
+  "CHPY: added 1 payout from StockAnalysis",
   "CONY: added 1 payout from StockAnalysis",
   "CRCO: added 1 payout from StockAnalysis",
   "CRSH: added 1 payout from StockAnalysis",
@@ -20,16 +20,16 @@
   "GDXY: added 1 payout from StockAnalysis",
   "GMEY: added 1 payout from StockAnalysis",
   "GOOY: added 1 payout from StockAnalysis",
-  "GPTY: added 2 payouts from StockAnalysis",
+  "GPTY: added 1 payout from StockAnalysis",
   "HIYY: added 1 payout from StockAnalysis",
   "HOOY: added 1 payout from StockAnalysis",
   "INYY: added 1 payout from StockAnalysis",
   "IWMY: added 1 payout from StockAnalysis",
   "JPO: added 1 payout from StockAnalysis",
   "KYLD: added 1 payout from StockAnalysis",
-  "LFGY: added 2 payouts from StockAnalysis",
+  "LFGY: added 1 payout from StockAnalysis",
   "MARO: added 1 payout from StockAnalysis",
-  "MINY: added 2 payouts from StockAnalysis",
+  "MINY: added 1 payout from StockAnalysis",
   "MRNY: added 1 payout from StockAnalysis",
   "MSFO: added 1 payout from StockAnalysis",
   "MSTY: added 1 payout from StockAnalysis",
@@ -43,7 +43,7 @@
   "RDTE: added 1 payout from StockAnalysis",
   "RDYY: added 1 payout from StockAnalysis",
   "SEPI: added 2 payouts from StockAnalysis",
-  "SLTY: added 2 payouts from StockAnalysis",
+  "SLTY: added 1 payout from StockAnalysis",
   "SMCY: added 1 payout from StockAnalysis",
   "SNOY: added 1 payout from StockAnalysis",
   "SPCI: added 20 payouts from StockAnalysis",
@@ -51,7 +51,7 @@
   "TDAX: added 1 payout from StockAnalysis",
   "TSLY: added 1 payout from StockAnalysis",
   "TSMY: added 1 payout from StockAnalysis",
-  "ULTY: added 2 payouts from StockAnalysis",
+  "ULTY: added 1 payout from StockAnalysis",
   "VAIE: added 3 payouts from StockAnalysis",
   "WNTR: added 1 payout from StockAnalysis",
   "WTPI: added 1 payout from StockAnalysis",
@@ -61,8 +61,8 @@
   "YBIT: added 1 payout from StockAnalysis",
   "YBTC: added 1 payout from StockAnalysis",
   "YETH: added 1 payout from StockAnalysis",
-  "YMAG: added 2 payouts from StockAnalysis",
-  "YMAX: added 2 payouts from StockAnalysis",
+  "YMAG: added 1 payout from StockAnalysis",
+  "YMAX: added 1 payout from StockAnalysis",
   "YSPC: added 1 payout from StockAnalysis"
  ],
  "needsReview": [
@@ -71,7 +71,7 @@
    "freq": "quarterly",
    "every": 91,
    "issues": [
-    "latest payout 2026-06-04 is 209 days old (normally every ~91 days)",
+    "latest payout 2026-06-04 is 210 days old (normally every ~91 days)",
     "gap of 156 days between 2025-12-30 and 2026-06-04"
    ],
    "triedStockAnalysis": true
