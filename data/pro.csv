@@ -196,13 +196,14 @@ NBOS,Neuberger Option Strategy ETF,Neuberger,8.50%,C,0.59%,505M,36%,NO,1/29/2024
 PAPI,Parametric Equity Premium Income ETF,Parametric,7.90%,B,0.29%,609M,37%,NO,10/16/2023,Monthly,B
 SPYD,SPDR Portfolio S&P 500 High Dividend ETF,State Street,4.60%,B,0.07%,7577M,163%,NO,10/21/2015,Quarterly,B+
 DJIA,Global X Dow 30 Covered Call ETF,Global X,8.10%,B,0.60%,197M,38%,YES,2/23/2022,Monthly,C-
-MAGP,Roundhill Magnificent Seven Plus ETF,Roundhill,0.10%,A,0.35%,41M,3%,NO,,,
+MAGP,Roundhill Magnificent Seven Plus ETF,Roundhill,0.10%,A,0.35%,41M,3%,NO,11/12/2026,Annual,B
 WTPI,WisdomTree Equity Premium Income Fund,WisdomTree,12.20%,C,0.44%,548M,128%,NO,2/24/2016,Monthly,C+
-RSPA,Invesco S&P 500 Equal Weight Income Advantage ETF,Invesco,9.30%,B,0.29%,1435M,30%,NO,7/17/2024,Monthly,A-
-PBP,Invesco S&P 500 BuyWrite ETF,Invesco,9.80%,B,0.29%,397M,164%,YES,12/20/2007,Monthly,C+
-EFAV,iShares MSCI EAFE Min Vol Factor ETF,iShares,3.00%,B,0.20%,5431M,187%,NO,10/18/2011,Semi-Annual,B-
-CRCO,YieldMax CRCL Option Income Strategy ETF,YieldMax,75.10%,B,1.01%,16M,-60%,YES,9/30/2025,Weekly,
-CVNY,YieldMax CVNA Option Income Strategy ETF,YieldMax,70.80%,B,1.09%,41M,56%,YES,1/29/2025,Weekly,
-YSPC,YieldMax SPCX Option Income Strategy ETF,YieldMax,70.00%,B,1.01%,49M,7%,YES,7/14/2026,Weekly,
-EFAA,Invesco MSCI EAFE Income Advantage ETF,Invesco,8.20%,B,0.39%,651M,29%,NO,7/17/2024,Monthly,
-FYEE,Fidelity Yield Enhanced Equity ETF,Fidelity,9.60%,B,0.28%,401M,44%,NO,4/9/2024,Quarterly,A-
+RSPA,Invesco S&P 500 Equal Weight Income Advantage ETF,Invesco,9.30%,B,0.29%,1460M,28%,NO,7/17/2024,Monthly,A-
+PBP,Invesco S&P 500 BuyWrite ETF,Invesco,9.80%,B,0.29%,400M,162%,YES,12/20/2007,Monthly,C+
+EFAV,iShares MSCI EAFE Min Vol Factor ETF,iShares,3.80%,B,0.20%,5448M,185%,NO,10/18/2011,Semi-Annual,B-
+CRCO,YieldMax CRCL Option Income Strategy ETF,YieldMax,75.50%,B,1.01%,15M,-61%,YES,9/30/2025,Weekly,F
+CVNY,YieldMax CVNA Option Income Strategy ETF,YieldMax,85.20%,B,1.09%,41M,51%,YES,1/29/2025,Weekly,C+
+YSPC,YieldMax SPCX Option Income Strategy ETF,YieldMax,80.70%,B,1.01%,49M,3%,YES,7/14/2026,Weekly,B
+EFAA,Invesco MSCI EAFE Income Advantage ETF,Invesco,8.20%,B,0.39%,651M,28%,NO,7/17/2024,Monthly,A-
+FYEE,Fidelity Yield Enhanced Equity ETF,Fidelity,9.70%,B,0.28%,400M,41%,NO,4/9/2024,Quarterly,A-
+XSHP,Kurv SpaceX Enhanced Income ETF,Kurv,33.20%,A,0.99%,15M,-12%,YES,6/16/2026,Monthly,F
