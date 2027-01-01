@@ -207,5 +207,9 @@ YSPC,YieldMax SPCX Option Income Strategy ETF,YieldMax,80.70%,B,1.01%,50M,5%,YES
 EFAA,Invesco MSCI EAFE Income Advantage ETF,Invesco,8.30%,B,0.39%,651M,28%,NO,7/17/2024,Monthly,A-
 FYEE,Fidelity Yield Enhanced Equity ETF,Fidelity,9.70%,B,0.28%,400M,42%,NO,4/9/2024,Quarterly,A-
 XSHP,Kurv SpaceX Enhanced Income ETF,Kurv,33.20%,A,0.99%,15M,-11%,YES,6/16/2026,Monthly,F
-CGDV,Capital Group Dividend Value ETF,Capital Group,1.50%,A,0.33%,39400M,105%,NO,2/22/2022,Quarterly,
-PVAL,Putnam Focused Large Cap Value ETF,Putnam,0.90%,A,0.55%,16940M,123%,NO,5/25/2021,Quarterly,
+CGDV,Capital Group Dividend Value ETF,Capital Group,1.50%,A,0.33%,39400M,105%,NO,2/22/2022,Quarterly,A
+PVAL,Putnam Focused Large Cap Value ETF,Putnam,0.90%,A,0.55%,16940M,123%,NO,5/25/2021,Quarterly,A
+VGIT,Vanguard Intermediate-Term Treasury ETF,Vanguard,4.10%,C,0.03%,43161M,41%,YES,11/19/2009,Monthly,C+
+VCIT,Vanguard Intermediate-Term Corporate Bond ETF,Vanguard,5.20%,C,0.03%,68829M,94%,NO,11/19/2009,Monthly,A-
+BNDS,Infrastructure Capital Bond Income ETF,Infrastructure Capital,9.30%,C,0.88%,77M,6%,YES,1/15/2025,Monthly,B
+MUB,iShares National Muni Bond ETF,iShares,3.40%,A,0.05%,55465M,73%,NO,9/7/2007,Monthly,B+
