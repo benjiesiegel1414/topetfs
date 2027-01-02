@@ -3,10 +3,10 @@ AMYY,GraniteShares YieldBOOST AMD ETF,GraniteShares,69%,B,1.07%,6.9M,20%,YES,9/1
 XBTY,GraniteShares YieldBOOST Bitcoin ETF,GraniteShares,31%,B,1.15%,6.1M,-43%,YES,5/12/2025,Weekly,F
 COYY,GraniteShares YieldBOOST COIN ETF,GraniteShares,42%,B,1.07%,7.3M,-73%,YES,7/28/2025,Weekly,F
 HOYY,GraniteShares YieldBOOST HOOD ETF,GraniteShares,69%,B,1.07%,4M,-56%,YES,9/30/2025,Weekly,F
-NVYY,GraniteShares YieldBOOST NVDA ETF,GraniteShares,30%,B,1.07%,14M,2%,YES,5/12/2025,Weekly,C-
+NVYY,GraniteShares YieldBOOST NVDA ETF,GraniteShares,30%,B,1.07%,14M,2%,YES,5/12/2025,Weekly,D+
 TQQY,GraniteShares YieldBOOST QQQ ETF,GraniteShares,26%,B,1.15%,3.6M,-10%,YES,2/26/2025,Weekly,F
 SMYY,GraniteShares YieldBOOST SMCI ETF,GraniteShares,78%,B,1.07%,3.4M,-41%,YES,9/30/2025,Weekly,F
-YSPY,GraniteShares YieldBOOST SPY ETF,GraniteShares,10%,B,1.15%,5.5M,7%,YES,2/26/2025,Weekly,B-
+YSPY,GraniteShares YieldBOOST SPY ETF,GraniteShares,10%,B,1.15%,5.5M,7%,YES,2/26/2025,Weekly,C
 TSYY,GraniteShares YieldBOOST TSLA ETF,GraniteShares,45%,B,1.15%,49M,-31%,YES,12/18/2024,Weekly,F
 AHD,GraniteShares Autocallable HOOD ETF,GraniteShares,36%,B,1.07%,5.7M,17%,YES,5/16/2026,Weekly,B
 CONY,YieldMax COIN Option Income Strategy ETF,YieldMax,61%,B,0.99%,177M,-21%,YES,8/14/2023,Weekly,D
@@ -22,14 +22,14 @@ SNOY,YieldMax SNOW Option Income Strategy ETF,YieldMax,76%,B,0.99%,35M,112%,YES,
 YMAX,YieldMax Universe Fund of Option Income ETFs,YieldMax,40.2%,B,1.28%,260M,29%,YES,1/16/2024,weekly,D+
 PYPY,YieldMax PYPL Option Income Strategy ETF,YieldMax,29%,B,0.99%,10M,-5%,YES,9/25/2023,weekly,F
 AMZY,YieldMax AMZN Option Income Strategy ETF,YieldMax,40%,B,0.99%,200M,101%,YES,6/24/2023,weekly,B-
-GOOY,YieldMax GOOGL Option Income Strategy ETF,YieldMax,38%,B,0.99%,164M,49%,YES,6/27/2023,weekly,C+
+GOOY,YieldMax GOOGL Option Income Strategy ETF,YieldMax,38%,B,0.99%,164M,49%,YES,6/27/2023,weekly,C-
 BABO,YieldMax BABA Option Income Strategy ETF,YieldMax,56%,B,0.99%,8.1M,-15%,YES,8/7/2024,weekly,F
 OARK,YieldMax Innovation Option Income Strategy ETF,YieldMax,71%,B,1.00%,22M,34%,YES,11/22/2022,weekly,F
-HOOY,YieldMax HOOD Option Income Strategy ETF,YieldMax,88%,B,0.99%,75M,8%,YES,5/7/2025,weekly,C-
+HOOY,YieldMax HOOD Option Income Strategy ETF,YieldMax,88%,B,0.99%,75M,8%,YES,5/7/2025,weekly,D
 LFGY,YieldMax Crypto Industry & Tech Portfolio Option Income ETF,YieldMax,40.1%,B,1.02%,43M,-31%,YES,1/13/2025,weekly,F
 CHPY,YieldMax Semiconductor Portfolio Option Income ETF,YieldMax,40.2%,B,1.03%,1101M,110%,NO,4/2/2025,weekly,A-
 YMAG,YieldMax Magnificent 7 Fund of Option Income ETFs,YieldMax,32.7%,B,1.12%,232M,57%,YES,1/29/2024,weekly,B
-FBY,YieldMax META Option Income Strategy ETF,YieldMax,71%,B,0.99%,95M,69%,YES,7/27/2023,weekly,C+
+FBY,YieldMax META Option Income Strategy ETF,YieldMax,71%,B,0.99%,95M,69%,YES,7/27/2023,weekly,B-
 SOXY,YieldMax® Target 12™ Semiconductor Option Income ETF,YieldMax,12%,B,1.06%,57M,76%,NO,12/2/2024,Monthly,A-
 IWMY,Defiance R2000 Enhanced Options & 0DTE Income ETF,Defiance,30.7%,B,1.05%,65M,27%,YES,10/30/2023,Monthly,F
 QQQY,Definance Nasdaq 100 Enhanced Options & 0DTE Income ETF,Defiance,30.1%,B,1.01%,158M,41%,YES,9/14/2023,Monthly,D+
@@ -41,23 +41,23 @@ QQQH,NEOS Nasdaq 100 Hedged Equity Income ETF,NEOS,8.8%,B,0.68%,353M,19%,YES,12/
 IWMI,NEOS Russell 2000 High Income ETF,NEOS,14.6%,B,0.68%,1276M,32%,YES,6/25/2024,Monthly,A-
 IYRI,NEOS Real Estate High Income ETF,NEOS,11.0%,C,0.68%,297M,16%,YES,1/14/2025,Monthly,B-
 IAUI,NEOS Gold High Income ETF,NEOS,12.5%,B,0.78%,527M,0%,YES,6/5/2025,Monthly,D+
-BNDI,NEOS Enhanced Income Aggregate Bond ETF,NEOS,5.8%,B,0.58%,290M,13%,YES,8/30/2022,Monthly,B+
+BNDI,NEOS Enhanced Income Aggregate Bond ETF,NEOS,5.8%,B,0.58%,290M,13%,YES,8/30/2022,Monthly,B
 SPYH,NEOS S&P 500 Hedged Equity Income ETF,NEOS,7.7%,B,0.68%,40M,27%,NO,4/2/2025,Monthly,A-
 NIHI,NEOS MSCI EAFE High Income ETF,NEOS,10.5%,B,0.68%,219M,11%,YES,9/17/2025,Monthly,A-
-MLPI,MLP & Energy Infrastructure High Income ETF,NEOS,14.1%,B,0.68%,965M,23%,NO,12/17/2025,Monthly,B
+MLPI,MLP & Energy Infrastructure High Income ETF,NEOS,14.1%,B,0.68%,965M,23%,NO,12/17/2025,Monthly,A-
 XSPI,NEOS Boosted S&P 500 High Income ETF,NEOS,16.6%,B,0.98%,141M,6%,YES,1/29/2026,Monthly,B
 XQQI,NEOS Boosted Nasdaq-100 High Income ETF,NEOS,20.2%,B,0.98%,382M,3%,YES,1/29/2026,Monthly,C+
 XBCI,NEOS Boosted Bitcoin High Income ETF,NEOS,52%,B,0.98%,135M,-52%,YES,2/3/2026,Monthly,F
-DIVO,Amplify CWP Enhanced Dividend Income ETF,Amplify,4.8%,B,0.56%,7689M,206%,NO,12/14/2016,Monthly,A-
-YYY,Amplify High Income ETF,Amplify,14.3%,B,0.50%,627M,74%,YES,6/12/2013,Monthly,D+
+DIVO,Amplify CWP Enhanced Dividend Income ETF,Amplify,4.8%,B,0.56%,7689M,206%,NO,12/14/2016,Monthly,B+
+YYY,Amplify High Income ETF,Amplify,14.3%,B,0.50%,627M,74%,YES,6/12/2013,Monthly,C-
 IDVO,Amplify CWP International Enhanced Dividend Income ETF,Amplify,5.9%,B,0.65%,1140M,86%,NO,9/8/2022,Monthly,A
 QDVO,Amplify CWP Growth & Income ETF,Amplify,10.8%,B,0.56%,709M,40%,NO,8/22/2024,Monthly,A-
 GPIX,Goldman Sachs S&P 500 Premium Income ETF,Goldman Sachs,8.5%,B,0.29%,7348M,74%,NO,10/24/23,Monthly,A
-SCHD,Schwab U.S. Dividend Equity ETF,Schwab,3.1%,A,0.06%,126192M,572%,NO,10/20/2011,Quarterly,A
-DGRO,iShares Core Dividend Growth ETF,iShares,2.0%,A,0.08%,45194M,324%,NO,6/10/2014,Quarterly,A
+SCHD,Schwab U.S. Dividend Equity ETF,Schwab,3.1%,A,0.06%,126192M,572%,NO,10/20/2011,Quarterly,A+
+DGRO,iShares Core Dividend Growth ETF,iShares,2.0%,A,0.08%,45194M,324%,NO,6/10/2014,Quarterly,A+
 DGRW,WisdomTree U.S. Quality Dividend Growth Fund,WisdomTree,1.3%,B,0.28%,16348M,387%,NO,5/22/2013,Monthly,B
-VIG,Vanguard Dividend Appreciation ETF,Vanguard,1.6%,A,0.04%,116894M,625%,NO,4/21/2006,Quarterly,A
-VYM,Vanguard High Dividend Yield ETF,Vanguard,2.4%,A,0.04%,83308M,481%,NO,11/10/2006,Quarterly,A
+VIG,Vanguard Dividend Appreciation ETF,Vanguard,1.6%,A,0.04%,116894M,625%,NO,4/21/2006,Quarterly,A+
+VYM,Vanguard High Dividend Yield ETF,Vanguard,2.4%,A,0.04%,83308M,481%,NO,11/10/2006,Quarterly,A-
 SPHD,Invesco S&P 500 High Dividend Low Volatility ETF,Invesco,4.3%,B,0.30%,3446M,251%,NO,10/18/2012,Monthly,A-
 FDVV,Fidelity High Dividend ETF,Fidelity,3.0%,A,0.15%,10125M,237%,NO,9/12/2016,Quarterly,A
 BATT,Amplify Lithium & Battery Technology ETF,Amplify,2.2%,A,0.59%,78M,-30%,YES,6/6/2018,Annual,F
@@ -65,76 +65,76 @@ COWS,Amplify Cash Flow Dividend Leaders ETF,Amplify,1.3%,A,0.39%,59M,69%,NO,9/13
 BITY,Amplify Bitcoin 2% Monthly Option Income ETF,Amplify,25.0%,B,0.65%,6M,-55%,YES,4/29/2025,Monthly,F
 BAGY,Amplify Bitcoin Max Income Covered Call ETF,Amplify,31.4%,B,0.65%,4.6M,-55%,YES,4/29/2025,Monthly,F
 HCOW,Amplify COWS Covered Call ETF,Amplify,9.8%,A,0.65%,20M,38%,NO,9/20/2023,Monthly,B+
-QDTE,Roundhill Innovation-100 0DTE Covered Call Strategy ETF,Roundhill,27.8%,B,0.97%,1407M,48%,YES,3/7/2024,Weekly,B
-XDTE,Roundhill S&P 500 0DTE Covered Call Strategy ETF,Roundhill,21.4%,B,0.97%,534M,40%,YES,3/7/2024,Weekly,B-
+QDTE,Roundhill Innovation-100 0DTE Covered Call Strategy ETF,Roundhill,27.8%,B,0.97%,1407M,48%,YES,3/7/2024,Weekly,B-
+XDTE,Roundhill S&P 500 0DTE Covered Call Strategy ETF,Roundhill,21.4%,B,0.97%,534M,40%,YES,3/7/2024,Weekly,C+
 YBTC,Roundhill Bitcoin Covered Call Strategy ETF,Roundhill,38.5%,B,0.96%,74M,-17%,YES,1/18/2024,Weekly,F
 PLTW,Roundhill PLTR WeeklyPay ETF,Roundhill,56.7%,B,0.99%,131M,77%,YES,2/19/2025,Weekly,B
 YETH,Roundhill Ether Covered Call Strategy ETF,Roundhill,46.8%,B,0.96%,36M,-53%,YES,9/3/2024,Weekly,F
 COIW,Roundhill COIN WeeklyPay ETF,Roundhill,109.6%,B,0.99%,19M,-75%,YES,2/19/2025,Weekly,F
 RDTE,Roundhill Russell 2000 0DTE Covered Call Strategy ETF,Roundhill,27.2%,B,0.97%,234M,29%,YES,9/10/2024,Weekly,C+
 WEEK,Roundhill Weekly T-Bill ETF,Roundhill,4.0%,B,0.19%,190M,7%,NO,3/6/2025,Weekly,B+
-MAGY,Roundhill Magnificent Seven Covered Call ETF,Roundhill,25.7%,B,0.99%,77M,14%,YES,4/23/2025,Weekly,C+
+MAGY,Roundhill Magnificent Seven Covered Call ETF,Roundhill,25.7%,B,0.99%,77M,14%,YES,4/23/2025,Weekly,C
 TSLW,Roundhill TSLA WeeklyPay ETF,Roundhill,42.8%,B,0.99%,61M,-5%,YES,2/19/2025,Weekly,F
 GOOW,Roundhill GOOGL WeeklyPay ETF,Roundhill,49.7%,B,0.99%,66M,46%,YES,7/24/2025,Weekly,A-
 TOPW,Roundhill Top Weeklypay ETF,Roundhill,55.0%,B,0.99%,108M,-5%,YES,9/4/2025,Weekly,F
 AMDW,AMDW AMD WeeklyPay ETF,Roundhill,48.8%,B,0.99%,151M,210%,NO,7/24/2025,Weekly,A-
-ACKY,VistaShares Target 15 ACKtivist Distribution ETF,VistaShares,14.9%,B,0.95%,41M,3%,YES,9/9/2025,Monthly,C-
+ACKY,VistaShares Target 15 ACKtivist Distribution ETF,VistaShares,14.9%,B,0.95%,41M,3%,YES,9/9/2025,Monthly,C
 OMAH,VistaShares Target 15 Berkshire Select Income ETF,VistaShares,15.6%,B,0.95%,1098M,14%,YES,3/5/2025,Monthly,B-
 DRKY,VistaShares Target 15™ DRUKMacro Distribution ETF,VistaShares,15.6%,B,0.95%,24M,12%,YES,10/8/2025,Monthly,A-
 QUSA,VistaShares Target 15™ USA Quality Income ETF,VistaShares,15.4%,B,0.95%,19M,0%,YES,5/6/2025,Monthly,D
-SIOO,VistaShares Target 15™ S&P 100 Distribution ETF,VistaShares,14.9%,B,0.95%,34M,7%,YES,12/11/2025,Monthly,B
-XYLD,Global X S&P 500 Covered Call ETF,Global X,12.0%,B,0.60%,3335M,97%,YES,6/24/2013,Monthly,C+
-HDV,iShares Core High Dividend ETF,iShares,3.0%,B,0.08%,17048M,417%,NO,3/29/2011,Quarterly,B+
-DVY,iShares Select Dividend ETF,iShares,3.7%,B,0.38%,22661M,587%,NO,11/3/2003,Quarterly,A-
+SIOO,VistaShares Target 15™ S&P 100 Distribution ETF,VistaShares,14.9%,B,0.95%,34M,7%,YES,12/11/2025,Monthly,A-
+XYLD,Global X S&P 500 Covered Call ETF,Global X,12.0%,B,0.60%,3335M,97%,YES,6/24/2013,Monthly,B
+HDV,iShares Core High Dividend ETF,iShares,3.0%,B,0.08%,17048M,417%,NO,3/29/2011,Quarterly,A-
+DVY,iShares Select Dividend ETF,iShares,3.7%,B,0.38%,22661M,587%,NO,11/3/2003,Quarterly,A
 SDY,SPDR S&P Dividend ETF,State Street,2.5%,A,0.35%,22196M,512%,NO,11/8/2005,Quarterly,A
 BALI,iShares US Large Cap Premium Income Active ETF,iShares,7.7%,B,0.35%,1631M,69%,NO,9/26/2023,Monthly,A
-NOBL,ProShares S&P 500 Dividend Aristocrats ETF,ProShares,2.2%,B,0.35%,12120M,274%,NO,10/9/2013,Quarterly,A-
+NOBL,ProShares S&P 500 Dividend Aristocrats ETF,ProShares,2.2%,B,0.35%,12120M,274%,NO,10/9/2013,Quarterly,A
 IDV,iShares International Select Dividend ETF,iShares,5.8%,B,0.50%,8071M,138%,YES,6/11/2007,Quarterly,D+
-VYMI,Vanguard International High Dividend Yield ETF,Vanguard,3.9%,B,0.07%,21612M,185%,NO,2/25/2016,Quarterly,B+
-SCHP,Schwab U.S. TIPS ETF,Schwab,4.9%,B,0.03%,18393M,51%,YES,8/5/2010,Monthly,B-
+VYMI,Vanguard International High Dividend Yield ETF,Vanguard,3.9%,B,0.07%,21612M,185%,NO,2/25/2016,Quarterly,A-
+SCHP,Schwab U.S. TIPS ETF,Schwab,4.9%,B,0.03%,18393M,51%,YES,8/5/2010,Monthly,B
 SCHG,Schwab U.S. Growth ETF,Schwab,0.5%,A,0.04%,60781M,1081%,NO,12/11/2009,Quarterly,A+
-RYLD,Global X Russell 2000 Covered Call ETF,Global X,11.2%,B,0.60%,1251M,49%,YES,4/17/2019,Monthly,D+
+RYLD,Global X Russell 2000 Covered Call ETF,Global X,11.2%,B,0.60%,1251M,49%,YES,4/17/2019,Monthly,C-
 QYLD,Global X Nasdaq 100 Covered Call ETF,Global X,12.3%,B,0.60%,7654M,181%,YES,12/12/2013,Monthly,C
 JEPI,JPMorgan Equity Premium Income ETF,JP Morgan,8.1%,C,0.35%,46461M,95%,NO,5/20/2020,Monthly,B+
 JEPQ,JPMorgan NASDAQ Equity Premium Income ETF,JP Morgan,12.4%,C,0.35%,42074M,77%,NO,5/3/2022,Monthly,A
-MAXI,Simplify Bitcoin Strategy PLUS Income ETF,Simplify,4.8%,C,1.00%,13M,15%,YES,9/29/2022,Monthly,D+
+MAXI,Simplify Bitcoin Strategy PLUS Income ETF,Simplify,4.8%,C,1.00%,13M,15%,YES,9/29/2022,Monthly,F
 BLOX,Nicholas Crypto Income ETF,XFunds,36.0%,B,0.99%,117M,-40%,YES,6/17/2025,Weekly,F
-GIAX,Nicholas Global Equity and Income ETF,XFunds,24.0%,B,1.03%,86M,12%,YES,7/29/2024,Weekly,D+
+GIAX,Nicholas Global Equity and Income ETF,XFunds,24.0%,B,1.03%,86M,12%,YES,7/29/2024,Weekly,F
 SVOL,Simplify Volatility Premium ETF,Simplify,21.9%,C,0.66%,461M,36%,YES,5/12/2021,Monthly,C-
 BITO,ProShares Bitcoin ETF,ProShares,38.2%,C,0.95%,892M,-42%,YES,10/18/2021,Monthly,F
 KQQQ,Kurv Technology Titans Select ETF,Kurv,17.30%,A,1.12%,111M,32%,YES,7/22/2024,Monthly,A-
-FEPI,REX FANG & Innovation Equity Premium Income ETF,REX,25.2%,B,0.65%,602M,53%,YES,10/9/2023,Weekly,C
-AIPI,REX AI Equity Premium Income ETF,REX,34.8%,B,0.65%,404M,41%,YES,6/4/2024,Weekly,C
+FEPI,REX FANG & Innovation Equity Premium Income ETF,REX,25.2%,B,0.65%,602M,53%,YES,10/9/2023,Weekly,C+
+AIPI,REX AI Equity Premium Income ETF,REX,34.8%,B,0.65%,404M,41%,YES,6/4/2024,Weekly,B-
 CEPI,REX Crypto Equity Premium Income ETF,REX,42.5%,B,0.85%,90M,1%,YES,12/4/2024,Weekly,F
-NVII,REX NVDA Growth & Income ETF,REX,58%,B,0.99%,60M,1%,YES,5/28/2025,Weekly,C+
-TSII,REX TSLA Growth And Income ETF,REX,47%,B,0.99%,24M,9%,YES,6/4/2025,Weekly,B
+NVII,REX NVDA Growth & Income ETF,REX,58%,B,0.99%,60M,1%,YES,5/28/2025,Weekly,C-
+TSII,REX TSLA Growth And Income ETF,REX,47%,B,0.99%,24M,9%,YES,6/4/2025,Weekly,C-
 WMTI ,REX WMT Growth And Income ETF,REX,23%,B,0.99%,9.1M,13%,YES,11/4/2025,Weekly,B+
 GPIQ,Goldman Sachs Nasdaq-100 Premium Income ETF,Goldman Sachs,10.5%,C,0.29%,7162M,85%,NO,10/24/2023,Monthly,A
 TSPY,TappAlpha S&P 500 Growth & Daily Income ETF,TappAlpha,14.4%,B,0.99%,408M,32%,YES,8/14/2024,Monthly,A-
 TDAQ,TappAlpha Innovation 100 Growth & Daily Income ETF,TappAlpha,18.2%,B,0.68%,534M,17%,YES,9/4/2025,Monthly,A-
 SPYT,Defiance S&P 500 Income Target ETF,Defiance,21.2%,C,0.87%,156M,33%,YES,3/7/2024,Monthly,B
 ISPY,ProShares S&P 500 High Income ETF,ProShares,6.2%,C,0.56%,1044M,44%,NO,12/18/2023,Monthly,C+
-KGLD,Kurv Gold Enhanced Income ETF,Kurv,17.0%,B,1.00%,146M,2%,YES,7/8/2025,Monthly,C
-TSYX,TappAlpha TSPY LIFT ETF,TappAlpha,16%,A,0.98%,20M,1%,YES,1/7/2025,Weekly,B-
+KGLD,Kurv Gold Enhanced Income ETF,Kurv,17.0%,B,1.00%,146M,2%,YES,7/8/2025,Monthly,C-
+TSYX,TappAlpha TSPY LIFT ETF,TappAlpha,16%,A,0.98%,20M,1%,YES,1/7/2025,Weekly,C
 TDAX, TappAlpha TDAQ LIFT ETF,TappAlpha,18%,B,0.98%,73M,1%,YES,1/7/2026,Weekly,C
 FTHI,First Trust BuyWrite Income ETF,First Trust,9.5%,B,0.76%,2468M,146%,NO,1/6/2014,Monthly,B
-BUYW,Main BuyWrite ETF,Main Managment,6.0%,B,0.99%,1638M,49%,NO,12/29/2015,Monthly,B
+BUYW,Main BuyWrite ETF,Main Managment,6.0%,B,0.99%,1638M,49%,NO,12/29/2015,Monthly,B+
 XLEI,State Street Energy Select Sector SPDR Premium Income ETF ,State Street,21.1%,B,0.35%,239M,36%,NO,7/29/2025,Monthly,A-
-XLKI,State Street Technology Select Sector SPDR Premium Income ETF,State Street,22.1%,B,0.35%,44M,15%,YES,7/29/2025,Monthly,B
+XLKI,State Street Technology Select Sector SPDR Premium Income ETF,State Street,22.1%,B,0.35%,44M,15%,YES,7/29/2025,Monthly,A-
 KNG,FT Vest S&P 500 Dividend Aristocrats Target Income ETF,First Trust,9%,B,0.74%,3376M,112%,NO,3/26/2018,Monthly,A-
 OVL,Overlay Shares Large Cap Equity ETF,Liquid Strategies,10.4%,B,0.79%,545M,185%,NO,9/30/2019,Monthly,A+
-KHPI,Kensington Hedged Premium Income ETF,Kensington,9.1%,B,0.96%,464M,24%,NO,9/3/2024,Monthly,A-
-VOO,Vanguard S&P 500 ETF,Vanguard,1.2%,A,0.03%,1072395M,781%,NO,9/7/2010,Quarterly,A
+KHPI,Kensington Hedged Premium Income ETF,Kensington,9.1%,B,0.96%,464M,24%,NO,9/3/2024,Monthly,B+
+VOO,Vanguard S&P 500 ETF,Vanguard,1.2%,A,0.03%,1072395M,781%,NO,9/7/2010,Quarterly,A+
 QDPL,Pacer Metaurus US Large Cap Dividend Multiplier 400 ETF,Pacer ETFs,4.50%,B,0.60%,1788M,70%,NO,6/12/2021,Monthly,B+
-QSIX,Pacer Metaurus Nasdaq 100 Dividend Multiplier 600 ETF,Pacer ETFs,3.70%,B,0.60%,20M,33%,NO,7/12/2021,Monthly,B+
+QSIX,Pacer Metaurus Nasdaq 100 Dividend Multiplier 600 ETF,Pacer ETFs,3.70%,B,0.60%,20M,33%,NO,7/12/2021,Monthly,A-
 TYLG,Information Technology Covered Call & Growth ETF,Global X,11.7%,B,0.60%,14M,119%,NO,11/21/2022,Monthly,A
-EGGY,NestYield Dynamic Income ETF,NestYield,34%,A,0.95%,119M,-7%,YES,12/26/2024,Monthly,D+
-EGGS,NestYield Total Return ETF,NestYield,24.00%,B,0.95%,47M,-4%,YES,12/26/2024,Monthly,D
-ODTE,ODTE  VegaShares SPX NDX RTY Premium Income ETF,VegaShares,13.40%,B,0.76%,1.8M,-5%,YES,4/2/2026,Weekly,C-
+EGGY,NestYield Dynamic Income ETF,NestYield,34%,A,0.95%,119M,-7%,YES,12/26/2024,Monthly,D
+EGGS,NestYield Total Return ETF,NestYield,24.00%,B,0.95%,47M,-4%,YES,12/26/2024,Monthly,F
+ODTE,ODTE  VegaShares SPX NDX RTY Premium Income ETF,VegaShares,13.40%,B,0.76%,1.8M,-5%,YES,4/2/2026,Weekly,D
 SPCI,Tuttle Capital Space Industry Income Blast ETF,Tuttle Capital,24%,B,0.99%,4.8M,-38%,YES,3/12/2026,Weekly,F
-VAIE,VegaShares US Equity Autocallable Income ETF,VegaShares,19%,B,0.74%,48M,-13%,YES,5/11/2026,Weekly,D
+VAIE,VegaShares US Equity Autocallable Income ETF,VegaShares,19%,B,0.74%,48M,-13%,YES,5/11/2026,Weekly,F
 ROCY,JPMorgan Equity Premium Yield ETF,JP Morgan,7.0%,B,0.35%,987M,9%,NO,3/18/2026,Monthly,B
-OVS,Overlay Shares Small Cap Equity ETF (OVS),Liquid Strategies,10.40%,B,0.83%,41M,98%,NO,9/30/2019,Monthly,A
+OVS,Overlay Shares Small Cap Equity ETF (OVS),Liquid Strategies,10.40%,B,0.83%,41M,98%,NO,9/30/2019,Monthly,A-
 OVF,Overlay Shares Foreign Equity ETF (OVF),Liquid Strategies,10.40%,B,0.83%,63M,68%,NO,9/30/2019,Monthly,C+
 ISBG,IncomeSTKd 1X Bitcoin & 1X Gold Premium ETF,Quantify Funds,10%,B,1.14%,3.8M,-73%,YES,1/20/2026,Weekly,F
 ISSB,IncomeSTKd 1X US Stocks & 1X Bitcoin Premium ETF,Quantify Funds,10%,B,1.14%,1M,-55%,YES,1/20/2026,Weekly,F
@@ -143,34 +143,34 @@ SEPI,Shelton Equity Premium Income ETF,Shelton Capital,8.30%,B,0.54%,215M,19%,NO
 SPUC,Simplify US Equity Income ETF,Simplify,14%,B,0.53%,214M,128%,NO,9/3/2020,Monthly,A-
 QVOL,Infrastructure Capital Nasdaq Option Income ETF,Infrastructure Capital,13.1%,B,0.82%,62M,-11%,YES,5/12/2026,Monthly,F
 VFLO,VictoryShares Free Cash Flow ETF,Victory Shares,1.6%,B,0.39%,12807M,107%,NO,8/7/2023,Monthly,B+
-FOXY,Simplify Currency Strategy ETF,Simplify,9.90%,C,0.81%,149M,15%,NO,2/3/2025,Monthly,B-
+FOXY,Simplify Currency Strategy ETF,Simplify,9.90%,C,0.81%,149M,15%,NO,2/3/2025,Monthly,B
 DRMP ,Tuttle Capital Memory Stack Income Blast ETF,Tuttle Capital,24%,B,0.95%,3.6M,-49%,YES,6/10/2026,Weekly,F
 IACL,GraniteShares US 100 Autocallable Income ETF,GraniteShares,6%,B,0.55%,2M,2%,YES,8/18/2026,Monthly,B
-PDI,PIMCO Dynamic Income Fund ,Pimco,20.00%,C,1.10%,6300M,238%,YES,5/25/2012,Monthly,C+
-PTY,PIMCO Corporate & Income Opportunity Fund ,Pimco,14.10%,C,1.27%,2150M,918%,YES,12/27/2002,Monthly,B
-AMZP,Kurv Yield Premium Strategy Amazon ETF,Kurv,16.90%,A,0.99%,17M,84%,NO,10/31/2023,Monthly,B+
+PDI,PIMCO Dynamic Income Fund ,Pimco,20.00%,C,1.10%,6300M,238%,YES,5/25/2012,Monthly,A-
+PTY,PIMCO Corporate & Income Opportunity Fund ,Pimco,14.10%,C,1.27%,2150M,918%,YES,12/27/2002,Monthly,A-
+AMZP,Kurv Yield Premium Strategy Amazon ETF,Kurv,16.90%,A,0.99%,17M,84%,NO,10/31/2023,Monthly,A
 BIGY,YieldMax® Target 12™ Big 50 Option Income ETF,YieldMax,12%,B,1.09%,27M,24%,YES,10/20/2024,Monthly,A-
 FTQI,First Trust Nasdaq BuyWrite Income ETF,First Trust,13%,B,0.75%,1085M,140%,NO,1/6/2014,Monthly,B
-JPIE,JPMorgan Income ETF,JP Morgan,6%,C,0.39%,12117M,16%,YES,10/28/2021,Monthly,C-
-OVB,Overlay Shares Core Bond ETF,Liquid Strategies,6.40%,C,0.79%,45M,10%,YES,9/30/2019,Monthly,C
-OVM,Overlay Shares Municipal Bond ETF,Liquid Strategies,5.30%,A,0.81%,44M,15%,YES,9/30/2019,Monthly,B-
-OVT,Overlay Shares Short Term Bond ETF,Liquid Strategies,6.80%,C,0.79%,61M,16%,YES,1/14/2021,Monthly,B-
+JPIE,JPMorgan Income ETF,JP Morgan,6%,C,0.39%,12117M,16%,YES,10/28/2021,Monthly,B
+OVB,Overlay Shares Core Bond ETF,Liquid Strategies,6.40%,C,0.79%,45M,10%,YES,9/30/2019,Monthly,C-
+OVM,Overlay Shares Municipal Bond ETF,Liquid Strategies,5.30%,A,0.81%,44M,15%,YES,9/30/2019,Monthly,C+
+OVT,Overlay Shares Short Term Bond ETF,Liquid Strategies,6.80%,C,0.79%,61M,16%,YES,1/14/2021,Monthly,C+
 RDVI,FT Vest Rising Dividend Achievers Target Income ETF,First Trust,8.80%,B,0.75%,3718M,88%,NO,10/19/2022,Monthly,A
-RNTY,YieldMax® Target 12™ Real Estate Option Income ETF,YieldMax,12.00%,C,0.99%,6M,12%,YES,4/16/2025,Monthly,C
+RNTY,YieldMax® Target 12™ Real Estate Option Income ETF,YieldMax,12.00%,C,0.99%,6M,12%,YES,4/16/2025,Monthly,C-
 SGOV,iShares 0-3 Month Treasury Bond ETF,iShares,3.60%,C,0.09%,127703M,22%,NO,5/26/2020,Monthly,B
-SPHY,State Street SPDR Portfolio High Yield Bond ETF,State Street,7.50%,D,0.05%,11553M,93%,YES,6/18/2012,Monthly,B+
+SPHY,State Street SPDR Portfolio High Yield Bond ETF,State Street,7.50%,D,0.05%,11553M,93%,YES,6/18/2012,Monthly,A-
 TPRY,VistaShares Target 15™ TEPRTantrum Contrarian Distribution ETF,VistaShares,15.80%,B,0.95%,3.2M,-11%,YES,2/26/2026,Monthly,F
 TDVI,FT Vest Technology Dividend Target Income ETF,First Trust,7.80%,B,0.75%,720M,98%,NO,8/9/2023,Monthly,A
-EGGQ,NestYield Visionary ETF,NestYield,5.30%,B,0.95%,61M,4%,YES,12/26/2024,Monthly,C
-VOOY,XFUNDS Large Cap Income ETF,XFunds,9.0%,B,0.75%,3M,-5%,YES,8/31/2026,Monthly,B
+EGGQ,NestYield Visionary ETF,NestYield,5.30%,B,0.95%,61M,4%,YES,12/26/2024,Monthly,D+
+VOOY,XFUNDS Large Cap Income ETF,XFunds,9.0%,B,0.75%,3M,-5%,YES,8/31/2026,Monthly,C-
 WRTH,Worth Charting Options Income ETF ,Worth Charting Group,5.5%,B,1.02%,104M,5%,YES,4/27/2026,Monthly,B
-SEPQ,STF Tactical Growth & Income ETF,Shelton Capital,13%,B,0.65%,86M,67%,YES,5/18/2022,Monthly,A
+SEPQ,STF Tactical Growth & Income ETF,Shelton Capital,13%,B,0.65%,86M,67%,YES,5/18/2022,Monthly,B+
 HAKY,Amplify HACK Cybersecurity Covered Call ETF,Amplify,14%,B+,0.65%,49M,75%,NO,1/20/2026,Monthly,B
-ITWO,ProShares Russell 2000 High Income ETF ,ProShares,8%,B-,0.55%,162M,28%,YES,9/4/2024,Monthly,A-
-ICAP,InfraCap Equity Income Fund ETF,Infrastructure Capital,11.20%,B,2.47%,99M,21%,YES,12/29/2021,Monthly,C
+ITWO,ProShares Russell 2000 High Income ETF ,ProShares,8%,B-,0.55%,162M,28%,YES,9/4/2024,Monthly,B
+ICAP,InfraCap Equity Income Fund ETF,Infrastructure Capital,11.20%,B,2.47%,99M,21%,YES,12/29/2021,Monthly,D+
 DIVB,iShares Core Dividend ETF,iShares,2.40%,A,0.05%,3037M,246%,NO,11/7/2017,Quarterly,A+
 OVQ,Overlay Shares Nasdaq 100 Income ETF,Liquid Strategies,12%,A+,0.97%,44M,-7%,YES,10/23/2026,Monthly,B+
-QVAL,Alpha Architect US Quantitative Value ETF,Alpha Architect,1.50%,A,0.28%,704M,194%,NO,10/22/2014,Quarterly,B+
+QVAL,Alpha Architect US Quantitative Value ETF,Alpha Architect,1.50%,A,0.28%,704M,194%,NO,10/22/2014,Quarterly,A
 FIZY,Fitz-Gerald Must Have Portfolio and Options Overlay ETF,XFunds,14.00%,B,0.99%,18M,1%,YES,8/4/2026,Weekly,B
 JUCY,Aptus Enhanced Yield ETF,Aptus,8.10%,C,0.60%,351M,20%,YES,10/31/2022,Monthly,D+
 IDUB,Aptus International Enhanced Yield ETF,Aptus,5.30%,B,0.44%,502M,27%,NO,7/22/2021,Quarterly,C+
@@ -179,37 +179,48 @@ DRSK,Aptus Defined Risk ETF,Aptus,4.30%,C,0.79%,1352M,43%,NO,8/8/2018,Quarterly,
 XPAY,Roundhill S&P 500 Target 20 Managed Distribution ETF,Roundhill,23.10%,B,0.49%,171M,28%,YES,10/31/2024,Monthly,A-
 TPAY,Roundhill S&P 500 Target 10 Managed Distribution ETF,Roundhill,10.20%,B,0.49%,2M,5%,YES,2/18/2026,Monthly,B
 HOOW,Roundhill HOOD WeeklyPay ETF,Roundhill,86.90%,B,0.99%,83M,-25%,YES,6/18/2025,Weekly,D
-NVDW,Roundhill NVDA WeeklyPay ETF,Roundhill,54.70%,B,1.00%,64M,-15%,YES,2/19/2025,Weekly,D
+NVDW,Roundhill NVDA WeeklyPay ETF,Roundhill,54.70%,B,1.00%,64M,-15%,YES,2/19/2025,Weekly,F
 MSTW,Roundhill MSTR WeeklyPay ETF,Roundhill,132.50%,B,1.00%,32M,-100%,YES,7/24/2025,Weekly,F
-GDXW,Roundhill Gold Miners WeeklyPay ETF,Roundhill,58.10%,B,0.99%,69M,-4%,YES,10/30/2025,Weekly,C-
+GDXW,Roundhill Gold Miners WeeklyPay ETF,Roundhill,58.10%,B,0.99%,69M,-4%,YES,10/30/2025,Weekly,D+
 MSFW,Roundhill MSFT WeeklyPay ETF,Roundhill,44.20%,B,1.00%,23M,-17%,YES,7/24/2025,Weekly,F
-AAPW,Roundhill AAPL WeeklyPay ETF,Roundhill,32.50%,B,1.00%,42M,35%,YES,2/19/2025,Weekly,A-
+AAPW,Roundhill AAPL WeeklyPay ETF,Roundhill,32.50%,B,1.00%,42M,35%,YES,2/19/2025,Weekly,B+
 METW,Roundhill META WeeklyPay ETF,Roundhill,51.40%,B,1.00%,24M,-6%,YES,6/18/2025,Weekly,F
-AVGW,Roundhill AVGO WeeklyPay ETF,Roundhill,54.20%,B,1.00%,47M,30%,YES,7/24/2025,Weekly,B-
-AMZW,Roundhill AMZN WeeklyPay ETF,Roundhill,45.70%,B,1.00%,34M,23%,YES,6/18/2025,Weekly,B-
-ARMW,Roundhill ARM WeeklyPay ETF,Roundhill,59.10%,B,1.00%,23M,-10%,YES,10/23/2025,Weekly,D+
-IQQQ,ProShares Nasdaq-100 High Income ETF,ProShares,8.30%,C,0.55%,333M,34%,NO,3/18/2024,Monthly,C+
+AVGW,Roundhill AVGO WeeklyPay ETF,Roundhill,54.20%,B,1.00%,47M,30%,YES,7/24/2025,Weekly,B+
+AMZW,Roundhill AMZN WeeklyPay ETF,Roundhill,45.70%,B,1.00%,34M,23%,YES,6/18/2025,Weekly,B
+ARMW,Roundhill ARM WeeklyPay ETF,Roundhill,59.10%,B,1.00%,23M,-10%,YES,10/23/2025,Weekly,F
+IQQQ,ProShares Nasdaq-100 High Income ETF,ProShares,8.30%,C,0.55%,333M,34%,NO,3/18/2024,Monthly,B-
 QQA,Invesco QQQ Income Advantage ETF,Invesco,10.50%,B,0.33%,887M,34%,NO,7/17/2024,Monthly,A-
-QQQT,Defiance Nasdaq 100 Income Target ETF,Defiance,21.20%,C,1.20%,51M,26%,YES,6/20/2024,Monthly,B-
+QQQT,Defiance Nasdaq 100 Income Target ETF,Defiance,21.20%,C,1.20%,51M,26%,YES,6/20/2024,Monthly,B
 QYLG,Global X Nasdaq 100 Covered Call & Growth ETF,Global X,8.30%,B,0.35%,224M,107%,NO,9/18/2020,Monthly,B+
-NBOS,Neuberger Option Strategy ETF,Neuberger,8.50%,C,0.59%,504M,35%,NO,1/29/2024,Monthly,B+
+NBOS,Neuberger Option Strategy ETF,Neuberger,8.50%,C,0.59%,504M,35%,NO,1/29/2024,Monthly,C+
 PAPI,Parametric Equity Premium Income ETF,Parametric,7.90%,B,0.29%,613M,37%,NO,10/16/2023,Monthly,B
 SPYD,SPDR Portfolio S&P 500 High Dividend ETF,State Street,4.50%,B,0.07%,7563M,162%,NO,10/21/2015,Quarterly,B+
 DJIA,Global X Dow 30 Covered Call ETF,Global X,8.10%,B,0.60%,197M,40%,YES,2/23/2022,Monthly,C-
-MAGP,Roundhill Magnificent Seven Plus ETF,Roundhill,0.10%,A,0.35%,42M,2%,NO,11/12/2026,Annual,B
+MAGP,Roundhill Magnificent Seven Plus ETF,Roundhill,0.10%,A,0.35%,42M,2%,NO,11/12/2026,Annual,C
 WTPI,WisdomTree Equity Premium Income Fund,WisdomTree,12.10%,C,0.44%,540M,127%,NO,2/24/2016,Monthly,C+
 RSPA,Invesco S&P 500 Equal Weight Income Advantage ETF,Invesco,9.40%,B,0.29%,1459M,28%,NO,7/17/2024,Monthly,A-
-PBP,Invesco S&P 500 BuyWrite ETF,Invesco,9.80%,B,0.29%,401M,163%,YES,12/20/2007,Monthly,C+
-EFAV,iShares MSCI EAFE Min Vol Factor ETF,iShares,3.80%,B,0.20%,5453M,185%,NO,10/18/2011,Semi-Annual,B-
+PBP,Invesco S&P 500 BuyWrite ETF,Invesco,9.80%,B,0.29%,401M,163%,YES,12/20/2007,Monthly,C-
+EFAV,iShares MSCI EAFE Min Vol Factor ETF,iShares,3.80%,B,0.20%,5453M,185%,NO,10/18/2011,Semi-Annual,B+
 CRCO,YieldMax CRCL Option Income Strategy ETF,YieldMax,75.50%,B,1.01%,15M,-61%,YES,9/30/2025,Weekly,F
-CVNY,YieldMax CVNA Option Income Strategy ETF,YieldMax,85.20%,B,1.09%,41M,52%,YES,1/29/2025,Weekly,C+
+CVNY,YieldMax CVNA Option Income Strategy ETF,YieldMax,85.20%,B,1.09%,41M,52%,YES,1/29/2025,Weekly,B-
 YSPC,YieldMax SPCX Option Income Strategy ETF,YieldMax,80.70%,B,1.01%,50M,5%,YES,7/14/2026,Weekly,B
 EFAA,Invesco MSCI EAFE Income Advantage ETF,Invesco,8.30%,B,0.39%,651M,28%,NO,7/17/2024,Monthly,A-
 FYEE,Fidelity Yield Enhanced Equity ETF,Fidelity,9.70%,B,0.28%,400M,42%,NO,4/9/2024,Quarterly,A-
 XSHP,Kurv SpaceX Enhanced Income ETF,Kurv,33.20%,A,0.99%,15M,-11%,YES,6/16/2026,Monthly,F
 CGDV,Capital Group Dividend Value ETF,Capital Group,1.50%,A,0.33%,39400M,105%,NO,2/22/2022,Quarterly,A
-PVAL,Putnam Focused Large Cap Value ETF,Putnam,0.90%,A,0.55%,16940M,123%,NO,5/25/2021,Quarterly,A
-VGIT,Vanguard Intermediate-Term Treasury ETF,Vanguard,4.10%,C,0.03%,43161M,41%,YES,11/19/2009,Monthly,C+
+PVAL,Putnam Focused Large Cap Value ETF,Putnam,0.90%,A,0.55%,16940M,123%,NO,5/25/2021,Quarterly,A+
+VGIT,Vanguard Intermediate-Term Treasury ETF,Vanguard,4.10%,C,0.03%,43161M,41%,YES,11/19/2009,Monthly,B
 VCIT,Vanguard Intermediate-Term Corporate Bond ETF,Vanguard,5.20%,C,0.03%,68829M,94%,NO,11/19/2009,Monthly,A-
-BNDS,Infrastructure Capital Bond Income ETF,Infrastructure Capital,9.30%,C,0.88%,77M,6%,YES,1/15/2025,Monthly,B
+BNDS,Infrastructure Capital Bond Income ETF,Infrastructure Capital,9.30%,C,0.88%,77M,6%,YES,1/15/2025,Monthly,B+
 MUB,iShares National Muni Bond ETF,iShares,3.40%,A,0.05%,55465M,73%,NO,9/7/2007,Monthly,B+
+AMLP,Alerian MLP ETF,ALPS,8.10%,B,1.01%,12346M,142%,YES,8/24/2010,Quarterly,C-
+AVLV,Avantis U.S. Large Cap Value ETF,Avantis,1.20%,A,0.15%,23202M,90%,NO,9/21/2021,Quarterly,A
+CEFS,Saba Closed-End Funds ETF,Saba,12.00%,C,2.61%,370M,177%,NO,3/21/2017,Quarterly,B-
+CLOZ,Eldridge BBB-B CLO ETF,Eldridge,7.20%,C,0.50%,644M,42%,NO,1/24/2023,Monthly,A
+FNDF,Schwab Fundamental International Equity ETF,Schwab,2.80%,B,0.25%,25045M,196%,NO,8/15/2013,Semi-Annual,B
+JBBB,Janus Henderson B-BBB CLO ETF,Janus Henderson,6.20%,C,0.47%,1378M,31%,YES,1/11/2022,Monthly,A-
+MLPD,Global X MLP & Energy Infrastructure Covered Call ETF,Global X,12.20%,B,0.60%,27M,37%,NO,5/7/2024,Monthly,A-
+MLPX,Global X MLP & Energy Infrastructure ETF,Global X,4.10%,A,0.45%,3961M,226%,NO,8/7/2013,Quarterly,A-
+PFFA,Virtus InfraCap U.S. Preferred Stock ETF,Virtus,11.70%,B,2.11%,2013M,58%,YES,5/15/2018,Monthly,C-
+XLK,State Street Technology Select Sector SPDR ETF,State Street,0.50%,A,0.08%,113229M,1272%,NO,12/16/1998,Quarterly,A+
+SPMO,Invesco S&P 500 Momentum ETF,Invesco,0.90%,A,0.13%,20038M,471%,NO,10/9/2015,Quarterly,A
