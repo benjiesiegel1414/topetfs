@@ -2757,7 +2757,9 @@
    "angle": "Answer the question directly at the top, then walk through a worked example step by step, common mistakes, and a short checklist.",
    "source": "autocomplete",
    "found": "2026-12-15",
-   "status": "pending"
+   "status": "published",
+   "date": "2027-01-02",
+   "words": 1986
   },
   {
    "slug": "is-the-s-p-500-a-good-long-term-investment",

@@ -39,11 +39,11 @@
   <url><loc>https://topetfs.com/lists/aptus-etfs</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://topetfs.com/lists/nestyield-etfs</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://topetfs.com/lists/infrastructure-capital-etfs</loc><lastmod>2027-01-02</lastmod></url>
-  <url><loc>https://topetfs.com/latest</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://topetfs.com/latest</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://topetfs.com/dividend</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://topetfs.com/weekly</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://topetfs.com/growth</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://topetfs.com/learn</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://topetfs.com/learn</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://topetfs.com/tools</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://topetfs.com/dividend-calculator</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://topetfs.com/dividend-income-goal-calculator</loc><lastmod>2026-11-02</lastmod></url>
@@ -396,7 +396,7 @@
   <url><loc>https://topetfs.com/etfs/fizy-dividend-history</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://topetfs.com/etfs/jucy</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://topetfs.com/etfs/jucy-dividend-history</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://topetfs.com/etfs/idub</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://topetfs.com/etfs/idub</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://topetfs.com/etfs/idub-dividend-history</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://topetfs.com/etfs/dubs</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://topetfs.com/etfs/dubs-dividend-history</loc><lastmod>2027-01-01</lastmod></url>
@@ -436,8 +436,8 @@
   <url><loc>https://topetfs.com/etfs/qylg-dividend-history</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://topetfs.com/etfs/nbos</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://topetfs.com/etfs/nbos-dividend-history</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://topetfs.com/etfs/papi</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://topetfs.com/etfs/papi-dividend-history</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://topetfs.com/etfs/papi</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://topetfs.com/etfs/papi-dividend-history</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://topetfs.com/etfs/spyd</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://topetfs.com/etfs/spyd-dividend-history</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://topetfs.com/etfs/djia</loc><lastmod>2027-01-02</lastmod></url>
@@ -459,8 +459,8 @@
   <url><loc>https://topetfs.com/etfs/yspc-dividend-history</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://topetfs.com/etfs/efaa</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://topetfs.com/etfs/efaa-dividend-history</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://topetfs.com/etfs/fyee</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://topetfs.com/etfs/fyee-dividend-history</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://topetfs.com/etfs/fyee</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://topetfs.com/etfs/fyee-dividend-history</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://topetfs.com/etfs/xshp</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://topetfs.com/etfs/xshp-dividend-history</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://topetfs.com/etfs/cgdv</loc><lastmod>2027-01-02</lastmod></url>
@@ -497,6 +497,8 @@
   <url><loc>https://topetfs.com/etfs/xlk-dividend-history</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://topetfs.com/etfs/spmo</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://topetfs.com/etfs/spmo-dividend-history</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://topetfs.com/etfs/pbdc</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://topetfs.com/etfs/fyld</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://topetfs.com/etfs/qldy</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://topetfs.com/etfs/qldy-dividend-history</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://topetfs.com/etfs/usoy</loc><lastmod>2027-01-01</lastmod></url>
@@ -629,8 +631,8 @@
   <url><loc>https://topetfs.com/etfs/ivog-dividend-history</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://topetfs.com/etfs/ftgs</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://topetfs.com/etfs/ftgs-dividend-history</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://topetfs.com/etfs/garp</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://topetfs.com/etfs/garp-dividend-history</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://topetfs.com/etfs/garp</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://topetfs.com/etfs/garp-dividend-history</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://topetfs.com/etfs/vtwg</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://topetfs.com/etfs/vtwg-dividend-history</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://topetfs.com/etfs/ftc</loc><lastmod>2026-12-11</lastmod></url>
@@ -799,10 +801,11 @@
   <url><loc>https://topetfs.com/network</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://topetfs.com/advertise</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://topetfs.com/about</loc><lastmod>2026-11-02</lastmod></url>
-  <url><loc>https://topetfs.com/author/benjie-siegel</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://topetfs.com/author/benjie-siegel</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://topetfs.com/contact</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://topetfs.com/privacy</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://topetfs.com/disclaimer</loc><lastmod>2026-11-02</lastmod></url>
+  <url><loc>https://topetfs.com/articles/how-do-i-start-investing-in-the-s-p-500</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://topetfs.com/articles/how-to-invest-in-the-s-p-500-for-beginners</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://topetfs.com/articles/how-to-turn-off-drip-in-rbc-direct-investing</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://topetfs.com/articles/can-i-buy-and-sell-etf-on-same-day</loc><lastmod>2026-12-30</lastmod></url>
