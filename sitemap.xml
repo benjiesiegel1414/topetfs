@@ -134,8 +134,8 @@
   <url><loc>https://topetfs.com/etfs/iwmi-dividend-history</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://topetfs.com/etfs/iyri</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://topetfs.com/etfs/iyri-dividend-history</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://topetfs.com/etfs/iaui</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://topetfs.com/etfs/iaui-dividend-history</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://topetfs.com/etfs/iaui</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://topetfs.com/etfs/iaui-dividend-history</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://topetfs.com/etfs/bndi</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://topetfs.com/etfs/bndi-dividend-history</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://topetfs.com/etfs/spyh</loc><lastmod>2026-12-31</lastmod></url>
@@ -467,10 +467,14 @@
   <url><loc>https://topetfs.com/etfs/cgdv-dividend-history</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://topetfs.com/etfs/pval</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://topetfs.com/etfs/pval-dividend-history</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://topetfs.com/etfs/vgit</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://topetfs.com/etfs/vcit</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://topetfs.com/etfs/bnds</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://topetfs.com/etfs/mub</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://topetfs.com/etfs/vgit</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://topetfs.com/etfs/vgit-dividend-history</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://topetfs.com/etfs/vcit</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://topetfs.com/etfs/vcit-dividend-history</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://topetfs.com/etfs/bnds</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://topetfs.com/etfs/bnds-dividend-history</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://topetfs.com/etfs/mub</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://topetfs.com/etfs/mub-dividend-history</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://topetfs.com/etfs/qldy</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://topetfs.com/etfs/qldy-dividend-history</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://topetfs.com/etfs/usoy</loc><lastmod>2027-01-01</lastmod></url>
@@ -775,7 +779,7 @@
   <url><loc>https://topetfs.com/etfs/vti</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://topetfs.com/etfs/vti-dividend-history</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://topetfs.com/network</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://topetfs.com/advertise</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://topetfs.com/advertise</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://topetfs.com/about</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://topetfs.com/author/benjie-siegel</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://topetfs.com/contact</loc><lastmod>2026-11-02</lastmod></url>
